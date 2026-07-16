@@ -1,6 +1,6 @@
 // ===================================
 // 佘老师个人教学资料 - 六年级上册
-// 词汇+记忆锦囊+课文+对话剧场+语法小课堂
+// 词汇+句子+课文(对话+阅读+语法) 全配齐
 // ===================================
 
 var UNITS = [
@@ -616,7 +616,91 @@ var UNITS = [
           }
         ]
       }
-    ]
+    ],
+    "coreQuestion": {
+      "q": "Why do we travel to different places?",
+      "cn": "我们为什么要去不同的地方旅行？"
+    },
+    "letsLearn": [
+      {
+        "en": "Amy walked around the Palace Museum for hours.",
+        "cn": "艾米在故宫走了好几个小时。",
+        "tip": "故宫有8700多间房屋"
+      },
+      {
+        "en": "Mike visited the Hong Kong-Zhuhai-Macao Bridge.",
+        "cn": "迈克参观了港珠澳大桥。"
+      },
+      {
+        "en": "Zhang Peng climbed Mount Taishan, over 1,600 steps.",
+        "cn": "张鹏爬了泰山，1600多级台阶。"
+      },
+      {
+        "en": "Liu Jia's family travelled to Paris and visited the Eiffel Tower.",
+        "cn": "刘佳的家人去了巴黎，参观了埃菲尔铁塔。"
+      },
+      {
+        "en": "Oliver and his cousin watched a show at the Sydney Opera House.",
+        "cn": "奥利弗和表弟在悉尼歌剧院看了一场演出。",
+        "tip": "外形像贝壳"
+      },
+      {
+        "en": "Sarah went to Wuhan. She ate hot dry noodles.",
+        "cn": "莎拉去了武汉，吃了热干面。",
+        "tip": "黄鹤楼距今1800多年"
+      },
+      {
+        "en": "Binbin and Xinxin went to the village nearby. They saw beautiful flowers.",
+        "cn": "斌斌和欣欣去了附近的村庄，看到了漂亮的花。",
+        "tip": "以桃子闻名"
+      },
+      {
+        "en": "Chen Jie took a trip to Singapore City. She took nice photos there.",
+        "cn": "陈洁去了新加坡城，拍了好看的照片。",
+        "tip": "狮城"
+      },
+      {
+        "en": "Amy took a trip to Shanghai. The view from the tower was great.",
+        "cn": "艾米去了上海，塔上的景色很棒。",
+        "tip": "东方明珠高468米"
+      }
+    ],
+    "reading": {
+      "title": "Jinggang Mountains Travel Reviews",
+      "cnTitle": "井冈山游记点评",
+      "type": "旅行点评",
+      "passages": [
+        {
+          "title": "A Must-See",
+          "author": "Sun Lin from Xining, China",
+          "stars": 5,
+          "text": "My trip to the Jinggangshan Revolution Museum was amazing! I walked around the museum for hours and saw many old books and photos. The volunteers told great stories about the Red Army. The stories were really inspiring. I learnt a lot. Do you want to learn more about the Red Army? You should go there!",
+          "cn": "我去井冈山革命博物馆的旅行太棒了！我在博物馆里走了好几个小时，看到了很多旧书和照片。志愿者讲了关于红军的精彩故事，这些故事真的鼓舞人心。我学到了很多。你想了解更多红军的故事吗？你应该去那里！"
+        },
+        {
+          "title": "Wonderful Views and Food",
+          "author": "Colin from London, UK",
+          "stars": 5,
+          "text": "This was a great place for a summer trip! We climbed the Jinggang Mountains and took many photos of the bamboo forest and beautiful waterfalls. We tried delicious pumpkin soup and red rice in a nice restaurant too. The Jinggang Mountains are only about 1.5 hours from the airport by bus. I want to go there again!",
+          "cn": "这是夏天旅游的好地方！我们爬了井冈山，拍了很多竹林和美丽瀑布的照片。我们在一家不错的餐馆喝了美味的南瓜汤，吃了红米饭。井冈山离机场只有大约一个半小时的车程。我想再去一次！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did you learn about the Jinggang Mountains?",
+          "cn": "关于井冈山你了解到了什么？"
+        },
+        {
+          "q": "What does 'must-see' mean in the first review?",
+          "cn": "第一篇点评中'must-see'是什么意思？"
+        },
+        {
+          "q": "Do you want to go to the Jinggang Mountains after reading? Why?",
+          "cn": "读完后你想去井冈山吗？为什么？"
+        }
+      ],
+      "writingTip": "写旅行评论三要素：Place（地点）/ Activities（活动）/ Feelings（感受）"
+    }
   },
   {
     "id": "u2",
@@ -1161,7 +1245,66 @@ var UNITS = [
           }
         ]
       }
-    ]
+    ],
+    "coreQuestion": {
+      "q": "Why do we get together?",
+      "cn": "我们为什么要聚在一起？"
+    },
+    "letsLearn": [
+      {
+        "en": "We watched the dragon boat races on the river.",
+        "cn": "我们在河边看了龙舟赛。"
+      },
+      {
+        "en": "My family got together for the Spring Festival dinner.",
+        "cn": "我们全家聚在一起吃年夜饭。"
+      },
+      {
+        "en": "The children dressed up in new clothes for the festival.",
+        "cn": "孩子们穿上新衣服过节。"
+      },
+      {
+        "en": "We made paper cuts and pasted them on the windows.",
+        "cn": "我们剪了窗花贴在窗户上。"
+      },
+      {
+        "en": "Dad and I ran in the marathon together.",
+        "cn": "爸爸和我一起参加了马拉松。"
+      },
+      {
+        "en": "The crowd cheered loudly for the runners.",
+        "cn": "人群为跑步者大声欢呼。"
+      }
+    ],
+    "reading": {
+      "title": "Dragon Boat Festival Diary",
+      "cnTitle": "端午节龙舟日记",
+      "type": "日记",
+      "passages": [
+        {
+          "title": "Sunday, June 10th - Sunny",
+          "author": "",
+          "stars": 0,
+          "text": "Today was the Dragon Boat Festival! My family and I went to the river to watch the dragon boat races. There were so many people there. The boats looked like long dragons painted in red, yellow and green. The drummers beat their drums loudly and the rowers pulled their oars together. It was so exciting! My favourite team won the race. After that, we went home and ate zongzi. Grandma made them with red dates and meat. They were delicious. I love this festival because we all get together and have a great time.",
+          "cn": "今天是端午节！我和家人去河边看龙舟赛。那里人山人海。龙舟像一条条长龙，涂着红黄绿的颜色。鼓手用力敲鼓，划手们一起划桨，太激动人心了！我最喜欢的队伍赢了。之后我们回家吃了粽子，奶奶包了红枣馅和肉馅的，好吃极了。我喜欢这个节日，因为大家聚在一起很开心。"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What festival is the diary about?",
+          "cn": "这篇日记写的是什么节日？"
+        },
+        {
+          "q": "What did the dragon boats look like?",
+          "cn": "龙舟长什么样子？"
+        },
+        {
+          "q": "Why does the writer love this festival?",
+          "cn": "作者为什么喜欢这个节日？"
+        }
+      ],
+      "writingTip": "写日记三要点：日期天气 / 做了什么 / 感受如何"
+    }
   },
   {
     "id": "u3",
@@ -1635,7 +1778,70 @@ var UNITS = [
           }
         ]
       }
-    ]
+    ],
+    "coreQuestion": {
+      "q": "What is a healthy lifestyle?",
+      "cn": "什么是健康的生活方式？"
+    },
+    "letsLearn": [
+      {
+        "en": "I have a fever. I should take some medicine.",
+        "cn": "我发烧了，应该吃点药。"
+      },
+      {
+        "en": "She has a bad cough. She needs to see a doctor.",
+        "cn": "她咳得厉害，需要看医生。"
+      },
+      {
+        "en": "You don't look well. You should take a rest.",
+        "cn": "你看起来不太好，应该休息一下。"
+      },
+      {
+        "en": "Eating more vegetables is good for your health.",
+        "cn": "多吃蔬菜对健康有好处。"
+      },
+      {
+        "en": "We should exercise for at least 30 minutes every day.",
+        "cn": "我们每天至少应该运动30分钟。"
+      },
+      {
+        "en": "Don't eat too much junk food. It's not healthy.",
+        "cn": "不要吃太多垃圾食品，不健康。"
+      },
+      {
+        "en": "A good night's sleep helps you stay healthy.",
+        "cn": "好好睡一觉有助保持健康。"
+      }
+    ],
+    "reading": {
+      "title": "A Letter to a Sick Friend",
+      "cnTitle": "给生病朋友的一封信",
+      "type": "书信",
+      "passages": [
+        {
+          "title": "",
+          "author": "",
+          "stars": 0,
+          "text": "Dear Xiaoming, I heard that you are not feeling well. I'm sorry to hear that. Don't worry too much. The doctor will help you get better soon. Here are some tips to stay healthy: First, eat more fruit and vegetables. They are full of vitamins. Second, drink lots of warm water. It helps your body fight the illness. Third, get enough sleep. Your body needs rest to get strong again. Fourth, when you feel better, try to do some light exercise like walking. I hope you feel better soon. Let's play basketball together when you are well! Your friend, Lihua",
+          "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Xiaoming?",
+          "cn": "小明怎么了？"
+        },
+        {
+          "q": "How many tips does Lihua give? What are they?",
+          "cn": "丽华给了几条建议？分别是什么？"
+        },
+        {
+          "q": "What does Lihua want to do with Xiaoming later?",
+          "cn": "丽华之后想和小明做什么？"
+        }
+      ],
+      "writingTip": "写建议信：先表达关心 / 列2-3条建议 / 用First, Second, Then连接"
+    }
   },
   {
     "id": "u4",
@@ -2020,7 +2226,66 @@ var UNITS = [
           }
         ]
       }
-    ]
+    ],
+    "coreQuestion": {
+      "q": "How can we make money work for us?",
+      "cn": "我们怎样让钱为我们服务？"
+    },
+    "letsLearn": [
+      {
+        "en": "I got 50 yuan as pocket money this week.",
+        "cn": "我这周拿到了50元零花钱。"
+      },
+      {
+        "en": "She saved 20 yuan in her piggy bank.",
+        "cn": "她在存钱罐里存了20元。"
+      },
+      {
+        "en": "This toy is too expensive. Let's find a cheaper one.",
+        "cn": "这个玩具太贵了，我们找个便宜点的。"
+      },
+      {
+        "en": "We should make a shopping list before we go.",
+        "cn": "我们去之前应该列个购物清单。"
+      },
+      {
+        "en": "Half of my money goes to buying books.",
+        "cn": "我一半的钱用来买书。"
+      },
+      {
+        "en": "It's not easy to manage money well.",
+        "cn": "理财并不容易。"
+      }
+    ],
+    "reading": {
+      "title": "Smart Ways to Use Pocket Money",
+      "cnTitle": "零花钱聪明用法",
+      "type": "报刊文章",
+      "passages": [
+        {
+          "title": "",
+          "author": "",
+          "stars": 0,
+          "text": "Do you get pocket money every week? Many students do. But how should you use it? Here are three smart tips. Tip 1: Save before you spend. Put at least 20% of your money into a savings jar. Over time, it will grow into a big amount! Tip 2: Make a plan. Think about what you really need. A new schoolbag? A birthday gift for Mum? Write them down and plan your spending. Tip 3: Compare prices. Before you buy something, look at different shops. Sometimes the same thing is cheaper in another place. Using money wisely is a skill. Start learning it now and you will be good at it when you grow up!",
+          "cn": "你每周有零花钱吗？很多学生都有。但该怎么用呢？这里有三条聪明建议。第一条：先存后花。至少把20%的钱放进储蓄罐，时间久了会积少成多。第二条：做计划。想想真正需要什么。新书包？妈妈的生日礼物？写下来做好规划。第三条：比价格。买东西前多逛几家店，同样的东西别处可能更便宜。聪明花钱是一门技能，现在开始学，长大就能管好钱！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How much money should you save according to the article?",
+          "cn": "根据文章，应该存多少钱？"
+        },
+        {
+          "q": "What are the three tips?",
+          "cn": "三条建议分别是什么？"
+        },
+        {
+          "q": "Why is it important to learn money skills early?",
+          "cn": "为什么早学理财技能很重要？"
+        }
+      ],
+      "writingTip": "写建议文：用 First / Second / Third 分条列出"
+    }
   },
   {
     "id": "u5",
@@ -2618,7 +2883,70 @@ var UNITS = [
           }
         ]
       }
-    ]
+    ],
+    "coreQuestion": {
+      "q": "Where are we in the universe?",
+      "cn": "我们在宇宙中的什么位置？"
+    },
+    "letsLearn": [
+      {
+        "en": "We can see many stars in the night sky.",
+        "cn": "我们能在夜空看到很多星星。"
+      },
+      {
+        "en": "The Earth goes around the Sun once a year.",
+        "cn": "地球每年绕太阳转一圈。"
+      },
+      {
+        "en": "Mars is called the Red Planet because of its colour.",
+        "cn": "火星因为颜色被称为红色星球。"
+      },
+      {
+        "en": "There is no air on the Moon.",
+        "cn": "月球上没有空气。"
+      },
+      {
+        "en": "Astronauts wear special suits in outer space.",
+        "cn": "宇航员在外太空穿特制服装。"
+      },
+      {
+        "en": "China sent a rover called Zhurong to Mars.",
+        "cn": "中国向火星发送了祝融号探测器。"
+      },
+      {
+        "en": "The space station travels around the Earth very fast.",
+        "cn": "空间站绕地球飞得非常快。"
+      }
+    ],
+    "reading": {
+      "title": "Meet a Taikonaut",
+      "cnTitle": "认识一位航天员",
+      "type": "人物介绍",
+      "passages": [
+        {
+          "title": "",
+          "author": "",
+          "stars": 0,
+          "text": "Hello! My name is Wang Wei. I am a taikonaut from China. I work and live on the space station for six months at a time. Every morning, I get up at 6:30. The Sun rises 16 times a day in space! After washing up, I check the machines and do science experiments. For lunch, I eat special space food. It comes in small bags. In the afternoon, I exercise for two hours. In space, your body becomes weak without exercise. In the evening, I look out of the window. The Earth looks so beautiful from here - blue oceans, white clouds, and green land. Sometimes I miss my family, but being a taikonaut is the best job in the world!",
+          "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How long does Wang Wei stay on the space station?",
+          "cn": "王伟在空间站待多久？"
+        },
+        {
+          "q": "Why do taikonauts need to exercise in space?",
+          "cn": "航天员为什么要在太空锻炼？"
+        },
+        {
+          "q": "What does the Earth look like from space?",
+          "cn": "从太空看地球是什么样子？"
+        }
+      ],
+      "writingTip": "写人物介绍：名字 / 职业 / 日常工作 / 感受"
+    }
   },
   {
     "id": "u6",
@@ -3249,7 +3577,70 @@ var UNITS = [
           }
         ]
       }
-    ]
+    ],
+    "coreQuestion": {
+      "q": "Why is saving energy important?",
+      "cn": "为什么节约能源很重要？"
+    },
+    "letsLearn": [
+      {
+        "en": "The Sun gives us light and heat every day.",
+        "cn": "太阳每天给我们光和热。"
+      },
+      {
+        "en": "Solar panels can turn sunlight into electricity.",
+        "cn": "太阳能电池板能把阳光转为电。"
+      },
+      {
+        "en": "Turn off the lights when you leave a room.",
+        "cn": "离开房间时关灯。"
+      },
+      {
+        "en": "We should not waste water. Every drop counts.",
+        "cn": "我们不该浪费水，每一滴都珍贵。"
+      },
+      {
+        "en": "Wind is also a clean source of energy.",
+        "cn": "风也是一种清洁能源。"
+      },
+      {
+        "en": "Remember to unplug your charger after using it.",
+        "cn": "用完充电器记得拔插头。"
+      },
+      {
+        "en": "Small changes can make a big difference.",
+        "cn": "小小的改变能带来大大的不同。"
+      }
+    ],
+    "reading": {
+      "title": "Save Energy, Save Our Planet",
+      "cnTitle": "节约能源，保护地球",
+      "type": "杂志文章",
+      "passages": [
+        {
+          "title": "",
+          "author": "",
+          "stars": 0,
+          "text": "Energy is very important in our daily life. We use it to light our homes, cook our food, and run our machines. But did you know? Many of our energy sources are running out. Coal, oil and natural gas will not last forever. What can we do? First, we can use less energy at home. Turn off lights when you leave a room. Take shorter showers to save water and the energy to heat it. Unplug computers and TVs when you are not using them. Second, we can use more green energy. Solar power comes from the Sun. Wind power comes from the wind. Water power comes from running rivers. These sources will never run out and they are clean. Saving energy is not hard. Every small action counts. Let's start today!",
+          "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What energy sources are running out?",
+          "cn": "哪些能源正在耗尽？"
+        },
+        {
+          "q": "What is green energy? Give two examples.",
+          "cn": "什么是绿色能源？举两个例子。"
+        },
+        {
+          "q": "What can you do at home to save energy?",
+          "cn": "你在家能做些什么来节约能源？"
+        }
+      ],
+      "writingTip": "写倡议书：问题 → 建议(First, Second) → 号召行动"
+    }
   }
 ];
 

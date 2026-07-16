@@ -79,22 +79,86 @@
 
   <!-- ====== 课文 Tab ====== -->
   <view class="tab-content" wx:if="{{activeTab === 'dialogues'}}">
-    <view class="dialogue-set" wx:for="{{unit.dialogues}}" wx:key="speakers" wx:for-index="didx">
-      <!-- 对话标题：角色列表 -->
-      <view class="dialogue-header">
-        <text class="dialogue-speakers">{{item.speakersStr}}</text>
-      </view>
-      <!-- 逐句展示 -->
-      <view class="dialogue-line" wx:for="{{item.lines}}" wx:key="en" wx:for-item="line" wx:for-index="lidx">
-        <view class="dl-speaker" style="color: {{unit.theme}};">{{line.speaker}}</view>
-        <view class="dl-bubble">
-          <view class="dl-en">{{line.en}}</view>
-          <view class="dl-cn">{{line.cn}}</view>
-        </view>
-        <view class="speak-btn speak-btn-xs" catchtap="playSentence" data-text="{{line.en}}" style="background: {{unit.theme}};">🔊</view>
+
+    <!-- 1. 核心问题 -->
+    <view class="textbook-section">
+      <view class="section-badge">🎯 核心问题</view>
+      <view class="core-question-en">{{unit.coreQuestion.q}}</view>
+      <view class="core-question-cn">{{unit.coreQuestion.cn}}</view>
+    </view>
+
+    <!-- 2. Let's learn 示例句 -->
+    <view class="textbook-section">
+      <view class="section-badge">📝 句型示例</view>
+      <view class="letslearn-item" wx:for="{{unit.letsLearn}}" wx:key="en">
+        <view class="ll-en">{{item.en}}</view>
+        <view class="ll-cn">{{item.cn}}</view>
+        <view class="speak-btn speak-btn-xs" catchtap="playSentence" data-text="{{item.en}}" style="background: {{unit.theme}};">🔊</view>
+        <view class="ll-tip" wx:if="{{item.tip}}">💡 {{item.tip}}</view>
       </view>
     </view>
-    <view class="empty-hint" wx:if="{{unit.dialogues.length === 0}}">暂无对话数据</view>
+
+    <!-- 3. 课文对话 -->
+    <view class="textbook-section" wx:if="{{unit.dialogues.length > 0}}">
+      <view class="section-badge">💬 课文对话</view>
+      <view class="dialogue-set" wx:for="{{unit.dialogues}}" wx:key="speakers" wx:for-index="didx">
+        <view class="dialogue-header">
+          <text class="dialogue-speakers">{{item.speakersStr}}</text>
+        </view>
+        <view class="dialogue-line" wx:for="{{item.lines}}" wx:key="en" wx:for-item="line">
+          <view class="dl-speaker" style="color: {{unit.theme}};">{{line.speaker}}</view>
+          <view class="dl-bubble">
+            <view class="dl-en">{{line.en}}</view>
+            <view class="dl-cn">{{line.cn}}</view>
+          </view>
+          <view class="speak-btn speak-btn-xs" catchtap="playSentence" data-text="{{line.en}}" style="background: {{unit.theme}};">🔊</view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 4. 阅读篇章 Read and write -->
+    <view class="textbook-section" wx:if="{{unit.reading}}">
+      <view class="section-badge">📖 阅读理解 · {{unit.reading.type}}</view>
+      <view class="reading-title">{{unit.reading.cnTitle}}</view>
+      <view class="reading-passage" wx:for="{{unit.reading.passages}}" wx:key="title">
+        <view class="rp-title" wx:if="{{item.title}}">{{item.title}}</view>
+        <view class="rp-author" wx:if="{{item.author}}">✍ {{item.author}}</view>
+        <view class="rp-stars" wx:if="{{item.stars > 0}}">{{'★'.repeat(item.stars)}}</view>
+        <view class="rp-text">{{item.text}}</view>
+        <view class="rp-text-cn">{{item.cn}}</view>
+        <view class="speak-btn speak-btn-sm" catchtap="playSentence" data-text="{{item.text}}" style="background: {{unit.theme}}; margin-top: 12rpx;">🔊 朗读全文</view>
+      </view>
+      <!-- 思考题 -->
+      <view class="reading-questions">
+        <view class="rq-title">❓ 读后思考</view>
+        <view class="rq-item" wx:for="{{unit.reading.questions}}" wx:key="q">
+          <view class="rq-num">{{index + 1}}.</view>
+          <view class="rq-text">{{item.q}}</view>
+          <view class="rq-text-cn">{{item.cn}}</view>
+        </view>
+      </view>
+      <!-- 写作提示 -->
+      <view class="writing-tip" wx:if="{{unit.reading.writingTip}}">
+        <text class="wt-label">✏️ 写作指导：</text>
+        <text class="wt-text">{{unit.reading.writingTip}}</text>
+      </view>
+    </view>
+
+    <!-- 5. 语法小结 -->
+    <view class="textbook-section" wx:if="{{unit.grammar}}">
+      <view class="section-badge">📐 语法小结</view>
+      <view class="grammar-mini">
+        <view class="gm-title">{{unit.grammar.title}}</view>
+        <view class="gr-rule" wx:for="{{unit.grammar.rules}}" wx:key="title">
+          <view class="gr-pattern">{{item.pattern}}</view>
+          <view class="gr-examples">
+            <text class="gr-example" wx:for="{{item.examples}}" wx:key="*this" wx:for-item="eg">{{eg}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <view class="empty-hint" wx:if="{{!unit.coreQuestion}}">暂无课文数据</view>
   </view>
 
   <!-- ====== 语法小课堂 Tab ====== -->
