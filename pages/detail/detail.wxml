@@ -144,19 +144,6 @@
       </view>
     </view>
 
-    <!-- 5. 语法小结 -->
-    <view class="textbook-section" wx:if="{{unit.grammar}}">
-      <view class="section-badge">📐 语法小结</view>
-      <view class="grammar-mini">
-        <view class="gm-title">{{unit.grammar.title}}</view>
-        <view class="gr-rule" wx:for="{{unit.grammar.rules}}" wx:key="title">
-          <view class="gr-pattern">{{item.pattern}}</view>
-          <view class="gr-examples">
-            <text class="gr-example" wx:for="{{item.examples}}" wx:key="*this" wx:for-item="eg">{{eg}}</text>
-          </view>
-        </view>
-      </view>
-    </view>
 
     <view class="empty-hint" wx:if="{{!unit.coreQuestion}}">暂无课文数据</view>
   </view>
