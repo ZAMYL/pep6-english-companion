@@ -87,6 +87,7 @@
   letter-spacing: 1rpx;
 }
 
+/* ---- 发音按钮 ---- */
 .speak-btn {
   width: 72rpx;
   height: 72rpx;
@@ -109,6 +110,16 @@
   height: 56rpx;
   font-size: 28rpx;
   margin-left: 12rpx;
+}
+
+/* 超小：意群行内用 */
+.speak-btn-xs {
+  width: 40rpx;
+  height: 40rpx;
+  font-size: 20rpx;
+  margin: 0 10rpx;
+  flex-shrink: 0;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.10);
 }
 
 .word-phonetic {
@@ -142,7 +153,6 @@
   box-shadow: 0 4rpx 18rpx rgba(126, 200, 160, 0.08);
 }
 
-/* 句子顶部区：英文 + 中文 */
 .sentence-top {
   padding-bottom: 4rpx;
 }
@@ -168,7 +178,6 @@
   line-height: 1.6;
 }
 
-/* 整句中文（始终可见） */
 .sentence-cn-visible {
   font-size: 26rpx;
   color: #6B7C6D;
@@ -179,7 +188,6 @@
   line-height: 1.5;
 }
 
-/* 展开/收起按钮 */
 .sentence-toggle {
   text-align: center;
   padding: 16rpx 0 4rpx;
@@ -193,7 +201,7 @@
   font-weight: 500;
 }
 
-/* 展开区域：意群拆解 */
+/* ---- 展开区：意群拆解 ---- */
 .sentence-expand {
   margin-top: 8rpx;
   padding: 20rpx 16rpx 8rpx;
@@ -223,13 +231,13 @@
   font-size: 24rpx;
   color: #3D4F3F;
   font-weight: 600;
-  min-width: 120rpx;
+  min-width: 100rpx;
 }
 
 .chunk-arrow {
   font-size: 22rpx;
   color: #7EC8A0;
-  margin: 0 16rpx;
+  margin: 0 8rpx;
   flex-shrink: 0;
 }
 
@@ -239,7 +247,6 @@
   flex: 1;
 }
 
-/* 底部留白 */
 .footer-space {
   height: 60rpx;
 }

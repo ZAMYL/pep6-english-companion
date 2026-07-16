@@ -17,16 +17,12 @@
       class="tab-item {{activeTab === 'words' ? 'tab-active' : ''}}"
       bindtap="switchTab"
       data-tab="words"
-    >
-      核心词汇
-    </view>
+    >核心词汇</view>
     <view
       class="tab-item {{activeTab === 'sentences' ? 'tab-active' : ''}}"
       bindtap="switchTab"
       data-tab="sentences"
-    >
-      课文精读
-    </view>
+    >课文精读</view>
   </view>
 
   <!-- ====== 核心词汇 Tab ====== -->
@@ -60,7 +56,7 @@
       wx:key="en"
       wx:for-index="idx"
     >
-      <!-- 句子头部：英文 + 发音按钮 + 中文（始终可见） -->
+      <!-- 句子顶部：英文 + 发音 + 中文（始终可见） -->
       <view class="sentence-top">
         <view class="sentence-row {{expandedIdx === idx ? 'sentence-highlight' : ''}}">
           <view class="sentence-en">{{item.en}}</view>
@@ -71,11 +67,10 @@
             style="background: {{unit.theme}};"
           >🔊</view>
         </view>
-        <!-- 整句中文（始终显示） -->
         <view class="sentence-cn-visible">{{item.cn}}</view>
       </view>
 
-      <!-- 点击展开意群拆解 -->
+      <!-- 展开/收起按钮 -->
       <view
         class="sentence-toggle"
         bindtap="toggleExpand"
@@ -84,11 +79,17 @@
         <text class="toggle-text">{{expandedIdx === idx ? '收起意群 ▲' : '展开意群精读 ▼'}}</text>
       </view>
 
-      <!-- 展开区：意群拆解 -->
+      <!-- 展开区：意群拆解（每行带独立发音） -->
       <view class="sentence-expand" wx:if="{{expandedIdx === idx}}">
         <view class="chunks-title">📖 意群精读</view>
         <view class="chunk-item" wx:for="{{item.chunks}}" wx:key="en" wx:for-item="chunk">
           <view class="chunk-en">{{chunk.en}}</view>
+          <view
+            class="speak-btn speak-btn-xs"
+            catchtap="playChunk"
+            data-text="{{chunk.en}}"
+            style="background: {{unit.theme}};"
+          >🔊</view>
           <view class="chunk-arrow">→</view>
           <view class="chunk-cn">{{chunk.cn}}</view>
         </view>
