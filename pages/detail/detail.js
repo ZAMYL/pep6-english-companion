@@ -24,10 +24,18 @@ Page({
       }
       if (unit.reading && unit.reading.passages) {
         unit.reading.passages.forEach(function(p) {
+          var enSents = p.text.match(/[^.!?]+[.!?]+/g) || [p.text];
+          enSents = enSents.map(function(s) { return s.trim(); });
+          var cnSents = p.cn ? p.cn.match(/[^。！？]+[。！？]+/g) : null;
+          if (!cnSents || cnSents.length === 0) cnSents = [p.cn || ''];
+          cnSents = cnSents.map(function(s) { return s.trim(); });
+          p.sentences = enSents.map(function(en, i) {
+            return { en: en, cn: cnSents[i] || '' };
+          });
           p.starsStr = p.stars > 0 ? new Array(p.stars + 1).join('★') : '';
         });
       }
-            this.setData({ unit });
+      this.setData({ unit });
       wx.setNavigationBarTitle({ title: unit.title + ' ' + unit.subtitle });
     } else {
       wx.showToast({ title: '单元未找到', icon: 'error' });

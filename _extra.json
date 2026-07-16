@@ -1,0 +1,103 @@
+{
+  "grammar": [
+    {
+      "title": "一般过去时 Simple Past",
+      "desc": "描述过去发生的事情，动词要用过去式。",
+      "rules": [
+        {"title":"陈述句","pattern":"主语 + 动词过去式 + 其他","examples":["I climbed the Great Wall.","We went to Xi'an.","She visited the museum."]},
+        {"title":"疑问句","pattern":"How was + 主语? / What did + 主语 + do?","examples":["How was your weekend?","What did you do?","Where did you go?"]},
+        {"title":"规则动词变过去式","pattern":"动词 + ed","examples":["visit → visited","climb → climbed","walk → walked"]},
+        {"title":"不规则动词","pattern":"需单独记忆","examples":["go → went","see → saw","eat → ate","take → took","is → was"]}
+      ]
+    },
+    {
+      "title": "一般过去时（疑问句）",
+      "desc": "用 Did 开头问过去发生的事。",
+      "rules": [
+        {"title":"一般疑问句","pattern":"Did + 主语 + 动词原形?","examples":["Did you take a trip?","Did you eat mooncakes?"]},
+        {"title":"肯定/否定回答","pattern":"Yes, 主语 + did. / No, 主语 + didn't.","examples":["Yes, we did.","No, we didn't."]},
+        {"title":"特殊疑问句","pattern":"What did + 主语 + do/like?","examples":["What did you do last weekend?","What did you like about it?"]}
+      ]
+    },
+    {
+      "title": "谈论感受与建议",
+      "desc": "用一般现在时描述身体状况，用情态动词提建议。",
+      "rules": [
+        {"title":"询问感受","pattern":"How do/does + 主语 + feel?","examples":["How do you feel?","How does she feel?"]},
+        {"title":"描述症状","pattern":"主语 + feel(s) + 形容词","examples":["I feel ill.","My head hurts.","I have a runny nose."]},
+        {"title":"提建议 should","pattern":"主语 + should + 动词原形","examples":["You should see a doctor.","We should exercise."]},
+        {"title":"祈使句建议","pattern":"Don't / 动词原形...","examples":["Don't stay up late.","Have a healthy diet.","Think about happy things."]}
+      ]
+    },
+    {
+      "title": "一般将来时 be going to",
+      "desc": "用 be going to 表示计划要做的事。",
+      "rules": [
+        {"title":"陈述句","pattern":"主语 + am/is/are going to + 动词原形","examples":["I'm going to buy a schoolbag.","She is going to save money."]},
+        {"title":"疑问句","pattern":"How/What + be going to?","examples":["How are you going to spend it?","What are you going to buy?"]},
+        {"title":"表达意愿","pattern":"want to / need to + 动词原形","examples":["I want to buy a microscope.","I need to save more."]}
+      ]
+    },
+    {
+      "title": "There be 句型与 can",
+      "desc": "用 There be 描述存在，用 can 表达能力。",
+      "rules": [
+        {"title":"There be 肯定句","pattern":"There is + 单数 / There are + 复数","examples":["There is soil on Mars.","There are stars in the sky."]},
+        {"title":"There be 疑问句","pattern":"Is there / Are there + 名词?","examples":["Is there any water on Mars?","Are there any aliens?"]},
+        {"title":"回答","pattern":"Yes, there is/are. / No, there isn't/aren't.","examples":["Yes, there is.","No, there aren't any living things."]},
+        {"title":"Can 表能力","pattern":"主语 + can + 动词原形","examples":["We can see the Sun and clouds.","What can you see in the sky?"]}
+      ]
+    },
+    {
+      "title": "情态动词 should/can",
+      "desc": "用 should 和 can 讨论节能建议。",
+      "rules": [
+        {"title":"提建议 should","pattern":"主语 + should + 动词原形","examples":["We should save energy.","We should unplug computers and TVs."]},
+        {"title":"表能力 can","pattern":"主语 + can + 动词原形","examples":["We can take quick showers.","We can use LED lighting.","Running water can make electricity."]},
+        {"title":"疑问句","pattern":"How can we + 动词原形?","examples":["How can we save energy?","What should we do?","Where does water come from?"]}
+      ]
+    }
+  ],
+  "dialogues": [
+    [
+      {"speakers":["Zhang Peng","Peter"],"lines":[
+        {"speaker":"Zhang Peng","en":"Hi, Peter! How was your weekend?","cn":"嗨彼得！你周末过得怎么样？"},
+        {"speaker":"Peter","en":"Not too bad, thanks. And you?","cn":"还不错谢谢。你呢？"},
+        {"speaker":"Zhang Peng","en":"It was great! I climbed the Great Wall.","cn":"非常棒！我去爬长城了。"},
+        {"speaker":"Peter","en":"Wow! The Great Wall is amazing.","cn":"哇！长城太了不起了。"},
+        {"speaker":"Zhang Peng","en":"Yes, it is! It's 21,000 kilometres in all. What did you do, Peter?","cn":"是的！总长两万一千公里。你做了什么彼得？"},
+        {"speaker":"Peter","en":"I visited the Gingerbread House last Saturday.","cn":"我上周六参观了姜饼屋。"},
+        {"speaker":"Zhang Peng","en":"What did you do there? Eat gingerbread?","cn":"你在那儿做了什么？吃姜饼吗？"},
+        {"speaker":"Peter","en":"Ha! Ha! No! It's a beautiful train station in New Zealand.","cn":"哈哈不是！那是新西兰一个漂亮的火车站。"},
+        {"speaker":"Zhang Peng","en":"That sounds interesting. Please send me some pictures.","cn":"听起来很有趣。请给我发些照片。"}
+      ]},
+      {"speakers":["Binbin","Sarah","Amy"],"lines":[
+        {"speaker":"Amy","en":"Where did you go over the summer holidays, Binbin?","cn":"你暑假去哪儿了斌斌？"},
+        {"speaker":"Binbin","en":"I went to Xi'an with my family.","cn":"我和家人去西安了。"},
+        {"speaker":"Sarah","en":"I like Xi'an very much. What did you do there?","cn":"我非常喜欢西安。你们在那儿做了什么？"},
+        {"speaker":"Binbin","en":"We ate some famous Xi'an noodles. Then we went to see the Terracotta Warriors.","cn":"我们吃了西安面条，然后去看了兵马俑。"},
+        {"speaker":"Sarah","en":"Wow! I really want to go there! How was it?","cn":"哇！我真的很想去！怎么样？"},
+        {"speaker":"Binbin","en":"Amazing! There are over seven thousand clay warriors and one hundred horses.","cn":"太棒了！有超过七千个陶土士兵和一百匹马。"},
+        {"speaker":"Amy","en":"I saw pictures on the internet. What else did you do?","cn":"我在网上看过图片。你们还做了什么？"},
+        {"speaker":"Binbin","en":"Well, we walked around the old city and rode bikes on the old city wall.","cn":"我们在老城逛了逛，还在城墙上骑了自行车。"},
+        {"speaker":"Amy","en":"That sounds great fun!","cn":"听起来太好玩了！"}
+      ]}
+    ],
+    [
+      {"speakers":["Friend","Binbin"],"lines":[
+        {"speaker":"Friend","en":"How was your Mid-Autumn Festival holiday, Binbin?","cn":"你中秋假期过得怎么样斌斌？"},
+        {"speaker":"Binbin","en":"It was great!","cn":"非常棒！"},
+        {"speaker":"Friend","en":"Did you take a trip?","cn":"你们去旅行了吗？"},
+        {"speaker":"Binbin","en":"No, we didn't.","cn":"不，没有。"},
+        {"speaker":"Friend","en":"Did you eat mooncakes?","cn":"你们吃月饼了吗？"},
+        {"speaker":"Binbin","en":"Yes, we did.","cn":"是的，吃了。"}
+      ]},
+      {"speakers":["Friend","Student"],"lines":[
+        {"speaker":"Friend","en":"My mother and I went to a marathon on Sunday.","cn":"我和妈妈周日参加了一场马拉松。"},
+        {"speaker":"Student","en":"What did you like about it?","cn":"你喜欢哪个方面？"},
+        {"speaker":"Friend","en":"I liked watching the runners.","cn":"我喜欢看参赛者跑步。"},
+        {"speaker":"Student","en":"What did you do last weekend?","cn":"你上周末做什么了？"}
+      ]}
+    ]
+  ]
+}
