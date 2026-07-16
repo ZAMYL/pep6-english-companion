@@ -133,15 +133,7 @@
           <view class="speak-btn speak-btn-xs" catchtap="playSentence" data-text="{{sent}}" style="background: {{unit.theme}};">🔊</view>
         </view>
       </view>
-      <!-- 思考题 -->
-      <view class="reading-questions">
-        <view class="rq-title">❓ 读后思考</view>
-        <view class="rq-item" wx:for="{{unit.reading.questions}}" wx:key="q">
-          <view class="rq-num">{{index + 1}}.</view>
-          <view class="rq-text">{{item.q}}</view>
-          <view class="rq-text-cn">{{item.cn}}</view>
-        </view>
-      </view>
+
       <!-- 写作提示 -->
       <view class="writing-tip" wx:if="{{unit.reading.writingTip}}">
         <text class="wt-label">✏️ 写作指导：</text>
