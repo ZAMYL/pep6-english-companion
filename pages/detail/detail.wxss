@@ -86,6 +86,101 @@
 
 /* 阅读篇章 */
 .reading-title { font-size: 28rpx; font-weight: 800; color: #3D4F3F; text-align: center; padding: 12rpx 0; }
+
+/* ---- 段落大意 ---- */
+.reading-summary {
+  background: #FFFDF5;
+  border-radius: 14rpx;
+  padding: 20rpx 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.rs-label {
+  font-size: 22rpx;
+  font-weight: 700;
+  color: #E8A87C;
+  margin-bottom: 10rpx;
+}
+
+.rs-content {
+  font-size: 24rpx;
+  color: #5D4E3A;
+  line-height: 1.8;
+}
+
+/* ---- 重点词汇 ---- */
+.reading-vocab {
+  margin-bottom: 20rpx;
+}
+
+.rv-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10rpx;
+}
+
+.rv-item {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 10rpx 16rpx;
+  background: #FFFFFF;
+  border-radius: 12rpx;
+  border: 1rpx solid #E8F0EB;
+}
+
+.rv-en {
+  font-size: 24rpx;
+  font-weight: 700;
+  color: #3D4F3F;
+}
+
+.rv-phonetic {
+  font-size: 20rpx;
+  color: #B0BEB2;
+}
+
+.rv-cn {
+  font-size: 22rpx;
+  color: #6B7C6D;
+}
+
+/* ---- 好句摘录 ---- */
+.reading-highlights {
+  margin-bottom: 20rpx;
+}
+
+.rh-item {
+  background: #FFFFFF;
+  border-radius: 14rpx;
+  padding: 20rpx 22rpx;
+  margin-bottom: 14rpx;
+  border-left: 5rpx solid #FFB347;
+}
+
+.rh-en {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #3D4F3F;
+  line-height: 1.7;
+  margin-bottom: 8rpx;
+}
+
+.rh-cn {
+  font-size: 24rpx;
+  color: #6B7C6D;
+  line-height: 1.6;
+  margin-bottom: 8rpx;
+}
+
+.rh-why {
+  font-size: 22rpx;
+  color: #E8A87C;
+  line-height: 1.6;
+  padding-top: 8rpx;
+  border-top: 1rpx dashed #F0E4D6;
+}
+
 .reading-passage { position: relative; background: #FFFFFF; border-radius: 16rpx; padding: 24rpx 56rpx 24rpx 24rpx; margin-bottom: 18rpx; }
 .rp-title { font-size: 26rpx; font-weight: 700; color: #3D4F3F; margin-bottom: 6rpx; }
 .rp-author { font-size: 22rpx; color: #9AAA9C; margin-bottom: 6rpx; }

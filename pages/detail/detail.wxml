@@ -120,6 +120,25 @@
     <view class="textbook-section" wx:if="{{unit.reading}}">
       <view class="section-badge">📖 阅读理解 · {{unit.reading.type}}</view>
       <view class="reading-title">{{unit.reading.cnTitle}}</view>
+
+      <!-- 段落大意 -->
+      <view class="reading-summary" wx:if="{{unit.reading.summary}}">
+        <view class="rs-label">💡 段落大意</view>
+        <view class="rs-content">{{unit.reading.summary}}</view>
+      </view>
+
+      <!-- 重点词汇 -->
+      <view class="reading-vocab" wx:if="{{unit.reading.vocab}}">
+        <view class="rs-label">📝 重点词汇</view>
+        <view class="rv-list">
+          <view class="rv-item" wx:for="{{unit.reading.vocab}}" wx:key="en">
+            <view class="rv-en">{{item.en}}</view>
+            <view class="rv-phonetic">/{{item.phonetic}}/</view>
+            <view class="rv-cn">{{item.cn}}</view>
+            <view class="speak-btn speak-btn-xs" catchtap="playWord" data-text="{{item.en}}" style="background: {{unit.theme}};">🔊</view>
+          </view>
+        </view>
+      </view>
       <view class="reading-passage" wx:for="{{unit.reading.passages}}" wx:key="title">
         <view class="rp-title" wx:if="{{item.title}}">{{item.title}}</view>
         <view class="rp-author" wx:if="{{item.author}}">✍ {{item.author}}</view>
@@ -131,6 +150,16 @@
         <view class="reading-sentence" wx:for="{{item.sentences}}" wx:key="*this" wx:for-item="sent">
           <view class="rs-text">{{sent}}</view>
           <view class="speak-btn speak-btn-xs" catchtap="playSentence" data-text="{{sent}}" style="background: {{unit.theme}};">🔊</view>
+        </view>
+      </view>
+
+      <!-- 好句摘录 -->
+      <view class="reading-highlights" wx:if="{{unit.reading.highlights}}">
+        <view class="rs-label">⭐ 好句摘录</view>
+        <view class="rh-item" wx:for="{{unit.reading.highlights}}" wx:key="en">
+          <view class="rh-en">{{item.en}}</view>
+          <view class="rh-cn">{{item.cn}}</view>
+          <view class="rh-why">💬 {{item.why}}</view>
         </view>
       </view>
 
