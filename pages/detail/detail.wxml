@@ -91,9 +91,9 @@
     <view class="textbook-section">
       <view class="section-badge">📝 句型示例</view>
       <view class="letslearn-item" wx:for="{{unit.letsLearn}}" wx:key="en">
+        <view class="speak-btn speak-btn-xs speak-corner" catchtap="playSentence" data-text="{{item.en}}" style="background: {{unit.theme}};">🔊</view>
         <view class="ll-en">{{item.en}}</view>
         <view class="ll-cn">{{item.cn}}</view>
-        <view class="speak-btn speak-btn-xs" catchtap="playSentence" data-text="{{item.en}}" style="background: {{unit.theme}};">🔊</view>
         <view class="ll-tip" wx:if="{{item.tip}}">💡 {{item.tip}}</view>
       </view>
     </view>
@@ -124,9 +124,9 @@
         <view class="rp-title" wx:if="{{item.title}}">{{item.title}}</view>
         <view class="rp-author" wx:if="{{item.author}}">✍ {{item.author}}</view>
         <view class="rp-stars" wx:if="{{item.stars > 0}}">{{item.starsStr}}</view>
+        <view class="speak-btn speak-btn-xs speak-corner" catchtap="playSentence" data-text="{{item.text}}" style="background: {{unit.theme}};">🔊</view>
         <view class="rp-text">{{item.text}}</view>
         <view class="rp-text-cn">{{item.cn}}</view>
-        <view class="speak-btn speak-btn-sm" catchtap="playSentence" data-text="{{item.text}}" style="background: {{unit.theme}}; margin-top: 12rpx;">🔊 朗读全文</view>
       </view>
       <!-- 思考题 -->
       <view class="reading-questions">

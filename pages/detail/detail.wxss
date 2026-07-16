@@ -23,6 +23,8 @@
 .speak-btn:active { transform: scale(0.88); }
 .speak-btn-sm { width: 56rpx; height: 56rpx; font-size: 28rpx; margin-left: 16rpx; flex-shrink: 0; }
 .speak-btn-xs { width: 44rpx; height: 44rpx; font-size: 22rpx; margin-left: 10rpx; flex-shrink: 0; }
+.speak-corner { position: absolute; top: 14rpx; right: 14rpx; width: 40rpx; height: 40rpx; font-size: 20rpx; margin: 0; opacity: 0.5; }
+.speak-corner:active { opacity: 1; transform: scale(0.9); }
 
 /* ==================== 词汇 Tab ==================== */
 .word-card { background: #FFFFFF; border-radius: 20rpx; padding: 28rpx 28rpx; margin-bottom: 16rpx; box-shadow: 0 4rpx 18rpx rgba(126,200,160,0.08); }
@@ -67,7 +69,7 @@
 .core-question-cn { font-size: 24rpx; color: #6B7C6D; padding: 0 24rpx; }
 
 /* Let's learn 示例句 */
-.letslearn-item { padding: 16rpx 20rpx; margin-bottom: 10rpx; background: #FFFFFF; border-radius: 14rpx; }
+.letslearn-item { position: relative; padding: 16rpx 56rpx 16rpx 20rpx; margin-bottom: 10rpx; background: #FFFFFF; border-radius: 14rpx; }
 .ll-en { font-size: 26rpx; font-weight: 600; color: #3D4F3F; line-height: 1.7; overflow-wrap: break-word; margin-bottom: 6rpx; }
 .ll-cn { font-size: 22rpx; color: #9AAA9C; margin-bottom: 4rpx; }
 .ll-tip { font-size: 20rpx; color: #B0BEB2; }
@@ -84,7 +86,7 @@
 
 /* 阅读篇章 */
 .reading-title { font-size: 28rpx; font-weight: 800; color: #3D4F3F; text-align: center; padding: 12rpx 0; }
-.reading-passage { background: #FFFFFF; border-radius: 16rpx; padding: 24rpx 24rpx; margin-bottom: 18rpx; }
+.reading-passage { position: relative; background: #FFFFFF; border-radius: 16rpx; padding: 24rpx 56rpx 24rpx 24rpx; margin-bottom: 18rpx; }
 .rp-title { font-size: 26rpx; font-weight: 700; color: #3D4F3F; margin-bottom: 6rpx; }
 .rp-author { font-size: 22rpx; color: #9AAA9C; margin-bottom: 6rpx; }
 .rp-stars { font-size: 26rpx; color: #FFB347; margin-bottom: 14rpx; letter-spacing: 4rpx; }
