@@ -39,7 +39,15 @@
   },
   "libVersion": "trial",
   "packOptions": {
-    "ignore": [{"type": "folder", "value": "miniprogram"}],
+    "ignore": [
+      {"type": "folder", "value": "page"},
+      {"type": "folder", "value": "typings"},
+      {"type": "folder", "value": ".claude"},
+      {"type": "file", "value": "_gen.js"},
+      {"type": "file", "value": "_merge.js"},
+      {"type": "file", "value": "_mnemonics.json"},
+      {"type": "file", "value": "data_backup.json"}
+    ],
     "include": []
   },
   "appid": "wx53dd2644df44c0af"
