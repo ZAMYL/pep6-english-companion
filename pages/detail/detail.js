@@ -50,17 +50,6 @@ Page({
     wx.showToast({ title: '正在朗读...', icon: 'none', duration: 600 });
   },
 
-  // ---- 意群片段发音（太短会降级播整句） ----
-  playChunk(e) {
-    var text = e.currentTarget.dataset.text;
-    var sentenceText = e.currentTarget.dataset.sentence || text;
-
-    // 意群太短（< 4 个词）有道 TTS 会 500，直接用整句
-    var wordCount = text.trim().split(/\s+/).length;
-    if (wordCount < 4) {
-      text = sentenceText;
-    }
-
     this._playAudio(text);
   },
 

@@ -84,12 +84,6 @@
         <view class="chunks-title">📖 意群精读</view>
         <view class="chunk-item" wx:for="{{item.chunks}}" wx:key="en" wx:for-item="chunk">
           <view class="chunk-en">{{chunk.en}}</view>
-          <view
-            class="speak-btn speak-btn-xs"
-            catchtap="playChunk"
-            data-text="{{chunk.en}}" data-sentence="{{item.en}}"
-            style="background: {{unit.theme}};"
-          >🔊</view>
           <view class="chunk-arrow">→</view>
           <view class="chunk-cn">{{chunk.cn}}</view>
         </view>
