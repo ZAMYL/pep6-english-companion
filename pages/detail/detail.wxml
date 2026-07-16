@@ -1,6 +1,6 @@
 <!-- ===================================
    pages/detail/detail.wxml
-   核心功能页：词汇+课文+对话+语法 四Tab
+   核心功能页：词汇+句子+课文+语法 四Tab
    =================================== -->
 <view class="container healing-bg">
 
@@ -14,8 +14,8 @@
   <!-- Tab 切换栏 -->
   <view class="tab-bar tab-bar-four">
     <view class="tab-item {{activeTab === 'words' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="words">词汇</view>
-    <view class="tab-item {{activeTab === 'sentences' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="sentences">课文</view>
-    <view class="tab-item {{activeTab === 'dialogues' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="dialogues">对话</view>
+    <view class="tab-item {{activeTab === 'sentences' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="sentences">句子</view>
+    <view class="tab-item {{activeTab === 'dialogues' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="dialogues">课文</view>
     <view class="tab-item {{activeTab === 'grammar' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="grammar">语法</view>
   </view>
 
@@ -77,7 +77,7 @@
     </view>
   </view>
 
-  <!-- ====== 对话剧场 Tab ====== -->
+  <!-- ====== 课文 Tab ====== -->
   <view class="tab-content" wx:if="{{activeTab === 'dialogues'}}">
     <view class="dialogue-set" wx:for="{{unit.dialogues}}" wx:key="speakers" wx:for-index="didx">
       <!-- 对话标题：角色列表 -->
