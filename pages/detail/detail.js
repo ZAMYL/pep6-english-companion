@@ -23,6 +23,11 @@ Page({
         unit.dialogues.forEach(function(d) {
           d.speakersStr = d.speakers.join('  &  ');
         });
+        if (unit.reading && unit.reading.passages) {
+          unit.reading.passages.forEach(function(p) {
+            p.starsStr = p.stars > 0 ? new Array(p.stars + 1).join('★') : '';
+          });
+        }
       }
       this.setData({ unit });
       wx.setNavigationBarTitle({ title: unit.title + ' ' + unit.subtitle });

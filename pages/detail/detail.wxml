@@ -123,7 +123,7 @@
       <view class="reading-passage" wx:for="{{unit.reading.passages}}" wx:key="title">
         <view class="rp-title" wx:if="{{item.title}}">{{item.title}}</view>
         <view class="rp-author" wx:if="{{item.author}}">✍ {{item.author}}</view>
-        <view class="rp-stars" wx:if="{{item.stars > 0}}">{{'★'.repeat(item.stars)}}</view>
+        <view class="rp-stars" wx:if="{{item.stars > 0}}">{{item.starsStr}}</view>
         <view class="rp-text">{{item.text}}</view>
         <view class="rp-text-cn">{{item.cn}}</view>
         <view class="speak-btn speak-btn-sm" catchtap="playSentence" data-text="{{item.text}}" style="background: {{unit.theme}}; margin-top: 12rpx;">🔊 朗读全文</view>
