@@ -50,9 +50,6 @@ Page({
     wx.showToast({ title: '正在朗读...', icon: 'none', duration: 600 });
   },
 
-    this._playAudio(text);
-  },
-
   // ---- 内部：有道 TTS 播放 ----
   _playAudio(text) {
     if (!text) return;
