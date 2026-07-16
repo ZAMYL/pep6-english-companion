@@ -1,6 +1,6 @@
 <!-- ===================================
    pages/detail/detail.wxml
-   核心功能页：词汇 Tab(含记忆锦囊) + 课文精读 Tab
+   核心功能页：词汇+课文+对话+语法 四Tab
    =================================== -->
 <view class="container healing-bg">
 
@@ -12,16 +12,16 @@
   </view>
 
   <!-- Tab 切换栏 -->
-  <view class="tab-bar">
-    <view class="tab-item {{activeTab === 'words' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="words">核心词汇</view>
-    <view class="tab-item {{activeTab === 'sentences' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="sentences">课文精读</view>
+  <view class="tab-bar tab-bar-four">
+    <view class="tab-item {{activeTab === 'words' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="words">词汇</view>
+    <view class="tab-item {{activeTab === 'sentences' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="sentences">课文</view>
+    <view class="tab-item {{activeTab === 'dialogues' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="dialogues">对话</view>
+    <view class="tab-item {{activeTab === 'grammar' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="grammar">语法</view>
   </view>
 
   <!-- ====== 核心词汇 Tab ====== -->
   <view class="tab-content" wx:if="{{activeTab === 'words'}}">
     <view class="word-card card" wx:for="{{unit.words}}" wx:key="en" wx:for-index="widx" style="border-left: 8rpx solid {{unit.theme}};">
-
-      <!-- 单词主行 -->
       <view class="word-main">
         <view class="word-en">{{item.en}}</view>
         <view class="speak-btn" bindtap="playWord" data-text="{{item.en}}" style="background: {{unit.theme}};">🔊</view>
@@ -29,15 +29,9 @@
       <view class="word-phonetic">{{item.phonetic}}</view>
       <view class="word-cn">{{item.cn}}</view>
       <view class="word-tips" wx:if="{{item.tips}}">⭐ {{item.tips}}</view>
-
-      <!-- 记忆锦囊开关 -->
       <view class="mnemonic-toggle" bindtap="toggleMnemonic" data-widx="{{widx}}">
-        <text class="mnemonic-toggle-text">
-          {{mnemonicOpenIdx === widx ? '收起记忆锦囊 ▲' : '🧠 打开记忆锦囊 ▼'}}
-        </text>
+        <text class="mnemonic-toggle-text">{{mnemonicOpenIdx === widx ? '收起记忆锦囊 ▲' : '🧠 打开记忆锦囊 ▼'}}</text>
       </view>
-
-      <!-- 记忆锦囊内容 -->
       <view class="mnemonic-box" wx:if="{{mnemonicOpenIdx === widx}}">
         <view class="mnemonic-row" wx:if="{{item.mnemonic.homophone}}">
           <text class="mnemonic-label">🗣️ 谐音</text>
@@ -81,6 +75,45 @@
         </view>
       </view>
     </view>
+  </view>
+
+  <!-- ====== 对话剧场 Tab ====== -->
+  <view class="tab-content" wx:if="{{activeTab === 'dialogues'}}">
+    <view class="dialogue-set" wx:for="{{unit.dialogues}}" wx:key="speakers" wx:for-index="didx">
+      <!-- 对话标题：角色列表 -->
+      <view class="dialogue-header">
+        <text class="dialogue-speakers">{{item.speakersStr}}</text>
+      </view>
+      <!-- 逐句展示 -->
+      <view class="dialogue-line" wx:for="{{item.lines}}" wx:key="en" wx:for-item="line" wx:for-index="lidx">
+        <view class="dl-speaker" style="color: {{unit.theme}};">{{line.speaker}}</view>
+        <view class="dl-bubble">
+          <view class="dl-en">{{line.en}}</view>
+          <view class="dl-cn">{{line.cn}}</view>
+        </view>
+        <view class="speak-btn speak-btn-xs" catchtap="playSentence" data-text="{{line.en}}" style="background: {{unit.theme}};">🔊</view>
+      </view>
+    </view>
+    <view class="empty-hint" wx:if="{{unit.dialogues.length === 0}}">暂无对话数据</view>
+  </view>
+
+  <!-- ====== 语法小课堂 Tab ====== -->
+  <view class="tab-content" wx:if="{{activeTab === 'grammar'}}">
+    <view class="grammar-card card">
+      <view class="grammar-title">{{unit.grammar.title}}</view>
+      <view class="grammar-desc">📌 {{unit.grammar.desc}}</view>
+      <view class="grammar-rule" wx:for="{{unit.grammar.rules}}" wx:key="title">
+        <view class="gr-header">
+          <text class="gr-tag">规则</text>
+          <text class="gr-title">{{item.title}}</text>
+        </view>
+        <view class="gr-pattern">{{item.pattern}}</view>
+        <view class="gr-examples">
+          <text class="gr-example" wx:for="{{item.examples}}" wx:key="*this" wx:for-item="eg">{{eg}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="empty-hint" wx:if="{{!unit.grammar}}">暂无语法数据</view>
   </view>
 
   <view class="footer-space"></view>

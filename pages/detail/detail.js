@@ -18,11 +18,23 @@ Page({
     const unitId = options.unitId;
     const unit = UNITS.find(u => u.id === unitId);
     if (unit) {
+      // 预处理对话角色名
+      if (unit.dialogues) {
+        unit.dialogues.forEach(function(d) {
+          d.speakersStr = d.speakers.join('  &  ');
+        });
+      }
       this.setData({ unit });
       wx.setNavigationBarTitle({ title: unit.title + ' ' + unit.subtitle });
     } else {
       wx.showToast({ title: '单元未找到', icon: 'error' });
     }
+  },
+
+
+  // ---- 格式化对话角色名 ----
+  formatSpeakers(arr) {
+    return arr ? arr.join(' & ') : '';
   },
 
   onUnload() {

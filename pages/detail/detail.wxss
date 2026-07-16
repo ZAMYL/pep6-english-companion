@@ -192,6 +192,157 @@
   flex: 1;
 }
 
+
+/* ---- 四栏 Tab ---- */
+.tab-bar-four .tab-item {
+  font-size: 24rpx;
+  padding: 16rpx 0;
+}
+
+/* ---- 对话剧场 ---- */
+.dialogue-set {
+  margin-bottom: 24rpx;
+}
+
+.dialogue-header {
+  text-align: center;
+  padding: 12rpx 0;
+  margin-bottom: 12rpx;
+}
+
+.dialogue-speakers {
+  font-size: 22rpx;
+  color: #9AAA9C;
+  background: #F0F7F4;
+  padding: 6rpx 20rpx;
+  border-radius: 20rpx;
+}
+
+.dialogue-line {
+  display: flex;
+  align-items: flex-start;
+  padding: 16rpx 12rpx;
+  margin-bottom: 8rpx;
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 10rpx rgba(126,200,160,0.06);
+}
+
+.dl-speaker {
+  font-size: 22rpx;
+  font-weight: 700;
+  min-width: 100rpx;
+  padding-top: 4rpx;
+  flex-shrink: 0;
+}
+
+.dl-bubble {
+  flex: 1;
+  padding: 0 12rpx;
+}
+
+.dl-en {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #3D4F3F;
+  line-height: 1.6;
+}
+
+.dl-cn {
+  font-size: 22rpx;
+  color: #9AAA9C;
+  margin-top: 4rpx;
+  line-height: 1.5;
+}
+
+/* ---- 语法小课堂 ---- */
+.grammar-card {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 28rpx 24rpx;
+  margin-bottom: 16rpx;
+  box-shadow: 0 4rpx 18rpx rgba(126,200,160,0.08);
+}
+
+.grammar-title {
+  font-size: 32rpx;
+  font-weight: 800;
+  color: #3D4F3F;
+  text-align: center;
+  margin-bottom: 8rpx;
+}
+
+.grammar-desc {
+  font-size: 24rpx;
+  color: #6B7C6D;
+  text-align: center;
+  margin-bottom: 24rpx;
+  padding: 10rpx 16rpx;
+  background: #F5F9F6;
+  border-radius: 12rpx;
+}
+
+.grammar-rule {
+  margin-bottom: 20rpx;
+  padding: 16rpx;
+  background: #FAFDFB;
+  border-radius: 14rpx;
+  border-left: 4rpx solid #7EC8A0;
+}
+
+.gr-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+
+.gr-tag {
+  font-size: 20rpx;
+  color: #7EC8A0;
+  background: #E8F5EC;
+  padding: 2rpx 10rpx;
+  border-radius: 8rpx;
+  margin-right: 10rpx;
+  font-weight: 700;
+}
+
+.gr-title {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #3D4F3F;
+}
+
+.gr-pattern {
+  font-size: 22rpx;
+  color: #7EC8A0;
+  font-family: monospace;
+  padding: 8rpx 12rpx;
+  background: #F0F7F4;
+  border-radius: 8rpx;
+  margin: 8rpx 0;
+}
+
+.gr-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8rpx;
+  margin-top: 8rpx;
+}
+
+.gr-example {
+  font-size: 22rpx;
+  color: #5D4E3A;
+  background: #FFF8F0;
+  padding: 6rpx 12rpx;
+  border-radius: 8rpx;
+}
+
+.empty-hint {
+  text-align: center;
+  padding: 60rpx 0;
+  font-size: 26rpx;
+  color: #B0BEB2;
+}
 /* ---- 课文句子卡片 ---- */
 .sentence-card {
   background: #FFFFFF;
