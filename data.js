@@ -1628,14 +1628,14 @@ var UNITS = [
         }
       },
       {
-        "en": "earth / Earth",
+        "en": "earth",
         "phonetic": "ɜ:θ",
         "cn": "地球",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "试试谐音",
-          "association": "巧妙联想：地球",
-          "example": "Can you say earth / Earth?",
+          "homophone": "饿斯",
+          "association": "地球(earth)是我们共同的家园",
+          "example": "The Earth goes around the Sun. 地球绕着太阳转。",
           "breakdown": ""
         }
       },
@@ -1676,14 +1676,14 @@ var UNITS = [
         }
       },
       {
-        "en": "moon / Moon",
+        "en": "moon",
         "phonetic": "mu:n",
         "cn": "月球;月亮;卫星",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "母u嗯",
-          "association": "巧妙联想：月球;月亮;卫星",
-          "example": "Can you say moon / Moon?",
+          "homophone": "穆恩",
+          "association": "月亮(moon)在夜晚照亮大地",
+          "example": "The moon is bright tonight. 今晚月亮很亮。",
           "breakdown": ""
         }
       },
