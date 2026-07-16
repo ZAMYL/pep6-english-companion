@@ -6,8 +6,8 @@
   <!-- 顶部标题区 -->
   <view class="header">
     <view class="header-emoji">📚</view>
-    <view class="header-title">PEP六上英语</view>
-    <view class="header-subtitle">同步伴侣</view>
+    <view class="header-title">佘老师的英语课堂</view>
+    <view class="header-subtitle"></view>
     <view class="header-desc">六年级上册 · 人教新版</view>
   </view>
 
@@ -39,5 +39,6 @@
   </view>
 
   <!-- 底部留白 -->
-  <view class="footer-space"></view>
+  <view class="disclaimer">本工具为佘老师个人教学资料整理，仅供学习参考使用</view>
+<view class="footer-space"></view>
 </view>

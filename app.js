@@ -3,7 +3,7 @@
 // ===================================
 App({
   onLaunch() {
-    console.log('PEP六上英语同步伴侣 启动');
+    console.log('佘老师英语课堂 启动');
   },
 
   globalData: {

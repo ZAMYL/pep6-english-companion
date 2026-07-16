@@ -108,6 +108,14 @@
   margin-left: 16rpx;
 }
 
+.disclaimer {
+  text-align: center;
+  font-size: 20rpx;
+  color: #B0BEB2;
+  padding: 20rpx 40rpx;
+  line-height: 1.6;
+}
+
 /* 底部留白 */
 .footer-space {
   height: 40rpx;
