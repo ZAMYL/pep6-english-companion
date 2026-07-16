@@ -1,12 +1,22 @@
 # PDF page renders (large, not needed for project)
 page_*.png
 page_preview.png
+page/
 
 # Template files from WeChat tooling
 miniprogram/
 tsconfig.json
 package.json
 typings/
+
+# Generated / backup files
+_gen.js
+_merge.js
+_mnemonics.json
+data_backup.json
+
+# Claude Code session
+.claude/
 
 # Dependencies
 node_modules/

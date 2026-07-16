@@ -39,7 +39,7 @@
   },
   "libVersion": "trial",
   "packOptions": {
-    "ignore": ["miniprogram"],
+    "ignore": [{"type": "folder", "value": "miniprogram"}],
     "include": []
   },
   "appid": "wx53dd2644df44c0af"

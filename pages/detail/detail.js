@@ -41,14 +41,14 @@ Page({
   playWord(e) {
     var text = e.currentTarget.dataset.text;
     this._playAudio(text);
-    wx.showToast({ title: '正在发音...', icon: 'none', duration: 600 });
+    wx.showToast({ title: '🔊 发音中', icon: 'none', duration: 800 });
   },
 
   // ---- 课文整句发音 ----
   playSentence(e) {
     var text = e.currentTarget.dataset.text;
     this._playAudio(text);
-    wx.showToast({ title: '正在朗读...', icon: 'none', duration: 600 });
+    wx.showToast({ title: '🔊 朗读中', icon: 'none', duration: 800 });
   },
 
   // ---- 内部：有道 TTS 播放 ----
