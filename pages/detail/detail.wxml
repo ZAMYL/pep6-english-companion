@@ -131,7 +131,7 @@
         <view class="reading-sentence" wx:for="{{item.sentences}}" wx:key="*this" wx:for-item="sent">
           <view class="rs-text">{{sent}}</view>
           <view class="speak-btn speak-btn-xs" catchtap="playSentence" data-text="{{sent}}" style="background: {{unit.theme}};">🔊</view>
-        </view><view class="reading-hint">💡 长文建议自己朗读练习，逐句发音请切换到「句子」Tab</view>
+        </view>
       </view>
       <!-- 思考题 -->
       <view class="reading-questions">
