@@ -8,7 +8,8 @@ Page({
   data: {
     unit: null,
     activeTab: 'words',
-    expandedIdx: -1
+    expandedIdx: -1,
+    mnemonicOpenIdx: -1
   },
 
   audioCtx: null,
@@ -33,7 +34,7 @@ Page({
 
   switchTab(e) {
     const tab = e.currentTarget.dataset.tab;
-    this.setData({ activeTab: tab, expandedIdx: -1 });
+    this.setData({ activeTab: tab, expandedIdx: -1, mnemonicOpenIdx: -1 });
   },
 
   // ---- 词汇发音 ----
@@ -100,6 +101,12 @@ Page({
 
     audio.play();
     this.audioCtx = audio;
+  },
+
+  // ---- 记忆锦囊展开 / 收起 ----
+  toggleMnemonic(e) {
+    var widx = e.currentTarget.dataset.widx;
+    this.setData({ mnemonicOpenIdx: this.data.mnemonicOpenIdx === widx ? -1 : widx });
   },
 
   // ---- 课文句子展开 / 收起 ----

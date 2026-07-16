@@ -1,6 +1,6 @@
 <!-- ===================================
    pages/detail/detail.wxml
-   核心功能页：词汇 Tab + 课文精读 Tab
+   核心功能页：词汇 Tab(含记忆锦囊) + 课文精读 Tab
    =================================== -->
 <view class="container healing-bg">
 
@@ -13,73 +13,65 @@
 
   <!-- Tab 切换栏 -->
   <view class="tab-bar">
-    <view
-      class="tab-item {{activeTab === 'words' ? 'tab-active' : ''}}"
-      bindtap="switchTab"
-      data-tab="words"
-    >核心词汇</view>
-    <view
-      class="tab-item {{activeTab === 'sentences' ? 'tab-active' : ''}}"
-      bindtap="switchTab"
-      data-tab="sentences"
-    >课文精读</view>
+    <view class="tab-item {{activeTab === 'words' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="words">核心词汇</view>
+    <view class="tab-item {{activeTab === 'sentences' ? 'tab-active' : ''}}" bindtap="switchTab" data-tab="sentences">课文精读</view>
   </view>
 
   <!-- ====== 核心词汇 Tab ====== -->
   <view class="tab-content" wx:if="{{activeTab === 'words'}}">
-    <view
-      class="word-card card"
-      wx:for="{{unit.words}}"
-      wx:key="en"
-      style="border-left: 8rpx solid {{unit.theme}};"
-    >
+    <view class="word-card card" wx:for="{{unit.words}}" wx:key="en" wx:for-index="widx" style="border-left: 8rpx solid {{unit.theme}};">
+
+      <!-- 单词主行 -->
       <view class="word-main">
         <view class="word-en">{{item.en}}</view>
-        <view
-          class="speak-btn"
-          bindtap="playWord"
-          data-text="{{item.en}}"
-          style="background: {{unit.theme}};"
-        >🔊</view>
+        <view class="speak-btn" bindtap="playWord" data-text="{{item.en}}" style="background: {{unit.theme}};">🔊</view>
       </view>
       <view class="word-phonetic">{{item.phonetic}}</view>
       <view class="word-cn">{{item.cn}}</view>
-      <view class="word-tips" wx:if="{{item.tips}}">💡 {{item.tips}}</view>
+      <view class="word-tips" wx:if="{{item.tips}}">⭐ {{item.tips}}</view>
+
+      <!-- 记忆锦囊开关 -->
+      <view class="mnemonic-toggle" bindtap="toggleMnemonic" data-widx="{{widx}}">
+        <text class="mnemonic-toggle-text">
+          {{mnemonicOpenIdx === widx ? '收起记忆锦囊 ▲' : '🧠 打开记忆锦囊 ▼'}}
+        </text>
+      </view>
+
+      <!-- 记忆锦囊内容 -->
+      <view class="mnemonic-box" wx:if="{{mnemonicOpenIdx === widx}}">
+        <view class="mnemonic-row">
+          <text class="mnemonic-label">🗣️ 谐音</text>
+          <text class="mnemonic-value">{{item.mnemonic.homophone}}</text>
+        </view>
+        <view class="mnemonic-row">
+          <text class="mnemonic-label">💡 联想</text>
+          <text class="mnemonic-value">{{item.mnemonic.association}}</text>
+        </view>
+        <view class="mnemonic-row">
+          <text class="mnemonic-label">📝 例句</text>
+          <text class="mnemonic-value">{{item.mnemonic.example}}</text>
+        </view>
+        <view class="mnemonic-row" wx:if="{{item.mnemonic.breakdown}}">
+          <text class="mnemonic-label">🔧 拆词</text>
+          <text class="mnemonic-value">{{item.mnemonic.breakdown}}</text>
+        </view>
+      </view>
     </view>
   </view>
 
   <!-- ====== 课文精读 Tab ====== -->
   <view class="tab-content" wx:if="{{activeTab === 'sentences'}}">
-    <view
-      class="sentence-card card"
-      wx:for="{{unit.sentences}}"
-      wx:key="en"
-      wx:for-index="idx"
-    >
-      <!-- 句子顶部：英文 + 发音 + 中文（始终可见） -->
+    <view class="sentence-card card" wx:for="{{unit.sentences}}" wx:key="en" wx:for-index="idx">
       <view class="sentence-top">
         <view class="sentence-row {{expandedIdx === idx ? 'sentence-highlight' : ''}}">
           <view class="sentence-en">{{item.en}}</view>
-          <view
-            class="speak-btn speak-btn-sm"
-            catchtap="playSentence"
-            data-text="{{item.en}}"
-            style="background: {{unit.theme}};"
-          >🔊</view>
+          <view class="speak-btn speak-btn-sm" catchtap="playSentence" data-text="{{item.en}}" style="background: {{unit.theme}};">🔊</view>
         </view>
         <view class="sentence-cn-visible">{{item.cn}}</view>
       </view>
-
-      <!-- 展开/收起按钮 -->
-      <view
-        class="sentence-toggle"
-        bindtap="toggleExpand"
-        data-idx="{{idx}}"
-      >
+      <view class="sentence-toggle" bindtap="toggleExpand" data-idx="{{idx}}">
         <text class="toggle-text">{{expandedIdx === idx ? '收起意群 ▲' : '展开意群精读 ▼'}}</text>
       </view>
-
-      <!-- 展开区：意群拆解（每行带独立发音） -->
       <view class="sentence-expand" wx:if="{{expandedIdx === idx}}">
         <view class="chunks-title">📖 意群精读</view>
         <view class="chunk-item" wx:for="{{item.chunks}}" wx:key="en" wx:for-item="chunk">

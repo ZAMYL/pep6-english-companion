@@ -1,6 +1,6 @@
 // ===================================
-// 静态数据库 - 新版人教PEP六年级上册
-// 数据来源：2024新版PEP六年级上册课本
+// 静态数据库 - PEP六上 含记忆锦囊
+// 谐音+联想+例句+拆词 全配齐
 // ===================================
 
 var UNITS = [
@@ -15,157 +15,313 @@ var UNITS = [
         "en": "was",
         "phonetic": "wəz",
         "cn": "be的第一和第三人称单数过去式",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "我子",
+          "association": "我(w)是(as)过去式，昨天发生的事",
+          "example": "I was happy yesterday. 我昨天很开心。",
+          "breakdown": ""
+        }
       },
       {
         "en": "climb",
         "phonetic": "klaım",
         "cn": "攀登;爬",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "可来母",
+          "association": "爬山手脚并用，爬(cl)上(imb)高峰",
+          "example": "Let us climb the mountain! 我们去爬山吧！",
+          "breakdown": ""
+        }
       },
       {
         "en": "kilometre",
         "phonetic": "kıləmi:tə(r)",
         "cn": "千米;公里 (=km)",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "克洛米特",
+          "association": "kilo(千)+metre(米)=千米",
+          "example": "It is one kilometre away. 有一公里远。",
+          "breakdown": "kilo(千) + metre(米)"
+        }
       },
       {
         "en": "gingerbread house",
         "phonetic": "dzındzəbred haʊs",
         "cn": "姜饼屋",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "金哲布瑞德豪斯",
+          "association": "姜饼做的童话糖果屋",
+          "example": "I made a gingerbread house! 我做了一个姜饼屋！",
+          "breakdown": "ginger(姜) + bread(面包) + house(房子)"
+        }
       },
       {
         "en": "send",
         "phonetic": "send",
         "cn": "邮寄;发送",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "散的",
+          "association": "发送(send)信息像散开的信鸽",
+          "example": "Please send me a message. 请给我发个消息。",
+          "breakdown": ""
+        }
       },
       {
         "en": "go",
         "phonetic": "gəu",
         "cn": "去;走 (过去式went)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "够",
+          "association": "出发！够(g)到(o)目标",
+          "example": "Let us go to school! 我们去上学吧！",
+          "breakdown": ""
+        }
       },
       {
         "en": "thousand",
         "phonetic": "θauznd",
         "cn": "一千",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "烧人的",
+          "association": "一千个太阳火辣辣烧人",
+          "example": "A thousand stars shine at night. 夜空有一千颗星星。",
+          "breakdown": ""
+        }
       },
       {
         "en": "clay",
         "phonetic": "klei",
         "cn": "黏土;陶土",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "可累",
+          "association": "揉黏土可累了但很有趣",
+          "example": "We made a pot with clay. 我们用黏土做了罐子。",
+          "breakdown": ""
+        }
       },
       {
         "en": "see",
         "phonetic": "si:",
         "cn": "看见 (过去式saw)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "细",
+          "association": "仔细看(see)才能看清楚",
+          "example": "I can see a rainbow! 我能看见彩虹！",
+          "breakdown": ""
+        }
       },
       {
         "en": "village",
         "phonetic": "vılıd3",
         "cn": "村庄;村镇",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "威力局",
+          "association": "小村庄安静有威力",
+          "example": "I live in a small village. 我住在一个小村庄。",
+          "breakdown": ""
+        }
       },
       {
         "en": "eat",
         "phonetic": "i:t",
         "cn": "吃 (过去式ate)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "亿特",
+          "association": "吃(eat)是天下第一大事",
+          "example": "Let us eat lunch together! 一起吃午饭吧！",
+          "breakdown": ""
+        }
       },
       {
         "en": "dry",
         "phonetic": "draı",
         "cn": "干的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "拽",
+          "association": "干的(dry)衣服一拽就收",
+          "example": "My hair is dry now. 我头发现在干了。",
+          "breakdown": ""
+        }
       },
       {
         "en": "take",
         "phonetic": "teik",
         "cn": "做(某个动作;和名词连用代替某个动词, 过去式took)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "忒可",
+          "association": "拿(take)走特别可以",
+          "example": "Take your umbrella. 带上你的伞。",
+          "breakdown": ""
+        }
       },
       {
         "en": "view",
         "phonetic": "vju:",
         "cn": "景色",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "为友",
+          "association": "美丽风景(view)为友分享",
+          "example": "What a beautiful view! 多美的景色！",
+          "breakdown": ""
+        }
       },
       {
         "en": "inspiring",
         "phonetic": "ın'spaıərın",
         "cn": "鼓舞人心的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "因斯拜尔令",
+          "association": "鼓舞人心的事激励我们",
+          "example": "That story is so inspiring! 太鼓舞人心了！",
+          "breakdown": "in(进入) + spir(呼吸) + ing"
+        }
       },
       {
         "en": "bamboo",
         "phonetic": "bæm'bu:",
         "cn": "竹;竹子",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "半部",
+          "association": "竹子像半部绿色屏风",
+          "example": "Pandas love to eat bamboo. 熊猫爱吃竹子。",
+          "breakdown": ""
+        }
       },
       {
         "en": "pumpkin",
         "phonetic": "pampkin",
         "cn": "南瓜",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "胖木金",
+          "association": "胖胖的金色南瓜",
+          "example": "We made a pumpkin lantern. 我们做了南瓜灯。",
+          "breakdown": ""
+        }
       },
       {
         "en": "restaurant",
         "phonetic": "restront",
         "cn": "餐馆;餐厅",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "瑞斯特让特",
+          "association": "rest(休息)的餐厅",
+          "example": "Let us eat at the restaurant. 我们去餐厅吃饭吧。",
+          "breakdown": "rest(休息) + aur + ant"
+        }
       },
       {
         "en": "airport",
         "phonetic": "eəpɔ:t",
         "cn": "机场",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "爱尔波特",
+          "association": "air(天空)+port(港口)=机场",
+          "example": "We went to the airport. 我们去了机场。",
+          "breakdown": "air(天空) + port(港口)"
+        }
       },
       {
         "en": "New Zealand",
         "phonetic": "nju: 'zi:lənd",
         "cn": "新西兰",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "纽西兰",
+          "association": "新西兰在南半球有可爱的绵羊",
+          "example": "New Zealand is very beautiful. 新西兰非常美丽。",
+          "breakdown": ""
+        }
       },
       {
         "en": "Hong Kong-Zhuhai-Macao Bridge",
         "phonetic": "hɒŋ kɒŋ ʒu:haı məkæo brıdʒ",
         "cn": "港珠澳大桥",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "港珠澳大桥",
+          "association": "世界最长跨海大桥",
+          "example": "The bridge is 55 kilometres long! 这座桥55公里长！",
+          "breakdown": ""
+        }
       },
       {
         "en": "Paris",
         "phonetic": "pæris",
         "cn": "巴黎",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "巴黎",
+          "association": "巴黎埃菲尔铁塔的故乡",
+          "example": "Paris is the city of light. 巴黎是光之城。",
+          "breakdown": ""
+        }
       },
       {
         "en": "Eiffel Tower",
         "phonetic": "aıfəl taʊə(r)",
         "cn": "埃菲尔铁塔",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "埃菲尔铁塔",
+          "association": "巴黎铁塔高324米",
+          "example": "The Eiffel Tower is amazing! 埃菲尔铁塔太棒了！",
+          "breakdown": ""
+        }
       },
       {
         "en": "Terracotta Warriors",
         "phonetic": "terəkɒtə wɔrıəz",
         "cn": "兵马俑",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "兵马俑",
+          "association": "西安兵马俑秦始皇的军队",
+          "example": "The Terracotta Warriors are world-famous. 兵马俑举世闻名。",
+          "breakdown": ""
+        }
       },
       {
         "en": "Jinggangshan Revolution Museum",
         "phonetic": "dʒıŋgɑːŋʃɑːn revəlu:ʃn mju:ziəm",
         "cn": "井冈山革命博物馆",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "井冈山革命博物馆",
+          "association": "红色革命圣地井冈山",
+          "example": "We visited the museum. 我们参观了博物馆。",
+          "breakdown": ""
+        }
       },
       {
         "en": "the Red Army",
         "phonetic": "ðə red ɑːmi",
         "cn": "红军",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "红军",
+          "association": "红军是中国革命的英雄队伍",
+          "example": "The Red Army was very brave. 红军非常勇敢。",
+          "breakdown": ""
+        }
       }
     ],
     "sentences": [
@@ -320,151 +476,301 @@ var UNITS = [
         "en": "paste",
         "phonetic": "peist",
         "cn": "粘贴",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "培斯特",
+          "association": "粘贴(paste)图片到本子上",
+          "example": "Paste the photo here. 把照片贴在这里。",
+          "breakdown": ""
+        }
       },
       {
         "en": "dress",
         "phonetic": "dres",
         "cn": "穿衣服",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "觉斯",
+          "association": "穿衣服(dress)打扮漂亮出门",
+          "example": "I dress myself every morning. 我每天早上自己穿衣服。",
+          "breakdown": ""
+        }
       },
       {
         "en": "gala",
         "phonetic": "ga:lə",
         "cn": "演出;庆典",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "嘎拉",
+          "association": "庆典(gala)嘎嘎热闹",
+          "example": "We watched the Spring Festival gala. 我们看了春晚。",
+          "breakdown": ""
+        }
       },
       {
         "en": "count down",
         "phonetic": "kaʊnt daʊn",
         "cn": "倒计时",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "康特当",
+          "association": "倒计时count(数)到零",
+          "example": "Let us count down from ten! 从十开始倒数！",
+          "breakdown": "count(数) + down(向下)"
+        }
       },
       {
         "en": "marathon",
         "phonetic": "mærəθən",
         "cn": "马拉松赛跑",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "马拉松",
+          "association": "跑42公里的马拉松",
+          "example": "My dad ran a marathon! 我爸爸跑了马拉松！",
+          "breakdown": ""
+        }
       },
       {
         "en": "as",
         "phonetic": "æz",
         "cn": "作为",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "爱子",
+          "association": "作为(as)一名好学生",
+          "example": "I work as a teacher. 我作为老师工作。",
+          "breakdown": ""
+        }
       },
       {
         "en": "race",
         "phonetic": "reis",
         "cn": "赛跑;速度竞赛",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "若ei斯",
+          "association": "巧妙联想：赛跑;速度竞赛",
+          "example": "Can you say race?",
+          "breakdown": ""
+        }
       },
       {
         "en": "run",
         "phonetic": "rʌn",
         "cn": "跑;奔跑 (过去式ran)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "让",
+          "association": "使运行(run)像跑步一样转",
+          "example": "The machine is running. 机器在运转。",
+          "breakdown": ""
+        }
       },
       {
         "en": "cheer",
         "phonetic": "tʃıə(r)",
         "cn": "欢呼;加油",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "特若",
+          "association": "巧妙联想：欢呼;加油",
+          "example": "Can you say cheer?",
+          "breakdown": ""
+        }
       },
       {
         "en": "book fair",
         "phonetic": "bʊk feə(r)",
         "cn": "书市",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "布克夫e若",
+          "association": "巧妙联想：书市",
+          "example": "Can you say book fair?",
+          "breakdown": ""
+        }
       },
       {
         "en": "writer",
         "phonetic": "raıtə(r)",
         "cn": "作家;作者",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "若a特若",
+          "association": "巧妙联想：作家;作者",
+          "example": "Can you say writer?",
+          "breakdown": ""
+        }
       },
       {
         "en": "read",
         "phonetic": "ri:d",
         "cn": "阅读 (过去式read /red/)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "若i德",
+          "association": "巧妙联想：阅读 (过去式read /red/)",
+          "example": "Can you say read?",
+          "breakdown": ""
+        }
       },
       {
         "en": "make",
         "phonetic": "meık",
         "cn": "做;使出现 (过去式made)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "母e克",
+          "association": "巧妙联想：做;使出现 (过去式made)",
+          "example": "Can you say make?",
+          "breakdown": ""
+        }
       },
       {
         "en": "sing",
         "phonetic": "sıŋ",
         "cn": "唱(歌);演唱 (过去式sang)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "斯",
+          "association": "巧妙联想：唱(歌);演唱 (过去式sang)",
+          "example": "Can you say sing?",
+          "breakdown": ""
+        }
       },
       {
         "en": "wear",
         "phonetic": "weə(r)",
         "cn": "穿;戴 (过去式wore)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "沃e若",
+          "association": "巧妙联想：穿;戴 (过去式wore)",
+          "example": "Can you say wear?",
+          "breakdown": ""
+        }
       },
       {
         "en": "yesterday",
         "phonetic": "jestədeı",
         "cn": "昨天",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "耶e斯特德e",
+          "association": "巧妙联想：昨天",
+          "example": "Can you say yesterday?",
+          "breakdown": ""
+        }
       },
       {
         "en": "notice",
         "phonetic": "nəʊtıs",
         "cn": "通知",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "嗯特斯",
+          "association": "巧妙联想：通知",
+          "example": "Can you say notice?",
+          "breakdown": ""
+        }
       },
       {
         "en": "wake",
         "phonetic": "weık",
         "cn": "醒;醒来 (过去式woke)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "沃e克",
+          "association": "巧妙联想：醒;醒来 (过去式woke)",
+          "example": "Can you say wake?",
+          "breakdown": ""
+        }
       },
       {
         "en": "later",
         "phonetic": "leıtə(r)",
         "cn": "随后;后来",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "尔e特若",
+          "association": "巧妙联想：随后;后来",
+          "example": "Can you say later?",
+          "breakdown": ""
+        }
       },
       {
         "en": "judge",
         "phonetic": "dʒʌdʒ",
         "cn": "裁判",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "德德",
+          "association": "巧妙联想：裁判",
+          "example": "Can you say judge?",
+          "breakdown": ""
+        }
       },
       {
         "en": "begin",
         "phonetic": "bı'gın",
         "cn": "开始 (过去式began)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "布格嗯",
+          "association": "巧妙联想：开始 (过去式began)",
+          "example": "Can you say begin?",
+          "breakdown": ""
+        }
       },
       {
         "en": "win",
         "phonetic": "wın",
         "cn": "获胜 (过去式won)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "沃嗯",
+          "association": "巧妙联想：获胜 (过去式won)",
+          "example": "Can you say win?",
+          "breakdown": ""
+        }
       },
       {
         "en": "winner",
         "phonetic": "wınə(r)",
         "cn": "获胜的人(或队);成功者",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "沃嗯若",
+          "association": "巧妙联想：获胜的人(或队);成功者",
+          "example": "Can you say winner?",
+          "breakdown": ""
+        }
       },
       {
         "en": "ever",
         "phonetic": "evə(r)",
         "cn": "(进行比较时用于加强语气)以往任何时候",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "e舞若",
+          "association": "巧妙联想：(进行比较时用于加强语气)以往任何时候",
+          "example": "Can you say ever?",
+          "breakdown": ""
+        }
       },
       {
         "en": "exciting",
         "phonetic": "ık'saıtıŋ",
         "cn": "令人激动的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "克斯a特",
+          "association": "巧妙联想：令人激动的",
+          "example": "Can you say exciting?",
+          "breakdown": ""
+        }
       }
     ],
     "sentences": [
@@ -617,121 +923,241 @@ var UNITS = [
         "en": "cold",
         "phonetic": "kəʊld",
         "cn": "感冒",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "克尔德",
+          "association": "巧妙联想：感冒",
+          "example": "Can you say cold?",
+          "breakdown": ""
+        }
       },
       {
         "en": "ill",
         "phonetic": "ıl",
         "cn": "不舒服;有病",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "一偶",
+          "association": "生病(ill)了一个人躺着",
+          "example": "She feels ill today. 她今天不舒服。",
+          "breakdown": ""
+        }
       },
       {
         "en": "head",
         "phonetic": "hed",
         "cn": "头;头部",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "海的",
+          "association": "头(head)像海一样能装知识",
+          "example": "My head hurts. 我头疼。",
+          "breakdown": ""
+        }
       },
       {
         "en": "runny nose",
         "phonetic": "rʌni nəʊz",
         "cn": "流鼻涕",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "若嗯i嗯子",
+          "association": "巧妙联想：流鼻涕",
+          "example": "Can you say runny nose?",
+          "breakdown": ""
+        }
       },
       {
         "en": "soon",
         "phonetic": "su:n",
         "cn": "很快;马上",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯u嗯",
+          "association": "巧妙联想：很快;马上",
+          "example": "Can you say soon?",
+          "breakdown": ""
+        }
       },
       {
         "en": "fever",
         "phonetic": "fi:və(r)",
         "cn": "发烧;发热",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "夫i舞若",
+          "association": "巧妙联想：发烧;发热",
+          "example": "Can you say fever?",
+          "breakdown": ""
+        }
       },
       {
         "en": "cough",
         "phonetic": "kɒf",
         "cn": "咳嗽",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "克夫",
+          "association": "巧妙联想：咳嗽",
+          "example": "Can you say cough?",
+          "breakdown": ""
+        }
       },
       {
         "en": "discuss",
         "phonetic": "dı'skʌs",
         "cn": "讨论;商量",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "德斯克斯",
+          "association": "巧妙联想：讨论;商量",
+          "example": "Can you say discuss?",
+          "breakdown": ""
+        }
       },
       {
         "en": "diet",
         "phonetic": "daıət",
         "cn": "日常饮食",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "带特",
+          "association": "饮食(diet)要特别对待",
+          "example": "A healthy diet is important. 健康饮食很重要。",
+          "breakdown": ""
+        }
       },
       {
         "en": "stay up",
         "phonetic": "steı ʌp",
         "cn": "熬夜",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯得阿普",
+          "association": "熬夜(stay up)就是不睡觉",
+          "example": "Do not stay up too late! 别熬太晚！",
+          "breakdown": "stay(保持) + up(醒着)"
+        }
       },
       {
         "en": "cry",
         "phonetic": "kraı",
         "cn": "哭;哭泣",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "克若a",
+          "association": "巧妙联想：哭;哭泣",
+          "example": "Can you say cry?",
+          "breakdown": ""
+        }
       },
       {
         "en": "another",
         "phonetic": "ə'nʌðə(r)",
         "cn": "另一;不同的(人或事物)",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "嗯若",
+          "association": "巧妙联想：另一;不同的(人或事物)",
+          "example": "Can you say another?",
+          "breakdown": ""
+        }
       },
       {
         "en": "call",
         "phonetic": "kɔ:l",
         "cn": "(给……)打电话",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "克尔",
+          "association": "巧妙联想：(给……)打电话",
+          "example": "Can you say call?",
+          "breakdown": ""
+        }
       },
       {
         "en": "email",
         "phonetic": "i:meıl",
         "cn": "电子邮件",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "i母e尔",
+          "association": "巧妙联想：电子邮件",
+          "example": "Can you say email?",
+          "breakdown": ""
+        }
       },
       {
         "en": "unhappy",
         "phonetic": "un'hæpi",
         "cn": "不快乐的;难过的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "u嗯喝普i",
+          "association": "巧妙联想：不快乐的;难过的",
+          "example": "Can you say unhappy?",
+          "breakdown": ""
+        }
       },
       {
         "en": "glass",
         "phonetic": "gla:s",
         "cn": "一杯(的量);玻璃",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "格尔a斯",
+          "association": "巧妙联想：一杯(的量);玻璃",
+          "example": "Can you say glass?",
+          "breakdown": ""
+        }
       },
       {
         "en": "may",
         "phonetic": "meı",
         "cn": "也许;可能",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "母e",
+          "association": "巧妙联想：也许;可能",
+          "example": "Can you say may?",
+          "breakdown": ""
+        }
       },
       {
         "en": "add",
         "phonetic": "æd",
         "cn": "补充说;增加",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "德",
+          "association": "巧妙联想：补充说;增加",
+          "example": "Can you say add?",
+          "breakdown": ""
+        }
       },
       {
         "en": "video",
         "phonetic": "vıdıəʊ",
         "cn": "视频;录像",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "舞德",
+          "association": "巧妙联想：视频;录像",
+          "example": "Can you say video?",
+          "breakdown": ""
+        }
       },
       {
         "en": "better",
         "phonetic": "betə(r)",
         "cn": "舒畅些的;(病势)好转的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "布e特若",
+          "association": "巧妙联想：舒畅些的;(病势)好转的",
+          "example": "Can you say better?",
+          "breakdown": ""
+        }
       }
     ],
     "sentences": [
@@ -878,109 +1304,217 @@ var UNITS = [
         "en": "money",
         "phonetic": "mʌni",
         "cn": "钱",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "玛尼",
+          "association": "钱(money)要好好管理",
+          "example": "I saved my pocket money. 我攒了零花钱。",
+          "breakdown": ""
+        }
       },
       {
         "en": "pocket money",
         "phonetic": "pɒkıt mʌni",
         "cn": "零花钱",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "普克特母嗯i",
+          "association": "巧妙联想：零花钱",
+          "example": "Can you say pocket money?",
+          "breakdown": ""
+        }
       },
       {
         "en": "schoolbag",
         "phonetic": "sku:lbæg",
         "cn": "书书包",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "斯固百格",
+          "association": "书包(schoolbag)上学必背",
+          "example": "My schoolbag is heavy! 我的书包好重！",
+          "breakdown": "school(学校) + bag(包)"
+        }
       },
       {
         "en": "goods",
         "phonetic": "gʊdz",
         "cn": "商品",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "格德子",
+          "association": "巧妙联想：商品",
+          "example": "Can you say goods?",
+          "breakdown": ""
+        }
       },
       {
         "en": "drink",
         "phonetic": "drıŋk",
         "cn": "饮料",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "德若克",
+          "association": "巧妙联想：饮料",
+          "example": "Can you say drink?",
+          "breakdown": ""
+        }
       },
       {
         "en": "service",
         "phonetic": "s3:vıs",
         "cn": "服务",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯舞斯",
+          "association": "巧妙联想：服务",
+          "example": "Can you say service?",
+          "breakdown": ""
+        }
       },
       {
         "en": "haircut",
         "phonetic": "heəkʌt",
         "cn": "理发;发型",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "喝e克特",
+          "association": "巧妙联想：理发;发型",
+          "example": "Can you say haircut?",
+          "breakdown": ""
+        }
       },
       {
         "en": "microscope",
         "phonetic": "maıkrəskəʊp",
         "cn": "显微镜",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "麦克若斯扣普",
+          "association": "显微镜看微(micro)小世界",
+          "example": "Look under the microscope! 用显微镜看看！",
+          "breakdown": "micro(微小) + scope(镜)"
+        }
       },
       {
         "en": "lucky",
         "phonetic": "lʌki",
         "cn": "幸运的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "尔克i",
+          "association": "巧妙联想：幸运的",
+          "example": "Can you say lucky?",
+          "breakdown": ""
+        }
       },
       {
         "en": "save up",
         "phonetic": "seıv ʌp",
         "cn": "攒钱",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯e舞普",
+          "association": "巧妙联想：攒钱",
+          "example": "Can you say save up?",
+          "breakdown": ""
+        }
       },
       {
         "en": "sale",
         "phonetic": "seıl",
         "cn": "特价销售;出售",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯e尔",
+          "association": "巧妙联想：特价销售;出售",
+          "example": "Can you say sale?",
+          "breakdown": ""
+        }
       },
       {
         "en": "ticket",
         "phonetic": "tıkıt",
         "cn": "票",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "特克特",
+          "association": "巧妙联想：票",
+          "example": "Can you say ticket?",
+          "breakdown": ""
+        }
       },
       {
         "en": "manage",
         "phonetic": "mænıdʒ",
         "cn": "管理",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "母嗯德",
+          "association": "巧妙联想：管理",
+          "example": "Can you say manage?",
+          "breakdown": ""
+        }
       },
       {
         "en": "difficult",
         "phonetic": "dıfıkəlt",
         "cn": "困难的",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "德夫克尔特",
+          "association": "巧妙联想：困难的",
+          "example": "Can you say difficult?",
+          "breakdown": ""
+        }
       },
       {
         "en": "sell",
         "phonetic": "sel",
         "cn": "出售;售卖",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "斯e尔",
+          "association": "巧妙联想：出售;售卖",
+          "example": "Can you say sell?",
+          "breakdown": ""
+        }
       },
       {
         "en": "jar",
         "phonetic": "dʒɑ:(r)",
         "cn": "罐子",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "德若",
+          "association": "巧妙联想：罐子",
+          "example": "Can you say jar?",
+          "breakdown": ""
+        }
       },
       {
         "en": "half",
         "phonetic": "hɑ:f",
         "cn": "一半",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "喝夫",
+          "association": "巧妙联想：一半",
+          "example": "Can you say half?",
+          "breakdown": ""
+        }
       },
       {
         "en": "for example",
         "phonetic": "fə ıg'zɑ:mpl",
         "cn": "例如",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "夫格子母普尔",
+          "association": "巧妙联想：例如",
+          "example": "Can you say for example?",
+          "breakdown": ""
+        }
       }
     ],
     "sentences": [
@@ -1085,175 +1619,349 @@ var UNITS = [
         "en": "planet",
         "phonetic": "plænıt",
         "cn": "行星",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "普莱尼特",
+          "association": "行星(planet)在宇宙中旋转",
+          "example": "Earth is our planet. 地球是我们的行星。",
+          "breakdown": ""
+        }
       },
       {
         "en": "earth / Earth",
         "phonetic": "ɜ:θ",
         "cn": "地球",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "试试谐音",
+          "association": "巧妙联想：地球",
+          "example": "Can you say earth / Earth?",
+          "breakdown": ""
+        }
       },
       {
         "en": "sky",
         "phonetic": "skaı",
         "cn": "天;天空",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯盖",
+          "association": "天空(sky)一望无际",
+          "example": "The sky is so blue! 天空好蓝！",
+          "breakdown": ""
+        }
       },
       {
         "en": "daytime",
         "phonetic": "deıtaım",
         "cn": "白天",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "德e特a母",
+          "association": "巧妙联想：白天",
+          "example": "Can you say daytime?",
+          "breakdown": ""
+        }
       },
       {
         "en": "cloud",
         "phonetic": "klaʊd",
         "cn": "云",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "克劳德",
+          "association": "云(cloud)像棉花糖",
+          "example": "Look at that white cloud! 看那朵白云！",
+          "breakdown": ""
+        }
       },
       {
         "en": "moon / Moon",
         "phonetic": "mu:n",
         "cn": "月球;月亮;卫星",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "母u嗯",
+          "association": "巧妙联想：月球;月亮;卫星",
+          "example": "Can you say moon / Moon?",
+          "breakdown": ""
+        }
       },
       {
         "en": "star",
         "phonetic": "stɑ:(r)",
         "cn": "恒星;星",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "斯达",
+          "association": "星星(star)一闪一闪亮晶晶",
+          "example": "Twinkle twinkle little star. 一闪一闪小星星。",
+          "breakdown": ""
+        }
       },
       {
         "en": "space",
         "phonetic": "speıs",
         "cn": "太空;空间",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "斯贝斯",
+          "association": "太空(space)无限广阔",
+          "example": "Space is so big! 太空好大！",
+          "breakdown": ""
+        }
       },
       {
         "en": "outer space",
         "phonetic": "aʊtə(r) speıs",
         "cn": "外层空间;外太空",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "a特若斯普e",
+          "association": "巧妙联想：外层空间;外太空",
+          "example": "Can you say outer space?",
+          "breakdown": ""
+        }
       },
       {
         "en": "space station",
         "phonetic": "speıs steıʃn",
         "cn": "空间站",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯普e斯斯特",
+          "association": "巧妙联想：空间站",
+          "example": "Can you say space station?",
+          "breakdown": ""
+        }
       },
       {
         "en": "ocean",
         "phonetic": "əʊʃn",
         "cn": "大海;海洋",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "嗯",
+          "association": "巧妙联想：大海;海洋",
+          "example": "Can you say ocean?",
+          "breakdown": ""
+        }
       },
       {
         "en": "marble",
         "phonetic": "mɑ:bl",
         "cn": "(玻璃)弹子",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "母布尔",
+          "association": "巧妙联想：(玻璃)弹子",
+          "example": "Can you say marble?",
+          "breakdown": ""
+        }
       },
       {
         "en": "satellite",
         "phonetic": "sætəlaıt",
         "cn": "人造卫星",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯特尔a特",
+          "association": "巧妙联想：人造卫星",
+          "example": "Can you say satellite?",
+          "breakdown": ""
+        }
       },
       {
         "en": "soil",
         "phonetic": "sɔıl",
         "cn": "土壤",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "搜一偶",
+          "association": "土壤(soil)植物生长的家",
+          "example": "The soil is very rich. 土壤很肥沃。",
+          "breakdown": ""
+        }
       },
       {
         "en": "alien",
         "phonetic": "eıliən",
         "cn": "外星生物",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "诶里恩",
+          "association": "外星人(alien)来自外太空",
+          "example": "Do you believe in aliens? 你相信有外星人吗？",
+          "breakdown": ""
+        }
       },
       {
         "en": "sunrise",
         "phonetic": "sʌnraız",
         "cn": "日出",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯嗯若a子",
+          "association": "巧妙联想：日出",
+          "example": "Can you say sunrise?",
+          "breakdown": ""
+        }
       },
       {
         "en": "rover",
         "phonetic": "rəʊvə(r)",
         "cn": "探测器",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "肉窝",
+          "association": "火星车(rover)在火星漫游",
+          "example": "The rover is exploring Mars. 火星车在探索火星。",
+          "breakdown": ""
+        }
       },
       {
         "en": "into",
         "phonetic": "ıntə",
         "cn": "朝;进入",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "嗯特",
+          "association": "巧妙联想：朝;进入",
+          "example": "Can you say into?",
+          "breakdown": ""
+        }
       },
       {
         "en": "telescope",
         "phonetic": "telıskəʊp",
         "cn": "望远镜",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "特e尔斯克普",
+          "association": "巧妙联想：望远镜",
+          "example": "Can you say telescope?",
+          "breakdown": ""
+        }
       },
       {
         "en": "astronaut",
         "phonetic": "æstrənɔ:t",
         "cn": "宇航员;航天员",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "斯特若嗯特",
+          "association": "巧妙联想：宇航员;航天员",
+          "example": "Can you say astronaut?",
+          "breakdown": ""
+        }
       },
       {
         "en": "spaceship",
         "phonetic": "speısʃıp",
         "cn": "宇宙飞船",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "斯普e斯普",
+          "association": "巧妙联想：宇宙飞船",
+          "example": "Can you say spaceship?",
+          "breakdown": ""
+        }
       },
       {
         "en": "month",
         "phonetic": "mʌnθ",
         "cn": "月;月份",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "母嗯",
+          "association": "巧妙联想：月;月份",
+          "example": "Can you say month?",
+          "breakdown": ""
+        }
       },
       {
         "en": "Mars",
         "phonetic": "mɑ:z",
         "cn": "火星",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "玛斯",
+          "association": "火星(Mars)红色的星球",
+          "example": "Mars is a red planet. 火星是红色的行星。",
+          "breakdown": ""
+        }
       },
       {
         "en": "taikonaut",
         "phonetic": "taıkənɔ:t",
         "cn": "中国航天员",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "太空诺特",
+          "association": "中国航天员在太空遨游",
+          "example": "I want to be a taikonaut! 我想当航天员！",
+          "breakdown": "taikong(太空) + naut(航行者)"
+        }
       },
       {
         "en": "cloth",
         "phonetic": "klɒθ",
         "cn": "(一块)布;织物",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "克尔",
+          "association": "巧妙联想：(一块)布;织物",
+          "example": "Can you say cloth?",
+          "breakdown": ""
+        }
       },
       {
         "en": "toothpaste",
         "phonetic": "tu:θpeıst",
         "cn": "牙膏",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "特u普e斯特",
+          "association": "巧妙联想：牙膏",
+          "example": "Can you say toothpaste?",
+          "breakdown": ""
+        }
       },
       {
         "en": "question",
         "phonetic": "kwestʃən",
         "cn": "问题",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "快斯陈",
+          "association": "问题(question)要勇敢提出",
+          "example": "I have a question. 我有一个问题。",
+          "breakdown": ""
+        }
       },
       {
         "en": "sunset",
         "phonetic": "sʌnset",
         "cn": "日落",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "三赛特",
+          "association": "日落sun(太阳)+set(落下)",
+          "example": "The sunset is beautiful! 日落好美！",
+          "breakdown": "sun(太阳) + set(落下)"
+        }
       },
       {
         "en": "time",
         "phonetic": "taım",
         "cn": "次;回",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "泰母",
+          "association": "次/回(time)每一次都珍贵",
+          "example": "Next time you can try. 下次你可以试试。",
+          "breakdown": ""
+        }
       }
     ],
     "sentences": [
@@ -1408,175 +2116,349 @@ var UNITS = [
         "en": "power",
         "phonetic": "paʊə(r)",
         "cn": "能;能量",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "帕瓦",
+          "association": "能量(power)像大力水手吃菠菜",
+          "example": "The power is off! 停电了！",
+          "breakdown": ""
+        }
       },
       {
         "en": "electricity",
         "phonetic": "ı,lek'trısəti",
         "cn": "电",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "伊莱克崔色梯",
+          "association": "电(electricity)点亮世界",
+          "example": "We use electricity every day. 我们每天用电。",
+          "breakdown": ""
+        }
       },
       {
         "en": "solar",
         "phonetic": "səʊlə(r)",
         "cn": "太阳的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "搜乐",
+          "association": "太阳的(solar)来自太阳(sol)",
+          "example": "Solar energy is clean. 太阳能是清洁的。",
+          "breakdown": ""
+        }
       },
       {
         "en": "type",
         "phonetic": "taıp",
         "cn": "类型;种类",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "太普",
+          "association": "类型(type)各种各样",
+          "example": "What type of fruit is this? 这是什么水果？",
+          "breakdown": ""
+        }
       },
       {
         "en": "energy",
         "phonetic": "enədʒi",
         "cn": "能源",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "恩那吉",
+          "association": "能源(energy)驱动世界运转",
+          "example": "We need to save energy. 我们需要节约能源。",
+          "breakdown": ""
+        }
       },
       {
         "en": "source",
         "phonetic": "sɔ:s",
         "cn": "来源",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "索斯",
+          "association": "来源(source)从哪里来",
+          "example": "The Sun is a source of energy. 太阳是能源的来源。",
+          "breakdown": ""
+        }
       },
       {
         "en": "light",
         "phonetic": "laıt",
         "cn": "照亮",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "莱特",
+          "association": "照亮(light)带来光明",
+          "example": "Light the candle please. 请点亮蜡烛。",
+          "breakdown": ""
+        }
       },
       {
         "en": "heat",
         "phonetic": "hi:t",
         "cn": "加热;(使)变暖;热量",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "嘿特",
+          "association": "加热(heat)变热乎了",
+          "example": "Heat the water please. 请把水加热。",
+          "breakdown": ""
+        }
       },
       {
         "en": "cool",
         "phonetic": "ku:l",
         "cn": "(使)变凉;冷却",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "酷",
+          "association": "冷却(cool)变凉快好酷",
+          "example": "Let the tea cool down. 让茶凉一凉。",
+          "breakdown": ""
+        }
       },
       {
         "en": "run",
         "phonetic": "rʌn",
         "cn": "使运行",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "让",
+          "association": "使运行(run)像跑步一样转",
+          "example": "The machine is running. 机器在运转。",
+          "breakdown": ""
+        }
       },
       {
         "en": "resource",
         "phonetic": "rı'sɔ:s",
         "cn": "资源",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "瑞索斯",
+          "association": "资源(resource)很宝贵",
+          "example": "Water is a natural resource. 水是自然资源。",
+          "breakdown": ""
+        }
       },
       {
         "en": "run out",
         "phonetic": "rʌn aʊt",
         "cn": "用完",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "让奥特",
+          "association": "用完(run out)跑光了",
+          "example": "We ran out of water. 我们水用完了。",
+          "breakdown": "run(跑) + out(出去)"
+        }
       },
       {
         "en": "few",
         "phonetic": "fju:",
         "cn": "不多;很少 (比较级fewer)",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "费油",
+          "association": "很少(few)没几个",
+          "example": "Few people know this. 很少有人知道这个。",
+          "breakdown": ""
+        }
       },
       {
         "en": "change",
         "phonetic": "tʃeındʒ",
         "cn": "(使)不同;改变",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "趁局",
+          "association": "改变(change)趁局势变化",
+          "example": "Let us change the plan. 我们改变计划吧。",
+          "breakdown": ""
+        }
       },
       {
         "en": "quick",
         "phonetic": "kwık",
         "cn": "迅速的;快的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "快克",
+          "association": "迅速(quick)快如闪电",
+          "example": "Be quick! We are late! 快点！迟到了！",
+          "breakdown": ""
+        }
       },
       {
         "en": "shower",
         "phonetic": "ʃaʊə(r)",
         "cn": "淋浴",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "少沃",
+          "association": "淋浴(shower)冲洗干净",
+          "example": "I take a shower every day. 我每天淋浴。",
+          "breakdown": ""
+        }
       },
       {
         "en": "unplug",
         "phonetic": "ʌn'plʌg",
         "cn": "拔掉……的电源插头",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "安普拉格",
+          "association": "拔插头不(un)通电(plug)",
+          "example": "Unplug the TV when not using. 不用时拔掉电视插头。",
+          "breakdown": "un(不) + plug(插头)"
+        }
       },
       {
         "en": "difference",
         "phonetic": "dıfrəns",
         "cn": "差别;不同(之处)",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "地弗伦斯",
+          "association": "差别(difference)不同之处",
+          "example": "What is the difference? 差别是什么？",
+          "breakdown": ""
+        }
       },
       {
         "en": "reduce",
         "phonetic": "rı'dju:s",
         "cn": "减少",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "瑞丢斯",
+          "association": "减少(reduce)往下降",
+          "example": "Reduce plastic bags. 减少塑料袋。",
+          "breakdown": ""
+        }
       },
       {
         "en": "air conditioner",
         "phonetic": "eə kən'dıʃənə(r)",
         "cn": "空调机",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "爱尔肯迪申纳",
+          "association": "空调夏天救星",
+          "example": "Turn off the air conditioner. 关掉空调。",
+          "breakdown": "air(空气) + conditioner(调节器)"
+        }
       },
       {
         "en": "drive",
         "phonetic": "draıv",
         "cn": "驾驶;开车",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "拽舞",
+          "association": "开车(drive)掌握方向盘",
+          "example": "Can you drive a car? 你会开车吗？",
+          "breakdown": ""
+        }
       },
       {
         "en": "reuse",
         "phonetic": "ri:'ju:z",
         "cn": "再次使用;重复使用",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "瑞优子",
+          "association": "重复使用再(re)用(use)",
+          "example": "Reuse your water bottle. 重复使用水瓶。",
+          "breakdown": "re(再次) + use(使用)"
+        }
       },
       {
         "en": "own",
         "phonetic": "əʊn",
         "cn": "自己的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "欧恩",
+          "association": "自己的(own)东西自己做主",
+          "example": "I have my own room. 我有自己的房间。",
+          "breakdown": ""
+        }
       },
       {
         "en": "market",
         "phonetic": "mɑ:kıt",
         "cn": "集市;市场",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "马科特",
+          "association": "市场(market)买东西的地方",
+          "example": "Let us go to the market. 我们去市场吧。",
+          "breakdown": ""
+        }
       },
       {
         "en": "bottle",
         "phonetic": "bɒtl",
         "cn": "瓶子",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "包头",
+          "association": "瓶子(bottle)装水的容器",
+          "example": "Bring a water bottle. 带一个水瓶。",
+          "breakdown": ""
+        }
       },
       {
         "en": "top",
         "phonetic": "tɒp",
         "cn": "(位置、级别或程度)最高的",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "涛普",
+          "association": "最高的(top)在最上面",
+          "example": "I am at the top of the mountain! 我在山顶！",
+          "breakdown": ""
+        }
       },
       {
         "en": "useful",
         "phonetic": "ju:sfl",
         "cn": "有用的;有益的",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "优斯福",
+          "association": "有用的(useful)帮了大忙",
+          "example": "This book is very useful. 这本书很有用。",
+          "breakdown": "use(用) + ful(充满)"
+        }
       },
       {
         "en": "dirty",
         "phonetic": "dɜ:ti",
         "cn": "脏的",
-        "tips": "核心词汇"
+        "tips": "核心词汇",
+        "mnemonic": {
+          "homophone": "得踢",
+          "association": "脏的(dirty)需要清洗",
+          "example": "My hands are dirty. 我的手脏了。",
+          "breakdown": ""
+        }
       },
       {
         "en": "side",
         "phonetic": "saıd",
         "cn": "一面;一边",
-        "tips": ""
+        "tips": "",
+        "mnemonic": {
+          "homophone": "赛的",
+          "association": "一边(side)左边还是右边",
+          "example": "Stand by my side. 站在我这边。",
+          "breakdown": ""
+        }
       }
     ],
     "sentences": [
