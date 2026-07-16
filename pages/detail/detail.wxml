@@ -1,0 +1,105 @@
+<!-- ===================================
+   pages/detail/detail.wxml
+   核心功能页：词汇 Tab + 课文精读 Tab
+   =================================== -->
+<view class="container healing-bg">
+
+  <!-- 单元标题 -->
+  <view class="unit-header" style="background: {{unit.theme}}15;">
+    <text class="unit-icon">{{unit.icon}}</text>
+    <view class="unit-title">{{unit.title}}</view>
+    <view class="unit-subtitle">{{unit.subtitle}}</view>
+  </view>
+
+  <!-- Tab 切换栏 -->
+  <view class="tab-bar">
+    <view
+      class="tab-item {{activeTab === 'words' ? 'tab-active' : ''}}"
+      bindtap="switchTab"
+      data-tab="words"
+    >
+      核心词汇
+    </view>
+    <view
+      class="tab-item {{activeTab === 'sentences' ? 'tab-active' : ''}}"
+      bindtap="switchTab"
+      data-tab="sentences"
+    >
+      课文精读
+    </view>
+  </view>
+
+  <!-- ====== 核心词汇 Tab ====== -->
+  <view class="tab-content" wx:if="{{activeTab === 'words'}}">
+    <view
+      class="word-card card"
+      wx:for="{{unit.words}}"
+      wx:key="en"
+      style="border-left: 8rpx solid {{unit.theme}};"
+    >
+      <view class="word-main">
+        <!-- 英文单词大字 -->
+        <view class="word-en">{{item.en}}</view>
+        <!-- 发音按钮 -->
+        <view
+          class="speak-btn"
+          bindtap="playWord"
+          data-text="{{item.en}}"
+          style="background: {{unit.theme}};"
+        >
+          🔊
+        </view>
+      </view>
+      <!-- 音标 -->
+      <view class="word-phonetic">{{item.phonetic}}</view>
+      <!-- 中文释义 -->
+      <view class="word-cn">{{item.cn}}</view>
+      <!-- 记忆提示 -->
+      <view class="word-tips" wx:if="{{item.tips}}">💡 {{item.tips}}</view>
+    </view>
+  </view>
+
+  <!-- ====== 课文精读 Tab ====== -->
+  <view class="tab-content" wx:if="{{activeTab === 'sentences'}}">
+    <view
+      class="sentence-card card"
+      wx:for="{{unit.sentences}}"
+      wx:key="en"
+      wx:for-index="idx"
+    >
+      <!-- 句子头部：英文 + 发音按钮 -->
+      <view
+        class="sentence-row {{expandedIdx === idx ? 'sentence-highlight' : ''}}"
+        bindtap="toggleExpand"
+        data-idx="{{idx}}"
+      >
+        <view class="sentence-en">{{item.en}}</view>
+        <view
+          class="speak-btn speak-btn-sm"
+          catchtap="playSentence"
+          data-text="{{item.en}}"
+          style="background: {{unit.theme}};"
+        >
+          🔊
+        </view>
+      </view>
+
+      <!-- 展开区：中文翻译 + 意群拆解 -->
+      <view class="sentence-expand" wx:if="{{expandedIdx === idx}}">
+        <!-- 整句中文 -->
+        <view class="sentence-cn-full">{{item.cn}}</view>
+
+        <!-- 意群拆解 -->
+        <view class="chunks-title">📖 意群精读</view>
+        <view class="chunk-item" wx:for="{{item.chunks}}" wx:key="en" wx:for-item="chunk">
+          <view class="chunk-en">{{chunk.en}}</view>
+          <view class="chunk-arrow">→</view>
+          <view class="chunk-cn">{{chunk.cn}}</view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部留白 -->
+  <view class="footer-space"></view>
+</view>

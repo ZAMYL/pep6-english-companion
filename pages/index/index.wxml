@@ -1,0 +1,43 @@
+<!-- ===================================
+   pages/index/index.wxml
+   单元选择页 - 治愈系卡片列表
+   =================================== -->
+<view class="container healing-bg">
+  <!-- 顶部标题区 -->
+  <view class="header">
+    <view class="header-emoji">📚</view>
+    <view class="header-title">PEP六上英语</view>
+    <view class="header-subtitle">同步伴侣</view>
+    <view class="header-desc">六年级上册 · 人教新版</view>
+  </view>
+
+  <!-- 单元卡片列表 -->
+  <view class="unit-list">
+    <view
+      class="unit-card"
+      wx:for="{{units}}"
+      wx:key="id"
+      bindtap="goDetail"
+      data-unitid="{{item.id}}"
+      style="border-left: 8rpx solid {{item.theme}};"
+    >
+      <!-- 卡片左侧图标 -->
+      <view class="card-icon-wrap" style="background: {{item.theme}}20;">
+        <text class="card-icon">{{item.icon}}</text>
+      </view>
+
+      <!-- 卡片中间文字 -->
+      <view class="card-info">
+        <view class="card-title">{{item.title}}</view>
+        <view class="card-subtitle">{{item.subtitle}}</view>
+        <view class="card-count">{{item.words.length}} 个词汇 · {{item.sentences.length}} 个句子</view>
+      </view>
+
+      <!-- 卡片右侧箭头 -->
+      <view class="card-arrow" style="color: {{item.theme}};">▶</view>
+    </view>
+  </view>
+
+  <!-- 底部留白 -->
+  <view class="footer-space"></view>
+</view>

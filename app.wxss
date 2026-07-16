@@ -1,0 +1,57 @@
+/* ===================================
+   全局样式 - 治愈系配色
+   适合小学生，护眼温和
+   =================================== */
+
+page {
+  --green: #7EC8A0;
+  --green-light: #C5E8D0;
+  --green-pale: #E8F5EC;
+  --blue: #7EB8D4;
+  --blue-light: #C5DFEE;
+  --blue-pale: #E8F1F8;
+  --yellow: #F9D56E;
+  --yellow-light: #FEF0C8;
+  --orange: #F5A66E;
+  --gray-bg: #F0F7F4;
+  --gray-card: #FAFCF9;
+  --text-dark: #3D4F3F;
+  --text-mid: #6B7C6D;
+  --text-light: #9AAA9C;
+  --white: #FFFFFF;
+  --shadow: 0 4rpx 20rpx rgba(126, 200, 160, 0.15);
+  --radius: 20rpx;
+
+  background-color: var(--gray-bg);
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 28rpx;
+  color: var(--text-dark);
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+/* 通用按钮重置 */
+button {
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  line-height: inherit;
+}
+button::after {
+  border: none;
+}
+
+/* 卡片通用样式 */
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+/* 治愈系渐变背景 */
+.healing-bg {
+  background: linear-gradient(135deg, var(--green-pale) 0%, var(--blue-pale) 100%);
+}

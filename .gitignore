@@ -1,0 +1,21 @@
+# PDF page renders (large, not needed for project)
+page_*.png
+page_preview.png
+
+# Template files from WeChat tooling
+miniprogram/
+tsconfig.json
+package.json
+typings/
+
+# Dependencies
+node_modules/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+*.suo
+*.user
+
+# WeChat DevTools private config
+project.private.config.json

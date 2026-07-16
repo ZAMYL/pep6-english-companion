@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/detail/detail"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#7EC8A0",
+    "navigationBarTitleText": "PEP六上英语",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F0F7F4"
+  },
+  "sitemapLocation": "sitemap.json"
+}
