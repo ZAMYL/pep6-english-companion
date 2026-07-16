@@ -1,6 +1,5 @@
 // ===================================
 // 静态数据库 - PEP六上 含记忆锦囊
-// 谐音+联想+例句+拆词 全配齐
 // ===================================
 
 var UNITS = [
@@ -550,7 +549,7 @@ var UNITS = [
         "cn": "赛跑;速度竞赛",
         "tips": "",
         "mnemonic": {
-          "homophone": "若ei斯",
+          "homophone": "",
           "association": "巧妙联想：赛跑;速度竞赛",
           "example": "Can you say race?",
           "breakdown": ""
@@ -574,7 +573,7 @@ var UNITS = [
         "cn": "欢呼;加油",
         "tips": "",
         "mnemonic": {
-          "homophone": "特若",
+          "homophone": "",
           "association": "巧妙联想：欢呼;加油",
           "example": "Can you say cheer?",
           "breakdown": ""
@@ -586,7 +585,7 @@ var UNITS = [
         "cn": "书市",
         "tips": "",
         "mnemonic": {
-          "homophone": "布克夫e若",
+          "homophone": "",
           "association": "巧妙联想：书市",
           "example": "Can you say book fair?",
           "breakdown": ""
@@ -598,7 +597,7 @@ var UNITS = [
         "cn": "作家;作者",
         "tips": "",
         "mnemonic": {
-          "homophone": "若a特若",
+          "homophone": "",
           "association": "巧妙联想：作家;作者",
           "example": "Can you say writer?",
           "breakdown": ""
@@ -610,7 +609,7 @@ var UNITS = [
         "cn": "阅读 (过去式read /red/)",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "若i德",
+          "homophone": "",
           "association": "巧妙联想：阅读 (过去式read /red/)",
           "example": "Can you say read?",
           "breakdown": ""
@@ -622,7 +621,7 @@ var UNITS = [
         "cn": "做;使出现 (过去式made)",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "母e克",
+          "homophone": "",
           "association": "巧妙联想：做;使出现 (过去式made)",
           "example": "Can you say make?",
           "breakdown": ""
@@ -634,7 +633,7 @@ var UNITS = [
         "cn": "唱(歌);演唱 (过去式sang)",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "斯",
+          "homophone": "",
           "association": "巧妙联想：唱(歌);演唱 (过去式sang)",
           "example": "Can you say sing?",
           "breakdown": ""
@@ -646,7 +645,7 @@ var UNITS = [
         "cn": "穿;戴 (过去式wore)",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "沃e若",
+          "homophone": "",
           "association": "巧妙联想：穿;戴 (过去式wore)",
           "example": "Can you say wear?",
           "breakdown": ""
@@ -658,7 +657,7 @@ var UNITS = [
         "cn": "昨天",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "耶e斯特德e",
+          "homophone": "",
           "association": "巧妙联想：昨天",
           "example": "Can you say yesterday?",
           "breakdown": ""
@@ -670,7 +669,7 @@ var UNITS = [
         "cn": "通知",
         "tips": "",
         "mnemonic": {
-          "homophone": "嗯特斯",
+          "homophone": "",
           "association": "巧妙联想：通知",
           "example": "Can you say notice?",
           "breakdown": ""
@@ -682,7 +681,7 @@ var UNITS = [
         "cn": "醒;醒来 (过去式woke)",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "沃e克",
+          "homophone": "",
           "association": "巧妙联想：醒;醒来 (过去式woke)",
           "example": "Can you say wake?",
           "breakdown": ""
@@ -694,7 +693,7 @@ var UNITS = [
         "cn": "随后;后来",
         "tips": "",
         "mnemonic": {
-          "homophone": "尔e特若",
+          "homophone": "",
           "association": "巧妙联想：随后;后来",
           "example": "Can you say later?",
           "breakdown": ""
@@ -706,7 +705,7 @@ var UNITS = [
         "cn": "裁判",
         "tips": "",
         "mnemonic": {
-          "homophone": "德德",
+          "homophone": "",
           "association": "巧妙联想：裁判",
           "example": "Can you say judge?",
           "breakdown": ""
@@ -718,7 +717,7 @@ var UNITS = [
         "cn": "开始 (过去式began)",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "布格嗯",
+          "homophone": "",
           "association": "巧妙联想：开始 (过去式began)",
           "example": "Can you say begin?",
           "breakdown": ""
@@ -730,7 +729,7 @@ var UNITS = [
         "cn": "获胜 (过去式won)",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "沃嗯",
+          "homophone": "",
           "association": "巧妙联想：获胜 (过去式won)",
           "example": "Can you say win?",
           "breakdown": ""
@@ -742,7 +741,7 @@ var UNITS = [
         "cn": "获胜的人(或队);成功者",
         "tips": "",
         "mnemonic": {
-          "homophone": "沃嗯若",
+          "homophone": "",
           "association": "巧妙联想：获胜的人(或队);成功者",
           "example": "Can you say winner?",
           "breakdown": ""
@@ -754,7 +753,7 @@ var UNITS = [
         "cn": "(进行比较时用于加强语气)以往任何时候",
         "tips": "",
         "mnemonic": {
-          "homophone": "e舞若",
+          "homophone": "",
           "association": "巧妙联想：(进行比较时用于加强语气)以往任何时候",
           "example": "Can you say ever?",
           "breakdown": ""
@@ -766,7 +765,7 @@ var UNITS = [
         "cn": "令人激动的",
         "tips": "",
         "mnemonic": {
-          "homophone": "克斯a特",
+          "homophone": "",
           "association": "巧妙联想：令人激动的",
           "example": "Can you say exciting?",
           "breakdown": ""
@@ -925,7 +924,7 @@ var UNITS = [
         "cn": "感冒",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "克尔德",
+          "homophone": "",
           "association": "巧妙联想：感冒",
           "example": "Can you say cold?",
           "breakdown": ""
@@ -961,7 +960,7 @@ var UNITS = [
         "cn": "流鼻涕",
         "tips": "",
         "mnemonic": {
-          "homophone": "若嗯i嗯子",
+          "homophone": "",
           "association": "巧妙联想：流鼻涕",
           "example": "Can you say runny nose?",
           "breakdown": ""
@@ -973,7 +972,7 @@ var UNITS = [
         "cn": "很快;马上",
         "tips": "",
         "mnemonic": {
-          "homophone": "斯u嗯",
+          "homophone": "",
           "association": "巧妙联想：很快;马上",
           "example": "Can you say soon?",
           "breakdown": ""
@@ -985,7 +984,7 @@ var UNITS = [
         "cn": "发烧;发热",
         "tips": "",
         "mnemonic": {
-          "homophone": "夫i舞若",
+          "homophone": "",
           "association": "巧妙联想：发烧;发热",
           "example": "Can you say fever?",
           "breakdown": ""
@@ -997,7 +996,7 @@ var UNITS = [
         "cn": "咳嗽",
         "tips": "",
         "mnemonic": {
-          "homophone": "克夫",
+          "homophone": "",
           "association": "巧妙联想：咳嗽",
           "example": "Can you say cough?",
           "breakdown": ""
@@ -1009,7 +1008,7 @@ var UNITS = [
         "cn": "讨论;商量",
         "tips": "",
         "mnemonic": {
-          "homophone": "德斯克斯",
+          "homophone": "",
           "association": "巧妙联想：讨论;商量",
           "example": "Can you say discuss?",
           "breakdown": ""
@@ -1045,7 +1044,7 @@ var UNITS = [
         "cn": "哭;哭泣",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "克若a",
+          "homophone": "",
           "association": "巧妙联想：哭;哭泣",
           "example": "Can you say cry?",
           "breakdown": ""
@@ -1057,7 +1056,7 @@ var UNITS = [
         "cn": "另一;不同的(人或事物)",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "嗯若",
+          "homophone": "",
           "association": "巧妙联想：另一;不同的(人或事物)",
           "example": "Can you say another?",
           "breakdown": ""
@@ -1069,7 +1068,7 @@ var UNITS = [
         "cn": "(给……)打电话",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "克尔",
+          "homophone": "",
           "association": "巧妙联想：(给……)打电话",
           "example": "Can you say call?",
           "breakdown": ""
@@ -1081,7 +1080,7 @@ var UNITS = [
         "cn": "电子邮件",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "i母e尔",
+          "homophone": "",
           "association": "巧妙联想：电子邮件",
           "example": "Can you say email?",
           "breakdown": ""
@@ -1093,7 +1092,7 @@ var UNITS = [
         "cn": "不快乐的;难过的",
         "tips": "",
         "mnemonic": {
-          "homophone": "u嗯喝普i",
+          "homophone": "",
           "association": "巧妙联想：不快乐的;难过的",
           "example": "Can you say unhappy?",
           "breakdown": ""
@@ -1105,7 +1104,7 @@ var UNITS = [
         "cn": "一杯(的量);玻璃",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "格尔a斯",
+          "homophone": "",
           "association": "巧妙联想：一杯(的量);玻璃",
           "example": "Can you say glass?",
           "breakdown": ""
@@ -1117,7 +1116,7 @@ var UNITS = [
         "cn": "也许;可能",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "母e",
+          "homophone": "",
           "association": "巧妙联想：也许;可能",
           "example": "Can you say may?",
           "breakdown": ""
@@ -1129,7 +1128,7 @@ var UNITS = [
         "cn": "补充说;增加",
         "tips": "",
         "mnemonic": {
-          "homophone": "德",
+          "homophone": "",
           "association": "巧妙联想：补充说;增加",
           "example": "Can you say add?",
           "breakdown": ""
@@ -1141,7 +1140,7 @@ var UNITS = [
         "cn": "视频;录像",
         "tips": "",
         "mnemonic": {
-          "homophone": "舞德",
+          "homophone": "",
           "association": "巧妙联想：视频;录像",
           "example": "Can you say video?",
           "breakdown": ""
@@ -1153,7 +1152,7 @@ var UNITS = [
         "cn": "舒畅些的;(病势)好转的",
         "tips": "",
         "mnemonic": {
-          "homophone": "布e特若",
+          "homophone": "",
           "association": "巧妙联想：舒畅些的;(病势)好转的",
           "example": "Can you say better?",
           "breakdown": ""
@@ -1318,7 +1317,7 @@ var UNITS = [
         "cn": "零花钱",
         "tips": "",
         "mnemonic": {
-          "homophone": "普克特母嗯i",
+          "homophone": "",
           "association": "巧妙联想：零花钱",
           "example": "Can you say pocket money?",
           "breakdown": ""
@@ -1342,7 +1341,7 @@ var UNITS = [
         "cn": "商品",
         "tips": "",
         "mnemonic": {
-          "homophone": "格德子",
+          "homophone": "",
           "association": "巧妙联想：商品",
           "example": "Can you say goods?",
           "breakdown": ""
@@ -1354,7 +1353,7 @@ var UNITS = [
         "cn": "饮料",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "德若克",
+          "homophone": "",
           "association": "巧妙联想：饮料",
           "example": "Can you say drink?",
           "breakdown": ""
@@ -1366,7 +1365,7 @@ var UNITS = [
         "cn": "服务",
         "tips": "",
         "mnemonic": {
-          "homophone": "斯舞斯",
+          "homophone": "",
           "association": "巧妙联想：服务",
           "example": "Can you say service?",
           "breakdown": ""
@@ -1378,7 +1377,7 @@ var UNITS = [
         "cn": "理发;发型",
         "tips": "",
         "mnemonic": {
-          "homophone": "喝e克特",
+          "homophone": "",
           "association": "巧妙联想：理发;发型",
           "example": "Can you say haircut?",
           "breakdown": ""
@@ -1402,7 +1401,7 @@ var UNITS = [
         "cn": "幸运的",
         "tips": "",
         "mnemonic": {
-          "homophone": "尔克i",
+          "homophone": "",
           "association": "巧妙联想：幸运的",
           "example": "Can you say lucky?",
           "breakdown": ""
@@ -1414,7 +1413,7 @@ var UNITS = [
         "cn": "攒钱",
         "tips": "",
         "mnemonic": {
-          "homophone": "斯e舞普",
+          "homophone": "",
           "association": "巧妙联想：攒钱",
           "example": "Can you say save up?",
           "breakdown": ""
@@ -1426,7 +1425,7 @@ var UNITS = [
         "cn": "特价销售;出售",
         "tips": "",
         "mnemonic": {
-          "homophone": "斯e尔",
+          "homophone": "",
           "association": "巧妙联想：特价销售;出售",
           "example": "Can you say sale?",
           "breakdown": ""
@@ -1438,7 +1437,7 @@ var UNITS = [
         "cn": "票",
         "tips": "",
         "mnemonic": {
-          "homophone": "特克特",
+          "homophone": "",
           "association": "巧妙联想：票",
           "example": "Can you say ticket?",
           "breakdown": ""
@@ -1450,7 +1449,7 @@ var UNITS = [
         "cn": "管理",
         "tips": "",
         "mnemonic": {
-          "homophone": "母嗯德",
+          "homophone": "",
           "association": "巧妙联想：管理",
           "example": "Can you say manage?",
           "breakdown": ""
@@ -1462,7 +1461,7 @@ var UNITS = [
         "cn": "困难的",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "德夫克尔特",
+          "homophone": "",
           "association": "巧妙联想：困难的",
           "example": "Can you say difficult?",
           "breakdown": ""
@@ -1474,7 +1473,7 @@ var UNITS = [
         "cn": "出售;售卖",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "斯e尔",
+          "homophone": "",
           "association": "巧妙联想：出售;售卖",
           "example": "Can you say sell?",
           "breakdown": ""
@@ -1486,7 +1485,7 @@ var UNITS = [
         "cn": "罐子",
         "tips": "",
         "mnemonic": {
-          "homophone": "德若",
+          "homophone": "",
           "association": "巧妙联想：罐子",
           "example": "Can you say jar?",
           "breakdown": ""
@@ -1498,7 +1497,7 @@ var UNITS = [
         "cn": "一半",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "喝夫",
+          "homophone": "",
           "association": "巧妙联想：一半",
           "example": "Can you say half?",
           "breakdown": ""
@@ -1510,7 +1509,7 @@ var UNITS = [
         "cn": "例如",
         "tips": "",
         "mnemonic": {
-          "homophone": "夫格子母普尔",
+          "homophone": "",
           "association": "巧妙联想：例如",
           "example": "Can you say for example?",
           "breakdown": ""
@@ -1657,7 +1656,7 @@ var UNITS = [
         "cn": "白天",
         "tips": "",
         "mnemonic": {
-          "homophone": "德e特a母",
+          "homophone": "",
           "association": "巧妙联想：白天",
           "example": "Can you say daytime?",
           "breakdown": ""
@@ -1717,7 +1716,7 @@ var UNITS = [
         "cn": "外层空间;外太空",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "a特若斯普e",
+          "homophone": "",
           "association": "巧妙联想：外层空间;外太空",
           "example": "Can you say outer space?",
           "breakdown": ""
@@ -1729,7 +1728,7 @@ var UNITS = [
         "cn": "空间站",
         "tips": "",
         "mnemonic": {
-          "homophone": "斯普e斯斯特",
+          "homophone": "",
           "association": "巧妙联想：空间站",
           "example": "Can you say space station?",
           "breakdown": ""
@@ -1741,7 +1740,7 @@ var UNITS = [
         "cn": "大海;海洋",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "嗯",
+          "homophone": "",
           "association": "巧妙联想：大海;海洋",
           "example": "Can you say ocean?",
           "breakdown": ""
@@ -1753,7 +1752,7 @@ var UNITS = [
         "cn": "(玻璃)弹子",
         "tips": "",
         "mnemonic": {
-          "homophone": "母布尔",
+          "homophone": "",
           "association": "巧妙联想：(玻璃)弹子",
           "example": "Can you say marble?",
           "breakdown": ""
@@ -1765,7 +1764,7 @@ var UNITS = [
         "cn": "人造卫星",
         "tips": "",
         "mnemonic": {
-          "homophone": "斯特尔a特",
+          "homophone": "",
           "association": "巧妙联想：人造卫星",
           "example": "Can you say satellite?",
           "breakdown": ""
@@ -1801,7 +1800,7 @@ var UNITS = [
         "cn": "日出",
         "tips": "",
         "mnemonic": {
-          "homophone": "斯嗯若a子",
+          "homophone": "",
           "association": "巧妙联想：日出",
           "example": "Can you say sunrise?",
           "breakdown": ""
@@ -1825,7 +1824,7 @@ var UNITS = [
         "cn": "朝;进入",
         "tips": "",
         "mnemonic": {
-          "homophone": "嗯特",
+          "homophone": "",
           "association": "巧妙联想：朝;进入",
           "example": "Can you say into?",
           "breakdown": ""
@@ -1837,7 +1836,7 @@ var UNITS = [
         "cn": "望远镜",
         "tips": "",
         "mnemonic": {
-          "homophone": "特e尔斯克普",
+          "homophone": "",
           "association": "巧妙联想：望远镜",
           "example": "Can you say telescope?",
           "breakdown": ""
@@ -1849,7 +1848,7 @@ var UNITS = [
         "cn": "宇航员;航天员",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "斯特若嗯特",
+          "homophone": "",
           "association": "巧妙联想：宇航员;航天员",
           "example": "Can you say astronaut?",
           "breakdown": ""
@@ -1861,7 +1860,7 @@ var UNITS = [
         "cn": "宇宙飞船",
         "tips": "",
         "mnemonic": {
-          "homophone": "斯普e斯普",
+          "homophone": "",
           "association": "巧妙联想：宇宙飞船",
           "example": "Can you say spaceship?",
           "breakdown": ""
@@ -1873,7 +1872,7 @@ var UNITS = [
         "cn": "月;月份",
         "tips": "核心词汇",
         "mnemonic": {
-          "homophone": "母嗯",
+          "homophone": "",
           "association": "巧妙联想：月;月份",
           "example": "Can you say month?",
           "breakdown": ""
@@ -1909,7 +1908,7 @@ var UNITS = [
         "cn": "(一块)布;织物",
         "tips": "",
         "mnemonic": {
-          "homophone": "克尔",
+          "homophone": "",
           "association": "巧妙联想：(一块)布;织物",
           "example": "Can you say cloth?",
           "breakdown": ""
@@ -1921,7 +1920,7 @@ var UNITS = [
         "cn": "牙膏",
         "tips": "",
         "mnemonic": {
-          "homophone": "特u普e斯特",
+          "homophone": "",
           "association": "巧妙联想：牙膏",
           "example": "Can you say toothpaste?",
           "breakdown": ""
@@ -2876,4 +2875,4 @@ var IRREGULAR_VERBS = [
   }
 ];
 
-module.exports = { UNITS: UNITS, IRREGULAR_VERBS: IRREGULAR_VERBS };
+module.exports={UNITS:UNITS,IRREGULAR_VERBS:IRREGULAR_VERBS};

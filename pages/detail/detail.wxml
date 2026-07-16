@@ -39,7 +39,7 @@
 
       <!-- 记忆锦囊内容 -->
       <view class="mnemonic-box" wx:if="{{mnemonicOpenIdx === widx}}">
-        <view class="mnemonic-row">
+        <view class="mnemonic-row" wx:if="{{item.mnemonic.homophone}}">
           <text class="mnemonic-label">🗣️ 谐音</text>
           <text class="mnemonic-value">{{item.mnemonic.homophone}}</text>
         </view>
