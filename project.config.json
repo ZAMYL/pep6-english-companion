@@ -1,6 +1,6 @@
 {
   "description": "PEP六上英语同步伴侣",
-  "miniprogramRoot": "",
+  "miniprogramRoot": "./",
   "compileType": "miniprogram",
   "setting": {
     "babelSetting": {
@@ -39,7 +39,7 @@
   },
   "libVersion": "trial",
   "packOptions": {
-    "ignore": [],
+    "ignore": ["miniprogram"],
     "include": []
   },
   "appid": "wx53dd2644df44c0af"
