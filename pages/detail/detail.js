@@ -12,7 +12,6 @@ Page({
   },
 
   audioCtx: null,
-  _playingToast: null,
 
   onLoad(options) {
     const unitId = options.unitId;
@@ -37,36 +36,47 @@ Page({
     this.setData({ activeTab: tab, expandedIdx: -1 });
   },
 
+  // ---- 词汇发音 ----
   playWord(e) {
-    const text = e.currentTarget.dataset.text;
-    this._playAudio(text, '词汇');
+    var text = e.currentTarget.dataset.text;
+    this._playAudio(text);
+    wx.showToast({ title: '正在发音...', icon: 'none', duration: 600 });
   },
 
+  // ---- 课文整句发音 ----
   playSentence(e) {
-    const text = e.currentTarget.dataset.text;
-    this._playAudio(text, '句子');
+    var text = e.currentTarget.dataset.text;
+    this._playAudio(text);
+    wx.showToast({ title: '正在朗读...', icon: 'none', duration: 600 });
   },
 
+  // ---- 意群片段发音（太短会降级播整句） ----
   playChunk(e) {
-    const text = e.currentTarget.dataset.text;
-    this._playAudio(text, '');
+    var text = e.currentTarget.dataset.text;
+    var sentenceText = e.currentTarget.dataset.sentence || text;
+
+    // 意群太短（< 4 个词）有道 TTS 会 500，直接用整句
+    var wordCount = text.trim().split(/\s+/).length;
+    if (wordCount < 4) {
+      text = sentenceText;
+    }
+
+    this._playAudio(text);
   },
 
   // ---- 内部：有道 TTS 播放 ----
-  _playAudio(text, label) {
+  _playAudio(text) {
     if (!text) return;
 
-    // 清理文本：去掉特殊引号、多余符号，避免 URL 编码问题
     var clean = text
       .replace(/[\u201c\u201d]/g, '"')
       .replace(/[\u2018\u2019]/g, "'")
       .replace(/[;；]/g, ',')
       .trim();
 
-    // 文本太长时分段（有道单次限制约 200 字符）
-    var maxLen = 180;
-    if (clean.length > maxLen) {
-      clean = clean.substring(0, maxLen).replace(/\s+\S*$/, '');
+    // 超长截断
+    if (clean.length > 200) {
+      clean = clean.substring(0, 200).replace(/\s+\S*$/, '');
     }
 
     // 停掉旧音频
@@ -77,49 +87,38 @@ Page({
     }
 
     var url = 'https://dict.youdao.com/dictvoice?type=1&audio=' + encodeURIComponent(clean);
-    console.log('[TTS]', url);
+    console.log('[TTS]', clean.substring(0, 40));
 
     var audio = wx.createInnerAudioContext();
     audio.src = url;
     audio.obeyMuteSwitch = false;
 
-    // 播放提示
-    if (label) {
-      wx.showToast({ title: '正在朗读' + label + '...', icon: 'none', duration: 600 });
-    }
+    audio.onError((err) => {
+      console.error('[TTS] 播放失败 errCode=' + (err ? err.errCode : '?'));
 
-    audio.onCanplay(() => {
-      audio.play();
-    });
+      // 域名拦截
+      if (err && err.errCode === 10001) {
+        wx.showToast({ title: '请在详情-本地设置中勾选"不校验合法域名"', icon: 'none', duration: 2500 });
+      } else {
+        wx.showToast({ title: '发音失败，请重试', icon: 'none', duration: 1200 });
+      }
 
-    audio.onPlay(() => {
-      console.log('[TTS] playing');
+      try { audio.destroy(); } catch (e) {}
+      if (this.audioCtx === audio) this.audioCtx = null;
     });
 
     audio.onEnded(() => {
-      console.log('[TTS] ended');
       try { audio.destroy(); } catch (e) {}
       if (this.audioCtx === audio) this.audioCtx = null;
     });
 
-    audio.onError((err) => {
-      console.error('[TTS] error:', JSON.stringify(err));
-      var msg = '发音失败';
-      if (err && err.errCode === 10001) {
-        msg = '请关闭开发者工具中的"不校验合法域名"开关';
-      }
-      wx.showToast({ title: msg, icon: 'none', duration: 1500 });
-      try { audio.destroy(); } catch (e) {}
-      if (this.audioCtx === audio) this.audioCtx = null;
-    });
-
-    // 直接播放（有 onCanplay 兜底）
     audio.play();
     this.audioCtx = audio;
   },
 
+  // ---- 课文句子展开 / 收起 ----
   toggleExpand(e) {
-    const idx = e.currentTarget.dataset.idx;
+    var idx = e.currentTarget.dataset.idx;
     this.setData({
       expandedIdx: this.data.expandedIdx === idx ? -1 : idx
     });

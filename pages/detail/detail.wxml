@@ -87,7 +87,7 @@
           <view
             class="speak-btn speak-btn-xs"
             catchtap="playChunk"
-            data-text="{{chunk.en}}"
+            data-text="{{chunk.en}}" data-sentence="{{item.en}}"
             style="background: {{unit.theme}};"
           >🔊</view>
           <view class="chunk-arrow">→</view>
