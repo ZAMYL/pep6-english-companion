@@ -56,7 +56,7 @@ Page({
 
   _playAudio(text) {
     if (!text) return;
-    var clean = text.replace(/[.,!?;:'"()\[\]{}…—–\-]/g, ' ').replace(/\s+/g, ' ').trim();
+    var clean = text.replace(/[.,!?;:'"()\-]/g, ' ').replace(/\s+/g, ' ').trim();
     if (clean.length > 180) clean = clean.substring(0, 180).replace(/\s+\S*$/, '');
     if (!clean) return;
 
@@ -69,7 +69,18 @@ Page({
     var audio = wx.createInnerAudioContext();
     audio.src = 'https://dict.youdao.com/dictvoice?le=en&type=1&audio=' + encodeURIComponent(clean);
     audio.obeyMuteSwitch = false;
-    audio.autoplay = true;
+
+    audio.onError(function(err) {
+      console.error('TTS error:', clean.substring(0, 30), err.errMsg);
+      try { audio.destroy(); } catch (e) {}
+      if (this.audioCtx === audio) this.audioCtx = null;
+    }.bind(this));
+
+    audio.onEnded(function() {
+      try { audio.destroy(); } catch (e) {}
+      if (this.audioCtx === audio) this.audioCtx = null;
+    }.bind(this));
+
     audio.play();
     this.audioCtx = audio;
   },
