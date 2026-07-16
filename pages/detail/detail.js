@@ -25,6 +25,8 @@ Page({
         });
         if (unit.reading && unit.reading.passages) {
           unit.reading.passages.forEach(function(p) {
+            var sents = p.text.match(/[^.!?]+[.!?]+/g) || [p.text];
+            p.sentences = sents.map(function(s) { return s.trim(); });
             p.starsStr = p.stars > 0 ? new Array(p.stars + 1).join('★') : '';
           });
         }
@@ -66,58 +68,6 @@ Page({
     var text = e.currentTarget.dataset.text;
     this._playAudio(text);
     wx.showToast({ title: '🔊 朗读中', icon: 'none', duration: 800 });
-  },
-
-  // ---- 内部：有道 TTS 播放 ----
-  _playAudio(text) {
-    if (!text) return;
-
-    var clean = text
-      .replace(/[\u201c\u201d]/g, '"')
-      .replace(/[\u2018\u2019]/g, "'")
-      .replace(/[;；]/g, ',')
-      .trim();
-
-    // 超长截断
-    if (clean.length > 200) {
-      clean = clean.substring(0, 200).replace(/\s+\S*$/, '');
-    }
-
-    // 停掉旧音频
-    if (this.audioCtx) {
-      try { this.audioCtx.stop(); } catch (e) {}
-      try { this.audioCtx.destroy(); } catch (e) {}
-      this.audioCtx = null;
-    }
-
-    var url = 'https://dict.youdao.com/dictvoice?type=1&audio=' + encodeURIComponent(clean);
-    console.log('[TTS]', clean.substring(0, 40));
-
-    var audio = wx.createInnerAudioContext();
-    audio.src = url;
-    audio.obeyMuteSwitch = false;
-
-    audio.onError((err) => {
-      console.error('[TTS] 播放失败 errCode=' + (err ? err.errCode : '?'));
-
-      // 域名拦截
-      if (err && err.errCode === 10001) {
-        wx.showToast({ title: '请在详情-本地设置中勾选"不校验合法域名"', icon: 'none', duration: 2500 });
-      } else {
-        wx.showToast({ title: '发音失败，请重试', icon: 'none', duration: 1200 });
-      }
-
-      try { audio.destroy(); } catch (e) {}
-      if (this.audioCtx === audio) this.audioCtx = null;
-    });
-
-    audio.onEnded(() => {
-      try { audio.destroy(); } catch (e) {}
-      if (this.audioCtx === audio) this.audioCtx = null;
-    });
-
-    audio.play();
-    this.audioCtx = audio;
   },
 
   // ---- 记忆锦囊展开 / 收起 ----

@@ -93,6 +93,26 @@
 .rp-text { font-size: 26rpx; color: #3D4F3F; line-height: 2; overflow-wrap: break-word; margin-bottom: 16rpx; }
 .rp-text-cn { font-size: 24rpx; color: #9AAA9C; line-height: 1.8; padding: 16rpx 20rpx; background: #F5F9F6; border-radius: 10rpx; overflow-wrap: break-word; }
 
+/* 阅读逐句解析 */
+.reading-sentence {
+  display: flex;
+  align-items: flex-start;
+  gap: 10rpx;
+  padding: 12rpx 14rpx;
+  margin-bottom: 6rpx;
+  background: #FAFDFB;
+  border-radius: 10rpx;
+  border-left: 3rpx solid #7EC8A0;
+}
+
+.rs-text {
+  flex: 1;
+  font-size: 24rpx;
+  color: #3D4F3F;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
 /* 思考题 */
 .reading-questions { background: #FFFAF0; border-radius: 16rpx; padding: 24rpx; margin-bottom: 18rpx; }
 .rq-title { font-size: 24rpx; font-weight: 700; color: #E8A87C; margin-bottom: 14rpx; }
