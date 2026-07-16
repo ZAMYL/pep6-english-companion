@@ -1,245 +1,1997 @@
 // ===================================
 // 静态数据库 - 新版人教PEP六年级上册
-// 预留数据源，等待后续填充
+// 数据来源：2024新版PEP六年级上册课本
 // ===================================
 
-// 数据结构说明（供后续填充参考）：
-// 
-// 每个单元包含：
-//   - id: 单元编号
-//   - title: 单元标题（中英双语）
-//   - theme: 主题色（十六进制）
-//   - icon: 图标 Emoji
-//   - words: 核心词汇列表
-//       - en: 英文单词
-//       - phonetic: 音标
-//       - cn: 中文释义
-//       - tips: 记忆提示
-//   - sentences: 课文句子列表
-//       - en: 英文句子
-//       - cn: 中文翻译
-//       - chunks: 意群拆解 [{ en, cn }]
-
-const UNITS = [
+var UNITS = [
   {
-    id: 'u1',
-    title: 'Unit 1',
-    subtitle: 'How can I get there?',
-    icon: '🗺️',
-    theme: '#7EC8A0',
-    words: [
-      { en: 'science', phonetic: '/ˈsaɪəns/', cn: '科学', tips: 'museum = 博物馆，连起来记：science museum 科学博物馆' },
-      { en: 'museum', phonetic: '/mjuːˈziːəm/', cn: '博物馆', tips: '注意发音，mu-se-um 三个音节' },
-      { en: 'post office', phonetic: '/pəʊst ˈɒfɪs/', cn: '邮局', tips: 'post 邮寄 + office 办公室' },
-      { en: 'bookstore', phonetic: '/ˈbʊkstɔː(r)/', cn: '书店', tips: 'book 书 + store 商店 = 书店' },
-      { en: 'cinema', phonetic: '/ˈsɪnəmə/', cn: '电影院', tips: '也可以说 movie theater' },
-      { en: 'hospital', phonetic: '/ˈhɒspɪtl/', cn: '医院', tips: '注意 p 不发音，读作 hos-pi-tal' },
-      { en: 'crossing', phonetic: '/ˈkrɒsɪŋ/', cn: '十字路口', tips: 'cross 穿过 + ing' },
-      { en: 'turn', phonetic: '/tɜːn/', cn: '转弯', tips: 'turn left 左转 / turn right 右转' },
-      { en: 'left', phonetic: '/left/', cn: '左边', tips: '左手 L 形帮助记忆' },
-      { en: 'straight', phonetic: '/streɪt/', cn: '直走', tips: 'go straight 直走' }
+    "id": "u1",
+    "title": "Unit 1",
+    "subtitle": "How was your weekend?",
+    "theme": "#FF8C94",
+    "icon": "🏖️",
+    "words": [
+      {
+        "en": "was",
+        "phonetic": "wəz",
+        "cn": "be的第一和第三人称单数过去式",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "climb",
+        "phonetic": "klaım",
+        "cn": "攀登;爬",
+        "tips": ""
+      },
+      {
+        "en": "kilometre",
+        "phonetic": "kıləmi:tə(r)",
+        "cn": "千米;公里 (=km)",
+        "tips": ""
+      },
+      {
+        "en": "gingerbread house",
+        "phonetic": "dzındzəbred haʊs",
+        "cn": "姜饼屋",
+        "tips": ""
+      },
+      {
+        "en": "send",
+        "phonetic": "send",
+        "cn": "邮寄;发送",
+        "tips": ""
+      },
+      {
+        "en": "go",
+        "phonetic": "gəu",
+        "cn": "去;走 (过去式went)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "thousand",
+        "phonetic": "θauznd",
+        "cn": "一千",
+        "tips": ""
+      },
+      {
+        "en": "clay",
+        "phonetic": "klei",
+        "cn": "黏土;陶土",
+        "tips": ""
+      },
+      {
+        "en": "see",
+        "phonetic": "si:",
+        "cn": "看见 (过去式saw)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "village",
+        "phonetic": "vılıd3",
+        "cn": "村庄;村镇",
+        "tips": ""
+      },
+      {
+        "en": "eat",
+        "phonetic": "i:t",
+        "cn": "吃 (过去式ate)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "dry",
+        "phonetic": "draı",
+        "cn": "干的",
+        "tips": ""
+      },
+      {
+        "en": "take",
+        "phonetic": "teik",
+        "cn": "做(某个动作;和名词连用代替某个动词, 过去式took)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "view",
+        "phonetic": "vju:",
+        "cn": "景色",
+        "tips": ""
+      },
+      {
+        "en": "inspiring",
+        "phonetic": "ın'spaıərın",
+        "cn": "鼓舞人心的",
+        "tips": ""
+      },
+      {
+        "en": "bamboo",
+        "phonetic": "bæm'bu:",
+        "cn": "竹;竹子",
+        "tips": ""
+      },
+      {
+        "en": "pumpkin",
+        "phonetic": "pampkin",
+        "cn": "南瓜",
+        "tips": ""
+      },
+      {
+        "en": "restaurant",
+        "phonetic": "restront",
+        "cn": "餐馆;餐厅",
+        "tips": ""
+      },
+      {
+        "en": "airport",
+        "phonetic": "eəpɔ:t",
+        "cn": "机场",
+        "tips": ""
+      },
+      {
+        "en": "New Zealand",
+        "phonetic": "nju: 'zi:lənd",
+        "cn": "新西兰",
+        "tips": ""
+      },
+      {
+        "en": "Hong Kong-Zhuhai-Macao Bridge",
+        "phonetic": "hɒŋ kɒŋ ʒu:haı məkæo brıdʒ",
+        "cn": "港珠澳大桥",
+        "tips": ""
+      },
+      {
+        "en": "Paris",
+        "phonetic": "pæris",
+        "cn": "巴黎",
+        "tips": ""
+      },
+      {
+        "en": "Eiffel Tower",
+        "phonetic": "aıfəl taʊə(r)",
+        "cn": "埃菲尔铁塔",
+        "tips": ""
+      },
+      {
+        "en": "Terracotta Warriors",
+        "phonetic": "terəkɒtə wɔrıəz",
+        "cn": "兵马俑",
+        "tips": ""
+      },
+      {
+        "en": "Jinggangshan Revolution Museum",
+        "phonetic": "dʒıŋgɑːŋʃɑːn revəlu:ʃn mju:ziəm",
+        "cn": "井冈山革命博物馆",
+        "tips": ""
+      },
+      {
+        "en": "the Red Army",
+        "phonetic": "ðə red ɑːmi",
+        "cn": "红军",
+        "tips": ""
+      }
     ],
-    sentences: [
-      { en: "Where is the science museum?", cn: "科学博物馆在哪里？", chunks: [
-        { en: "Where is", cn: "在哪里" },
-        { en: "the science museum", cn: "科学博物馆" }
-      ]},
-      { en: "It's near the library.", cn: "它在图书馆附近。", chunks: [
-        { en: "It's", cn: "它在" },
-        { en: "near the library", cn: "图书馆附近" }
-      ]},
-      { en: "How can we get there?", cn: "我们怎么到那里去？", chunks: [
-        { en: "How can we", cn: "我们怎么" },
-        { en: "get there", cn: "到那里" }
-      ]},
-      { en: "Turn left at the bookstore.", cn: "在书店左转。", chunks: [
-        { en: "Turn left", cn: "左转" },
-        { en: "at the bookstore", cn: "在书店" }
-      ]}
+    "sentences": [
+      {
+        "en": "How was your weekend?",
+        "cn": "你周末过得怎么样？",
+        "chunks": [
+          {
+            "en": "How was",
+            "cn": "怎么样"
+          },
+          {
+            "en": "your weekend?",
+            "cn": "你周末？"
+          }
+        ]
+      },
+      {
+        "en": "It was great! I climbed the Great Wall.",
+        "cn": "非常棒！我去爬长城了。",
+        "chunks": [
+          {
+            "en": "It was great!",
+            "cn": "非常棒！"
+          },
+          {
+            "en": "I climbed",
+            "cn": "我爬了"
+          },
+          {
+            "en": "the Great Wall.",
+            "cn": "长城。"
+          }
+        ]
+      },
+      {
+        "en": "What did you do, Peter?",
+        "cn": "你做什么了，彼得？",
+        "chunks": [
+          {
+            "en": "What did you do,",
+            "cn": "你做什么了，"
+          },
+          {
+            "en": "Peter?",
+            "cn": "彼得？"
+          }
+        ]
+      },
+      {
+        "en": "I visited the \"Gingerbread House\" last Saturday.",
+        "cn": "我上个星期六去参观“姜饼屋”了。",
+        "chunks": [
+          {
+            "en": "I visited",
+            "cn": "我参观了"
+          },
+          {
+            "en": "the \"Gingerbread House\"",
+            "cn": "姜饼屋"
+          },
+          {
+            "en": "last Saturday.",
+            "cn": "上个星期六。"
+          }
+        ]
+      },
+      {
+        "en": "Where did you go over the summer holidays, Binbin?",
+        "cn": "你暑假去哪儿了，斌斌？",
+        "chunks": [
+          {
+            "en": "Where did you go",
+            "cn": "你去了哪里"
+          },
+          {
+            "en": "over the summer holidays,",
+            "cn": "暑假期间，"
+          },
+          {
+            "en": "Binbin?",
+            "cn": "斌斌？"
+          }
+        ]
+      },
+      {
+        "en": "I went to Xi'an with my family.",
+        "cn": "我和家人去西安了。",
+        "chunks": [
+          {
+            "en": "I went to Xi'an",
+            "cn": "我去了西安"
+          },
+          {
+            "en": "with my family.",
+            "cn": "和家人一起。"
+          }
+        ]
+      },
+      {
+        "en": "What did you do there?",
+        "cn": "你们在那儿做了些什么？",
+        "chunks": [
+          {
+            "en": "What did you do",
+            "cn": "你们做了什么"
+          },
+          {
+            "en": "there?",
+            "cn": "那里？"
+          }
+        ]
+      },
+      {
+        "en": "We went to see the Terracotta Warriors.",
+        "cn": "我们去看兵马俑了。",
+        "chunks": [
+          {
+            "en": "We went to see",
+            "cn": "我们去看了"
+          },
+          {
+            "en": "the Terracotta Warriors.",
+            "cn": "兵马俑。"
+          }
+        ]
+      },
+      {
+        "en": "What else did you do?",
+        "cn": "你们还做什么了？",
+        "chunks": [
+          {
+            "en": "What else",
+            "cn": "还有什么"
+          },
+          {
+            "en": "did you do?",
+            "cn": "你们做了？"
+          }
+        ]
+      }
     ]
   },
   {
-    id: 'u2',
-    title: 'Unit 2',
-    subtitle: 'Ways to go to school',
-    icon: '🚌',
-    theme: '#7EB8D4',
-    words: [
-      { en: 'on foot', phonetic: '/ɒn fʊt/', cn: '步行', tips: '走路去 = go on foot' },
-      { en: 'by bus', phonetic: '/baɪ bʌs/', cn: '乘公交车', tips: 'by + 交通工具 = 乘坐某种交通工具' },
-      { en: 'by bike', phonetic: '/baɪ baɪk/', cn: '骑自行车', tips: 'bike = bicycle 的简称' },
-      { en: 'by subway', phonetic: '/baɪ ˈsʌbweɪ/', cn: '乘地铁', tips: '英国也说 underground 或 tube' },
-      { en: 'by taxi', phonetic: '/baɪ ˈtæksi/', cn: '乘出租车', tips: 'taxi = cab 出租车' },
-      { en: 'by train', phonetic: '/baɪ treɪn/', cn: '乘火车', tips: 'train station 火车站' },
-      { en: 'slow down', phonetic: '/sləʊ daʊn/', cn: '慢下来', tips: 'slow 慢 + down 向下' },
-      { en: 'stop', phonetic: '/stɒp/', cn: '停下来', tips: 'bus stop 公交站' },
-      { en: 'wait', phonetic: '/weɪt/', cn: '等待', tips: 'wait for... 等待某物/某人' },
-      { en: 'traffic lights', phonetic: '/ˈtræfɪk laɪts/', cn: '交通信号灯', tips: 'red light 停，green light 走' }
+    "id": "u2",
+    "title": "Unit 2",
+    "subtitle": "Mid-Autumn Festival",
+    "theme": "#FFB347",
+    "icon": "🥮",
+    "words": [
+      {
+        "en": "paste",
+        "phonetic": "peist",
+        "cn": "粘贴",
+        "tips": ""
+      },
+      {
+        "en": "dress",
+        "phonetic": "dres",
+        "cn": "穿衣服",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "gala",
+        "phonetic": "ga:lə",
+        "cn": "演出;庆典",
+        "tips": ""
+      },
+      {
+        "en": "count down",
+        "phonetic": "kaʊnt daʊn",
+        "cn": "倒计时",
+        "tips": ""
+      },
+      {
+        "en": "marathon",
+        "phonetic": "mærəθən",
+        "cn": "马拉松赛跑",
+        "tips": ""
+      },
+      {
+        "en": "as",
+        "phonetic": "æz",
+        "cn": "作为",
+        "tips": ""
+      },
+      {
+        "en": "race",
+        "phonetic": "reis",
+        "cn": "赛跑;速度竞赛",
+        "tips": ""
+      },
+      {
+        "en": "run",
+        "phonetic": "rʌn",
+        "cn": "跑;奔跑 (过去式ran)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "cheer",
+        "phonetic": "tʃıə(r)",
+        "cn": "欢呼;加油",
+        "tips": ""
+      },
+      {
+        "en": "book fair",
+        "phonetic": "bʊk feə(r)",
+        "cn": "书市",
+        "tips": ""
+      },
+      {
+        "en": "writer",
+        "phonetic": "raıtə(r)",
+        "cn": "作家;作者",
+        "tips": ""
+      },
+      {
+        "en": "read",
+        "phonetic": "ri:d",
+        "cn": "阅读 (过去式read /red/)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "make",
+        "phonetic": "meık",
+        "cn": "做;使出现 (过去式made)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "sing",
+        "phonetic": "sıŋ",
+        "cn": "唱(歌);演唱 (过去式sang)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "wear",
+        "phonetic": "weə(r)",
+        "cn": "穿;戴 (过去式wore)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "yesterday",
+        "phonetic": "jestədeı",
+        "cn": "昨天",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "notice",
+        "phonetic": "nəʊtıs",
+        "cn": "通知",
+        "tips": ""
+      },
+      {
+        "en": "wake",
+        "phonetic": "weık",
+        "cn": "醒;醒来 (过去式woke)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "later",
+        "phonetic": "leıtə(r)",
+        "cn": "随后;后来",
+        "tips": ""
+      },
+      {
+        "en": "judge",
+        "phonetic": "dʒʌdʒ",
+        "cn": "裁判",
+        "tips": ""
+      },
+      {
+        "en": "begin",
+        "phonetic": "bı'gın",
+        "cn": "开始 (过去式began)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "win",
+        "phonetic": "wın",
+        "cn": "获胜 (过去式won)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "winner",
+        "phonetic": "wınə(r)",
+        "cn": "获胜的人(或队);成功者",
+        "tips": ""
+      },
+      {
+        "en": "ever",
+        "phonetic": "evə(r)",
+        "cn": "(进行比较时用于加强语气)以往任何时候",
+        "tips": ""
+      },
+      {
+        "en": "exciting",
+        "phonetic": "ık'saıtıŋ",
+        "cn": "令人激动的",
+        "tips": ""
+      }
     ],
-    sentences: [
-      { en: "How do you come to school?", cn: "你怎么来学校的？", chunks: [
-        { en: "How do you", cn: "你怎么" },
-        { en: "come to school", cn: "来学校" }
-      ]},
-      { en: "I usually come on foot.", cn: "我通常步行来。", chunks: [
-        { en: "I usually come", cn: "我通常来" },
-        { en: "on foot", cn: "步行" }
-      ]},
-      { en: "In the USA people on bikes must wear a helmet.", cn: "在美国，骑自行车的人必须戴头盔。", chunks: [
-        { en: "In the USA", cn: "在美国" },
-        { en: "people on bikes", cn: "骑自行车的人" },
-        { en: "must wear a helmet", cn: "必须戴头盔" }
-      ]},
-      { en: "Don't go at the red light!", cn: "红灯时不要走！", chunks: [
-        { en: "Don't go", cn: "不要走" },
-        { en: "at the red light", cn: "在红灯时" }
-      ]}
+    "sentences": [
+      {
+        "en": "How was your Mid-Autumn Festival holiday, Binbin?",
+        "cn": "你中秋假期过得怎么样，斌斌？",
+        "chunks": [
+          {
+            "en": "How was",
+            "cn": "怎么样"
+          },
+          {
+            "en": "your Mid-Autumn Festival holiday,",
+            "cn": "你中秋假期，"
+          },
+          {
+            "en": "Binbin?",
+            "cn": "斌斌？"
+          }
+        ]
+      },
+      {
+        "en": "It was great!",
+        "cn": "非常棒！",
+        "chunks": [
+          {
+            "en": "It was great!",
+            "cn": "非常棒！"
+          }
+        ]
+      },
+      {
+        "en": "Did you take a trip?",
+        "cn": "你们去旅行了吗？",
+        "chunks": [
+          {
+            "en": "Did you take",
+            "cn": "你们去了"
+          },
+          {
+            "en": "a trip?",
+            "cn": "旅行吗？"
+          }
+        ]
+      },
+      {
+        "en": "No, we didn't.",
+        "cn": "不，我们没有。",
+        "chunks": [
+          {
+            "en": "No, we didn't.",
+            "cn": "不，我们没有。"
+          }
+        ]
+      },
+      {
+        "en": "Did you eat mooncakes?",
+        "cn": "你们吃月饼了吗？",
+        "chunks": [
+          {
+            "en": "Did you eat",
+            "cn": "你们吃了"
+          },
+          {
+            "en": "mooncakes?",
+            "cn": "月饼吗？"
+          }
+        ]
+      },
+      {
+        "en": "Yes, we did.",
+        "cn": "是的，吃了。",
+        "chunks": [
+          {
+            "en": "Yes, we did.",
+            "cn": "是的，吃了。"
+          }
+        ]
+      },
+      {
+        "en": "My mother and I went to a marathon on Sunday.",
+        "cn": "我和妈妈上周日参加了一场马拉松活动。",
+        "chunks": [
+          {
+            "en": "My mother and I",
+            "cn": "我和妈妈"
+          },
+          {
+            "en": "went to a marathon",
+            "cn": "参加了一场马拉松"
+          },
+          {
+            "en": "on Sunday.",
+            "cn": "上周日。"
+          }
+        ]
+      },
+      {
+        "en": "What did you like about it?",
+        "cn": "你喜欢这个活动的哪个方面？",
+        "chunks": [
+          {
+            "en": "What did you like",
+            "cn": "你喜欢什么"
+          },
+          {
+            "en": "about it?",
+            "cn": "关于它？"
+          }
+        ]
+      },
+      {
+        "en": "I liked watching the runners.",
+        "cn": "我喜欢看参赛者（跑步）。",
+        "chunks": [
+          {
+            "en": "I liked",
+            "cn": "我喜欢"
+          },
+          {
+            "en": "watching the runners.",
+            "cn": "看参赛者跑步。"
+          }
+        ]
+      },
+      {
+        "en": "What did you do last weekend?",
+        "cn": "你上周末做什么了？",
+        "chunks": [
+          {
+            "en": "What did you do",
+            "cn": "你做了什么"
+          },
+          {
+            "en": "last weekend?",
+            "cn": "上周末？"
+          }
+        ]
+      }
     ]
   },
   {
-    id: 'u3',
-    title: 'Unit 3',
-    subtitle: 'My weekend plan',
-    icon: '📅',
-    theme: '#F9D56E',
-    words: [
-      { en: 'visit', phonetic: '/ˈvɪzɪt/', cn: '拜访', tips: 'visit my grandparents 看望爷爷奶奶' },
-      { en: 'film', phonetic: '/fɪlm/', cn: '电影', tips: '美式常用 movie' },
-      { en: 'trip', phonetic: '/trɪp/', cn: '旅行', tips: 'take a trip 去旅行' },
-      { en: 'supermarket', phonetic: '/ˈsuːpəmɑːkɪt/', cn: '超市', tips: 'super 超级 + market 市场' },
-      { en: 'evening', phonetic: '/ˈiːvnɪŋ/', cn: '傍晚', tips: 'in the evening 在傍晚' },
-      { en: 'tonight', phonetic: '/təˈnaɪt/', cn: '今晚', tips: 'to + night = 今晚' },
-      { en: 'tomorrow', phonetic: '/təˈmɒrəʊ/', cn: '明天', tips: 'see you tomorrow 明天见' },
-      { en: 'dictionary', phonetic: '/ˈdɪkʃənri/', cn: '字典', tips: 'dic-tion-a-ry 四个音节' },
-      { en: 'comic book', phonetic: '/ˈkɒmɪk bʊk/', cn: '漫画书', tips: 'comic 连环画 + book 书' },
-      { en: 'word book', phonetic: '/wɜːd bʊk/', cn: '单词书', tips: 'word 单词 + book 书' }
+    "id": "u3",
+    "title": "Unit 3",
+    "subtitle": "Healthy Life",
+    "theme": "#77DD77",
+    "icon": "🍎",
+    "words": [
+      {
+        "en": "cold",
+        "phonetic": "kəʊld",
+        "cn": "感冒",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "ill",
+        "phonetic": "ıl",
+        "cn": "不舒服;有病",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "head",
+        "phonetic": "hed",
+        "cn": "头;头部",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "runny nose",
+        "phonetic": "rʌni nəʊz",
+        "cn": "流鼻涕",
+        "tips": ""
+      },
+      {
+        "en": "soon",
+        "phonetic": "su:n",
+        "cn": "很快;马上",
+        "tips": ""
+      },
+      {
+        "en": "fever",
+        "phonetic": "fi:və(r)",
+        "cn": "发烧;发热",
+        "tips": ""
+      },
+      {
+        "en": "cough",
+        "phonetic": "kɒf",
+        "cn": "咳嗽",
+        "tips": ""
+      },
+      {
+        "en": "discuss",
+        "phonetic": "dı'skʌs",
+        "cn": "讨论;商量",
+        "tips": ""
+      },
+      {
+        "en": "diet",
+        "phonetic": "daıət",
+        "cn": "日常饮食",
+        "tips": ""
+      },
+      {
+        "en": "stay up",
+        "phonetic": "steı ʌp",
+        "cn": "熬夜",
+        "tips": ""
+      },
+      {
+        "en": "cry",
+        "phonetic": "kraı",
+        "cn": "哭;哭泣",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "another",
+        "phonetic": "ə'nʌðə(r)",
+        "cn": "另一;不同的(人或事物)",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "call",
+        "phonetic": "kɔ:l",
+        "cn": "(给……)打电话",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "email",
+        "phonetic": "i:meıl",
+        "cn": "电子邮件",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "unhappy",
+        "phonetic": "un'hæpi",
+        "cn": "不快乐的;难过的",
+        "tips": ""
+      },
+      {
+        "en": "glass",
+        "phonetic": "gla:s",
+        "cn": "一杯(的量);玻璃",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "may",
+        "phonetic": "meı",
+        "cn": "也许;可能",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "add",
+        "phonetic": "æd",
+        "cn": "补充说;增加",
+        "tips": ""
+      },
+      {
+        "en": "video",
+        "phonetic": "vıdıəʊ",
+        "cn": "视频;录像",
+        "tips": ""
+      },
+      {
+        "en": "better",
+        "phonetic": "betə(r)",
+        "cn": "舒畅些的;(病势)好转的",
+        "tips": ""
+      }
     ],
-    sentences: [
-      { en: "What are you going to do tomorrow?", cn: "你明天打算做什么？", chunks: [
-        { en: "What are you going to do", cn: "你打算做什么" },
-        { en: "tomorrow", cn: "明天" }
-      ]},
-      { en: "I'm going to have an art lesson.", cn: "我打算上一节美术课。", chunks: [
-        { en: "I'm going to", cn: "我打算" },
-        { en: "have an art lesson", cn: "上一节美术课" }
-      ]},
-      { en: "We're going to draw some pictures in Renmin Park.", cn: "我们打算去人民公园画画。", chunks: [
-        { en: "We're going to", cn: "我们打算" },
-        { en: "draw some pictures", cn: "画一些画" },
-        { en: "in Renmin Park", cn: "在人民公园" }
-      ]},
-      { en: "Have a good time!", cn: "玩得开心！", chunks: [
-        { en: "Have a good time", cn: "玩得开心" }
-      ]}
+    "sentences": [
+      {
+        "en": "How do you feel?",
+        "cn": "你感觉怎么样？",
+        "chunks": [
+          {
+            "en": "How do you feel?",
+            "cn": "你感觉怎么样？"
+          }
+        ]
+      },
+      {
+        "en": "I feel ill. My head hurts and I have a runny nose.",
+        "cn": "我感觉不太好。我头痛还流鼻涕。",
+        "chunks": [
+          {
+            "en": "I feel ill.",
+            "cn": "我感觉不太好。"
+          },
+          {
+            "en": "My head hurts",
+            "cn": "我头痛"
+          },
+          {
+            "en": "and I have a runny nose.",
+            "cn": "还流鼻涕。"
+          }
+        ]
+      },
+      {
+        "en": "I'm sorry to hear that. Maybe you should see a doctor.",
+        "cn": "对此我感到难过。也许你应该看看医生。",
+        "chunks": [
+          {
+            "en": "I'm sorry to hear that.",
+            "cn": "对此我感到难过。"
+          },
+          {
+            "en": "Maybe you should",
+            "cn": "也许你应该"
+          },
+          {
+            "en": "see a doctor.",
+            "cn": "看看医生。"
+          }
+        ]
+      },
+      {
+        "en": "How can we live a healthy life?",
+        "cn": "我们怎样才能过健康的生活？",
+        "chunks": [
+          {
+            "en": "How can we live",
+            "cn": "我们怎样才能过"
+          },
+          {
+            "en": "a healthy life?",
+            "cn": "健康的生活？"
+          }
+        ]
+      },
+      {
+        "en": "We need to eat healthy food. We should exercise too.",
+        "cn": "我们需要吃健康的食物。我们还需要运动。",
+        "chunks": [
+          {
+            "en": "We need to eat",
+            "cn": "我们需要吃"
+          },
+          {
+            "en": "healthy food.",
+            "cn": "健康的食物。"
+          },
+          {
+            "en": "We should exercise too.",
+            "cn": "我们还需要运动。"
+          }
+        ]
+      },
+      {
+        "en": "Have a healthy diet.",
+        "cn": "（保持）健康的饮食。",
+        "chunks": [
+          {
+            "en": "Have",
+            "cn": "保持"
+          },
+          {
+            "en": "a healthy diet.",
+            "cn": "健康的饮食。"
+          }
+        ]
+      },
+      {
+        "en": "Don't stay up late.",
+        "cn": "不要熬夜。",
+        "chunks": [
+          {
+            "en": "Don't stay up late.",
+            "cn": "不要熬夜。"
+          }
+        ]
+      },
+      {
+        "en": "Think about happy things.",
+        "cn": "想开心的事情。",
+        "chunks": [
+          {
+            "en": "Think about",
+            "cn": "想"
+          },
+          {
+            "en": "happy things.",
+            "cn": "开心的事情。"
+          }
+        ]
+      },
+      {
+        "en": "Join clubs and teams.",
+        "cn": "加入俱乐部和团队。",
+        "chunks": [
+          {
+            "en": "Join",
+            "cn": "加入"
+          },
+          {
+            "en": "clubs and teams.",
+            "cn": "俱乐部和团队。"
+          }
+        ]
+      }
     ]
   },
   {
-    id: 'u4',
-    title: 'Unit 4',
-    subtitle: 'I have a pen pal',
-    icon: '✉️',
-    theme: '#F5A66E',
-    words: [
-      { en: 'pen pal', phonetic: '/pen pæl/', cn: '笔友', tips: 'pen 笔 + pal 朋友' },
-      { en: 'hobby', phonetic: '/ˈhɒbi/', cn: '爱好', tips: '复数是 hobbies，y 变 i 加 es' },
-      { en: 'jasmine', phonetic: '/ˈdʒæzmɪn/', cn: '茉莉花', tips: '一种花的名字' },
-      { en: 'idea', phonetic: '/aɪˈdɪə/', cn: '想法', tips: 'Good idea! 好主意！' },
-      { en: 'amazing', phonetic: '/əˈmeɪzɪŋ/', cn: '令人惊奇的', tips: 'amaze 使惊奇 + ing' },
-      { en: 'shall', phonetic: '/ʃæl/', cn: '将要', tips: 'Shall we...? 我们...好吗？' },
-      { en: 'goal', phonetic: '/ɡəʊl/', cn: '目标', tips: '也可指足球的球门' },
-      { en: 'join', phonetic: '/dʒɔɪn/', cn: '加入', tips: 'join us 加入我们' },
-      { en: 'club', phonetic: '/klʌb/', cn: '俱乐部', tips: 'English club 英语俱乐部' },
-      { en: 'share', phonetic: '/ʃeə(r)/', cn: '分享', tips: 'share with... 和某人分享' }
+    "id": "u4",
+    "title": "Unit 4",
+    "subtitle": "Spending Wisely",
+    "theme": "#89CFF0",
+    "icon": "💰",
+    "words": [
+      {
+        "en": "money",
+        "phonetic": "mʌni",
+        "cn": "钱",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "pocket money",
+        "phonetic": "pɒkıt mʌni",
+        "cn": "零花钱",
+        "tips": ""
+      },
+      {
+        "en": "schoolbag",
+        "phonetic": "sku:lbæg",
+        "cn": "书书包",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "goods",
+        "phonetic": "gʊdz",
+        "cn": "商品",
+        "tips": ""
+      },
+      {
+        "en": "drink",
+        "phonetic": "drıŋk",
+        "cn": "饮料",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "service",
+        "phonetic": "s3:vıs",
+        "cn": "服务",
+        "tips": ""
+      },
+      {
+        "en": "haircut",
+        "phonetic": "heəkʌt",
+        "cn": "理发;发型",
+        "tips": ""
+      },
+      {
+        "en": "microscope",
+        "phonetic": "maıkrəskəʊp",
+        "cn": "显微镜",
+        "tips": ""
+      },
+      {
+        "en": "lucky",
+        "phonetic": "lʌki",
+        "cn": "幸运的",
+        "tips": ""
+      },
+      {
+        "en": "save up",
+        "phonetic": "seıv ʌp",
+        "cn": "攒钱",
+        "tips": ""
+      },
+      {
+        "en": "sale",
+        "phonetic": "seıl",
+        "cn": "特价销售;出售",
+        "tips": ""
+      },
+      {
+        "en": "ticket",
+        "phonetic": "tıkıt",
+        "cn": "票",
+        "tips": ""
+      },
+      {
+        "en": "manage",
+        "phonetic": "mænıdʒ",
+        "cn": "管理",
+        "tips": ""
+      },
+      {
+        "en": "difficult",
+        "phonetic": "dıfıkəlt",
+        "cn": "困难的",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "sell",
+        "phonetic": "sel",
+        "cn": "出售;售卖",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "jar",
+        "phonetic": "dʒɑ:(r)",
+        "cn": "罐子",
+        "tips": ""
+      },
+      {
+        "en": "half",
+        "phonetic": "hɑ:f",
+        "cn": "一半",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "for example",
+        "phonetic": "fə ıg'zɑ:mpl",
+        "cn": "例如",
+        "tips": ""
+      }
     ],
-    sentences: [
-      { en: "What are your hobbies?", cn: "你的爱好是什么？", chunks: [
-        { en: "What are", cn: "什么是" },
-        { en: "your hobbies", cn: "你的爱好" }
-      ]},
-      { en: "I like reading stories.", cn: "我喜欢读故事。", chunks: [
-        { en: "I like", cn: "我喜欢" },
-        { en: "reading stories", cn: "读故事" }
-      ]},
-      { en: "Does he live in Sydney?", cn: "他住在悉尼吗？", chunks: [
-        { en: "Does he live", cn: "他住" },
-        { en: "in Sydney", cn: "在悉尼" }
-      ]},
-      { en: "No, he doesn't.", cn: "不，他不是。", chunks: [
-        { en: "No, he doesn't", cn: "不，他不是" }
-      ]}
+    "sentences": [
+      {
+        "en": "How are you going to spend it?",
+        "cn": "你打算怎么花（这些钱）？",
+        "chunks": [
+          {
+            "en": "How are you going to",
+            "cn": "你打算怎么"
+          },
+          {
+            "en": "spend it?",
+            "cn": "花它？"
+          }
+        ]
+      },
+      {
+        "en": "I'm going to buy a schoolbag.",
+        "cn": "我打算买一个书包。",
+        "chunks": [
+          {
+            "en": "I'm going to buy",
+            "cn": "我打算买"
+          },
+          {
+            "en": "a schoolbag.",
+            "cn": "一个书包。"
+          }
+        ]
+      },
+      {
+        "en": "I also want to buy some books;",
+        "cn": "我还想买一些书。",
+        "chunks": [
+          {
+            "en": "I also want to buy",
+            "cn": "我还想买"
+          },
+          {
+            "en": "some books;",
+            "cn": "一些书；"
+          }
+        ]
+      },
+      {
+        "en": "What else are you going to buy?",
+        "cn": "你还打算买什么？",
+        "chunks": [
+          {
+            "en": "What else",
+            "cn": "还有什么"
+          },
+          {
+            "en": "are you going to buy?",
+            "cn": "你打算买？"
+          }
+        ]
+      },
+      {
+        "en": "I'm going to buy a pair of sunglasses for Grandpa.",
+        "cn": "我打算给爷爷买一副太阳镜。",
+        "chunks": [
+          {
+            "en": "I'm going to buy",
+            "cn": "我打算买"
+          },
+          {
+            "en": "a pair of sunglasses",
+            "cn": "一副太阳镜"
+          },
+          {
+            "en": "for Grandpa.",
+            "cn": "给爷爷。"
+          }
+        ]
+      },
+      {
+        "en": "I also want to buy a microscope.",
+        "cn": "我还想买一个显微镜。",
+        "chunks": [
+          {
+            "en": "I also want to buy",
+            "cn": "我还想买"
+          },
+          {
+            "en": "a microscope.",
+            "cn": "一个显微镜。"
+          }
+        ]
+      }
     ]
   },
   {
-    id: 'u5',
-    title: 'Unit 5',
-    subtitle: 'What does he do?',
-    icon: '👨‍⚕️',
-    theme: '#A78BFA',
-    words: [
-      { en: 'factory', phonetic: '/ˈfæktri/', cn: '工厂', tips: 'factory worker 工厂工人' },
-      { en: 'worker', phonetic: '/ˈwɜːkə(r)/', cn: '工人', tips: 'work 工作 + er = 工人' },
-      { en: 'postman', phonetic: '/ˈpəʊstmən/', cn: '邮递员', tips: 'post 邮件 + man 人' },
-      { en: 'businessman', phonetic: '/ˈbɪznəsmæn/', cn: '商人', tips: 'business 商业 + man 人' },
-      { en: 'police officer', phonetic: '/pəˈliːs ˈɒfɪsə(r)/', cn: '警察', tips: 'police 警察 + officer 官员' },
-      { en: 'fisherman', phonetic: '/ˈfɪʃəmən/', cn: '渔民', tips: 'fish 鱼 + er + man' },
-      { en: 'scientist', phonetic: '/ˈsaɪəntɪst/', cn: '科学家', tips: 'science 科学 + ist' },
-      { en: 'pilot', phonetic: '/ˈpaɪlət/', cn: '飞行员', tips: '开飞机的人' },
-      { en: 'coach', phonetic: '/kəʊtʃ/', cn: '教练', tips: '也可指长途巴士' },
-      { en: 'reporter', phonetic: '/rɪˈpɔːtə(r)/', cn: '记者', tips: 'report 报道 + er' }
+    "id": "u5",
+    "title": "Unit 5",
+    "subtitle": "Space",
+    "theme": "#A78BFA",
+    "icon": "🚀",
+    "words": [
+      {
+        "en": "planet",
+        "phonetic": "plænıt",
+        "cn": "行星",
+        "tips": ""
+      },
+      {
+        "en": "earth / Earth",
+        "phonetic": "ɜ:θ",
+        "cn": "地球",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "sky",
+        "phonetic": "skaı",
+        "cn": "天;天空",
+        "tips": ""
+      },
+      {
+        "en": "daytime",
+        "phonetic": "deıtaım",
+        "cn": "白天",
+        "tips": ""
+      },
+      {
+        "en": "cloud",
+        "phonetic": "klaʊd",
+        "cn": "云",
+        "tips": ""
+      },
+      {
+        "en": "moon / Moon",
+        "phonetic": "mu:n",
+        "cn": "月球;月亮;卫星",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "star",
+        "phonetic": "stɑ:(r)",
+        "cn": "恒星;星",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "space",
+        "phonetic": "speıs",
+        "cn": "太空;空间",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "outer space",
+        "phonetic": "aʊtə(r) speıs",
+        "cn": "外层空间;外太空",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "space station",
+        "phonetic": "speıs steıʃn",
+        "cn": "空间站",
+        "tips": ""
+      },
+      {
+        "en": "ocean",
+        "phonetic": "əʊʃn",
+        "cn": "大海;海洋",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "marble",
+        "phonetic": "mɑ:bl",
+        "cn": "(玻璃)弹子",
+        "tips": ""
+      },
+      {
+        "en": "satellite",
+        "phonetic": "sætəlaıt",
+        "cn": "人造卫星",
+        "tips": ""
+      },
+      {
+        "en": "soil",
+        "phonetic": "sɔıl",
+        "cn": "土壤",
+        "tips": ""
+      },
+      {
+        "en": "alien",
+        "phonetic": "eıliən",
+        "cn": "外星生物",
+        "tips": ""
+      },
+      {
+        "en": "sunrise",
+        "phonetic": "sʌnraız",
+        "cn": "日出",
+        "tips": ""
+      },
+      {
+        "en": "rover",
+        "phonetic": "rəʊvə(r)",
+        "cn": "探测器",
+        "tips": ""
+      },
+      {
+        "en": "into",
+        "phonetic": "ıntə",
+        "cn": "朝;进入",
+        "tips": ""
+      },
+      {
+        "en": "telescope",
+        "phonetic": "telıskəʊp",
+        "cn": "望远镜",
+        "tips": ""
+      },
+      {
+        "en": "astronaut",
+        "phonetic": "æstrənɔ:t",
+        "cn": "宇航员;航天员",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "spaceship",
+        "phonetic": "speısʃıp",
+        "cn": "宇宙飞船",
+        "tips": ""
+      },
+      {
+        "en": "month",
+        "phonetic": "mʌnθ",
+        "cn": "月;月份",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "Mars",
+        "phonetic": "mɑ:z",
+        "cn": "火星",
+        "tips": ""
+      },
+      {
+        "en": "taikonaut",
+        "phonetic": "taıkənɔ:t",
+        "cn": "中国航天员",
+        "tips": ""
+      },
+      {
+        "en": "cloth",
+        "phonetic": "klɒθ",
+        "cn": "(一块)布;织物",
+        "tips": ""
+      },
+      {
+        "en": "toothpaste",
+        "phonetic": "tu:θpeıst",
+        "cn": "牙膏",
+        "tips": ""
+      },
+      {
+        "en": "question",
+        "phonetic": "kwestʃən",
+        "cn": "问题",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "sunset",
+        "phonetic": "sʌnset",
+        "cn": "日落",
+        "tips": ""
+      },
+      {
+        "en": "time",
+        "phonetic": "taım",
+        "cn": "次;回",
+        "tips": "核心词汇"
+      }
     ],
-    sentences: [
-      { en: "What does he do?", cn: "他是做什么的？", chunks: [
-        { en: "What does he do", cn: "他是做什么的" }
-      ]},
-      { en: "He's a businessman.", cn: "他是一个商人。", chunks: [
-        { en: "He's", cn: "他是一个" },
-        { en: "a businessman", cn: "商人" }
-      ]},
-      { en: "Where does he work?", cn: "他在哪里工作？", chunks: [
-        { en: "Where does he work", cn: "他在哪里工作" }
-      ]},
-      { en: "He works at sea.", cn: "他在海上工作。", chunks: [
-        { en: "He works", cn: "他工作" },
-        { en: "at sea", cn: "在海上" }
-      ]}
+    "sentences": [
+      {
+        "en": "What can you see in the sky?",
+        "cn": "你能在天空中看到什么？",
+        "chunks": [
+          {
+            "en": "What can you see",
+            "cn": "你能看到什么"
+          },
+          {
+            "en": "in the sky?",
+            "cn": "在天空中？"
+          }
+        ]
+      },
+      {
+        "en": "We can see the Sun and the clouds.",
+        "cn": "我们能看到太阳和云。",
+        "chunks": [
+          {
+            "en": "We can see",
+            "cn": "我们能看到"
+          },
+          {
+            "en": "the Sun",
+            "cn": "太阳"
+          },
+          {
+            "en": "and the clouds.",
+            "cn": "和云。"
+          }
+        ]
+      },
+      {
+        "en": "At night, we can see the Moon and the stars.",
+        "cn": "在晚上，我们能看到月亮和星星。",
+        "chunks": [
+          {
+            "en": "At night,",
+            "cn": "在晚上，"
+          },
+          {
+            "en": "we can see",
+            "cn": "我们能看到"
+          },
+          {
+            "en": "the Moon and the stars.",
+            "cn": "月亮和星星。"
+          }
+        ]
+      },
+      {
+        "en": "Is there any water on Mars?",
+        "cn": "火星上有水吗？",
+        "chunks": [
+          {
+            "en": "Is there any water",
+            "cn": "有水吗"
+          },
+          {
+            "en": "on Mars?",
+            "cn": "火星上？"
+          }
+        ]
+      },
+      {
+        "en": "Yes, there is. There is soil too.",
+        "cn": "是的，有的。那里还有土壤。",
+        "chunks": [
+          {
+            "en": "Yes, there is.",
+            "cn": "是的，有的。"
+          },
+          {
+            "en": "There is soil too.",
+            "cn": "那里还有土壤。"
+          }
+        ]
+      },
+      {
+        "en": "Are there any aliens?",
+        "cn": "那儿有外星人吗？",
+        "chunks": [
+          {
+            "en": "Are there any aliens?",
+            "cn": "那儿有外星人吗？"
+          }
+        ]
+      },
+      {
+        "en": "I don't think so. They say there aren't any living things.",
+        "cn": "我不这样认为。据说那里没有生物。",
+        "chunks": [
+          {
+            "en": "I don't think so.",
+            "cn": "我不这样认为。"
+          },
+          {
+            "en": "They say",
+            "cn": "据说"
+          },
+          {
+            "en": "there aren't any living things.",
+            "cn": "那里没有生物。"
+          }
+        ]
+      },
+      {
+        "en": "China already put a rover on Mars.",
+        "cn": "中国已经在火星上放置了探测器。",
+        "chunks": [
+          {
+            "en": "China already put",
+            "cn": "中国已经放置了"
+          },
+          {
+            "en": "a rover on Mars.",
+            "cn": "探测器在火星上。"
+          }
+        ]
+      },
+      {
+        "en": "The taikonauts get up early in the morning.",
+        "cn": "中国航天员早上起床早。",
+        "chunks": [
+          {
+            "en": "The taikonauts",
+            "cn": "中国航天员"
+          },
+          {
+            "en": "get up early",
+            "cn": "起床早"
+          },
+          {
+            "en": "in the morning.",
+            "cn": "在早上。"
+          }
+        ]
+      }
     ]
   },
   {
-    id: 'u6',
-    title: 'Unit 6',
-    subtitle: 'How do you feel?',
-    icon: '😊',
-    theme: '#F472B6',
-    words: [
-      { en: 'angry', phonetic: '/ˈæŋɡri/', cn: '生气的', tips: 'be angry with... 对某人生气' },
-      { en: 'afraid', phonetic: '/əˈfreɪd/', cn: '害怕的', tips: 'be afraid of... 害怕某物' },
-      { en: 'sad', phonetic: '/sæd/', cn: '难过的', tips: '反义词是 happy' },
-      { en: 'worried', phonetic: '/ˈwʌrid/', cn: '担心的', tips: 'worry 担心 + ied' },
-      { en: 'happy', phonetic: '/ˈhæpi/', cn: '开心的', tips: '反义词是 sad' },
-      { en: 'ill', phonetic: '/ɪl/', cn: '生病的', tips: '同义词是 sick' },
-      { en: 'wrong', phonetic: '/rɒŋ/', cn: '有毛病的', tips: '反义词是 right' },
-      { en: 'wear', phonetic: '/weə(r)/', cn: '穿着', tips: 'wear warm clothes 穿暖和的衣服' },
-      { en: 'deep', phonetic: '/diːp/', cn: '深的', tips: 'take a deep breath 深呼吸' },
-      { en: 'breath', phonetic: '/breθ/', cn: '呼吸', tips: 'take a deep breath 深呼吸' }
+    "id": "u6",
+    "title": "Unit 6",
+    "subtitle": "Energy",
+    "theme": "#6EC6A0",
+    "icon": "⚡",
+    "words": [
+      {
+        "en": "power",
+        "phonetic": "paʊə(r)",
+        "cn": "能;能量",
+        "tips": ""
+      },
+      {
+        "en": "electricity",
+        "phonetic": "ı,lek'trısəti",
+        "cn": "电",
+        "tips": ""
+      },
+      {
+        "en": "solar",
+        "phonetic": "səʊlə(r)",
+        "cn": "太阳的",
+        "tips": ""
+      },
+      {
+        "en": "type",
+        "phonetic": "taıp",
+        "cn": "类型;种类",
+        "tips": ""
+      },
+      {
+        "en": "energy",
+        "phonetic": "enədʒi",
+        "cn": "能源",
+        "tips": ""
+      },
+      {
+        "en": "source",
+        "phonetic": "sɔ:s",
+        "cn": "来源",
+        "tips": ""
+      },
+      {
+        "en": "light",
+        "phonetic": "laıt",
+        "cn": "照亮",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "heat",
+        "phonetic": "hi:t",
+        "cn": "加热;(使)变暖;热量",
+        "tips": ""
+      },
+      {
+        "en": "cool",
+        "phonetic": "ku:l",
+        "cn": "(使)变凉;冷却",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "run",
+        "phonetic": "rʌn",
+        "cn": "使运行",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "resource",
+        "phonetic": "rı'sɔ:s",
+        "cn": "资源",
+        "tips": ""
+      },
+      {
+        "en": "run out",
+        "phonetic": "rʌn aʊt",
+        "cn": "用完",
+        "tips": ""
+      },
+      {
+        "en": "few",
+        "phonetic": "fju:",
+        "cn": "不多;很少 (比较级fewer)",
+        "tips": ""
+      },
+      {
+        "en": "change",
+        "phonetic": "tʃeındʒ",
+        "cn": "(使)不同;改变",
+        "tips": ""
+      },
+      {
+        "en": "quick",
+        "phonetic": "kwık",
+        "cn": "迅速的;快的",
+        "tips": ""
+      },
+      {
+        "en": "shower",
+        "phonetic": "ʃaʊə(r)",
+        "cn": "淋浴",
+        "tips": ""
+      },
+      {
+        "en": "unplug",
+        "phonetic": "ʌn'plʌg",
+        "cn": "拔掉……的电源插头",
+        "tips": ""
+      },
+      {
+        "en": "difference",
+        "phonetic": "dıfrəns",
+        "cn": "差别;不同(之处)",
+        "tips": ""
+      },
+      {
+        "en": "reduce",
+        "phonetic": "rı'dju:s",
+        "cn": "减少",
+        "tips": ""
+      },
+      {
+        "en": "air conditioner",
+        "phonetic": "eə kən'dıʃənə(r)",
+        "cn": "空调机",
+        "tips": ""
+      },
+      {
+        "en": "drive",
+        "phonetic": "draıv",
+        "cn": "驾驶;开车",
+        "tips": ""
+      },
+      {
+        "en": "reuse",
+        "phonetic": "ri:'ju:z",
+        "cn": "再次使用;重复使用",
+        "tips": ""
+      },
+      {
+        "en": "own",
+        "phonetic": "əʊn",
+        "cn": "自己的",
+        "tips": ""
+      },
+      {
+        "en": "market",
+        "phonetic": "mɑ:kıt",
+        "cn": "集市;市场",
+        "tips": ""
+      },
+      {
+        "en": "bottle",
+        "phonetic": "bɒtl",
+        "cn": "瓶子",
+        "tips": ""
+      },
+      {
+        "en": "top",
+        "phonetic": "tɒp",
+        "cn": "(位置、级别或程度)最高的",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "useful",
+        "phonetic": "ju:sfl",
+        "cn": "有用的;有益的",
+        "tips": ""
+      },
+      {
+        "en": "dirty",
+        "phonetic": "dɜ:ti",
+        "cn": "脏的",
+        "tips": "核心词汇"
+      },
+      {
+        "en": "side",
+        "phonetic": "saıd",
+        "cn": "一面;一边",
+        "tips": ""
+      }
     ],
-    sentences: [
-      { en: "How do you feel?", cn: "你感觉怎么样？", chunks: [
-        { en: "How do you feel", cn: "你感觉怎么样" }
-      ]},
-      { en: "I feel happy.", cn: "我感到开心。", chunks: [
-        { en: "I feel", cn: "我感到" },
-        { en: "happy", cn: "开心" }
-      ]},
-      { en: "You should see a doctor.", cn: "你应该去看医生。", chunks: [
-        { en: "You should", cn: "你应该" },
-        { en: "see a doctor", cn: "看医生" }
-      ]},
-      { en: "Don't be sad.", cn: "别难过。", chunks: [
-        { en: "Don't be", cn: "不要" },
-        { en: "sad", cn: "难过" }
-      ]}
+    "sentences": [
+      {
+        "en": "What do you know about it?",
+        "cn": "关于它你知道些什么？",
+        "chunks": [
+          {
+            "en": "What do you know",
+            "cn": "你知道些什么"
+          },
+          {
+            "en": "about it?",
+            "cn": "关于它？"
+          }
+        ]
+      },
+      {
+        "en": "Running water can make electricity.",
+        "cn": "流水可以发电。",
+        "chunks": [
+          {
+            "en": "Running water",
+            "cn": "流水"
+          },
+          {
+            "en": "can make electricity.",
+            "cn": "可以发电。"
+          }
+        ]
+      },
+      {
+        "en": "What else do you want to know about water?",
+        "cn": "关于水你还想了解些什么？",
+        "chunks": [
+          {
+            "en": "What else",
+            "cn": "还有什么"
+          },
+          {
+            "en": "do you want to know",
+            "cn": "你想了解"
+          },
+          {
+            "en": "about water?",
+            "cn": "关于水？"
+          }
+        ]
+      },
+      {
+        "en": "Where does water come from?",
+        "cn": "水从哪儿来？",
+        "chunks": [
+          {
+            "en": "Where does water",
+            "cn": "水从哪儿"
+          },
+          {
+            "en": "come from?",
+            "cn": "来？"
+          }
+        ]
+      },
+      {
+        "en": "Wind power, solar power and water power are types of green energy.",
+        "cn": "风能、太阳能和水能是不同类型的绿色能源。",
+        "chunks": [
+          {
+            "en": "Wind power, solar power and water power",
+            "cn": "风能、太阳能和水能"
+          },
+          {
+            "en": "are types of",
+            "cn": "是不同类型的"
+          },
+          {
+            "en": "green energy.",
+            "cn": "绿色能源。"
+          }
+        ]
+      },
+      {
+        "en": "But many resources are running out.",
+        "cn": "但是很多能源快要耗尽了。",
+        "chunks": [
+          {
+            "en": "But many resources",
+            "cn": "但是很多能源"
+          },
+          {
+            "en": "are running out.",
+            "cn": "快要耗尽了。"
+          }
+        ]
+      },
+      {
+        "en": "What should we do?",
+        "cn": "我们该怎么办？",
+        "chunks": [
+          {
+            "en": "What should we do?",
+            "cn": "我们该怎么办？"
+          }
+        ]
+      },
+      {
+        "en": "How can we save energy?",
+        "cn": "我们怎样才能节约能源？",
+        "chunks": [
+          {
+            "en": "How can we",
+            "cn": "我们怎样才能"
+          },
+          {
+            "en": "save energy?",
+            "cn": "节约能源？"
+          }
+        ]
+      },
+      {
+        "en": "We can take quick showers.",
+        "cn": "我们可以快速淋浴。",
+        "chunks": [
+          {
+            "en": "We can take",
+            "cn": "我们可以"
+          },
+          {
+            "en": "quick showers.",
+            "cn": "快速淋浴。"
+          }
+        ]
+      },
+      {
+        "en": "We can also use LED lighting.",
+        "cn": "我们还可以使用LED照明。",
+        "chunks": [
+          {
+            "en": "We can also use",
+            "cn": "我们还可以使用"
+          },
+          {
+            "en": "LED lighting.",
+            "cn": "LED照明。"
+          }
+        ]
+      },
+      {
+        "en": "We should always unplug our computers and TVs.",
+        "cn": "我们应该每次都拔掉电脑和电视的电源插头。",
+        "chunks": [
+          {
+            "en": "We should always unplug",
+            "cn": "我们应该每次都拔掉"
+          },
+          {
+            "en": "our computers and TVs.",
+            "cn": "电脑和电视的电源插头。"
+          }
+        ]
+      },
+      {
+        "en": "We should use air conditioners less.",
+        "cn": "我们应该少用空调。",
+        "chunks": [
+          {
+            "en": "We should use",
+            "cn": "我们应该少用"
+          },
+          {
+            "en": "air conditioners less.",
+            "cn": "空调。"
+          }
+        ]
+      }
     ]
   }
 ];
 
-module.exports = { UNITS };
+var IRREGULAR_VERBS = [
+  {
+    "verb": "be (am, is, are)",
+    "past": "was, were",
+    "zh": "是"
+  },
+  {
+    "verb": "begin",
+    "past": "began",
+    "zh": "开始"
+  },
+  {
+    "verb": "bring",
+    "past": "brought",
+    "zh": "带来"
+  },
+  {
+    "verb": "buy",
+    "past": "bought",
+    "zh": "买"
+  },
+  {
+    "verb": "catch",
+    "past": "caught",
+    "zh": "抓住；接住"
+  },
+  {
+    "verb": "come",
+    "past": "came",
+    "zh": "来"
+  },
+  {
+    "verb": "cut",
+    "past": "cut",
+    "zh": "切；割"
+  },
+  {
+    "verb": "do",
+    "past": "did",
+    "zh": "做"
+  },
+  {
+    "verb": "draw",
+    "past": "drew",
+    "zh": "画；拉"
+  },
+  {
+    "verb": "drink",
+    "past": "drank",
+    "zh": "喝"
+  },
+  {
+    "verb": "drive",
+    "past": "drove",
+    "zh": "驾驶"
+  },
+  {
+    "verb": "eat",
+    "past": "ate",
+    "zh": "吃"
+  },
+  {
+    "verb": "feel",
+    "past": "felt",
+    "zh": "感觉"
+  },
+  {
+    "verb": "find",
+    "past": "found",
+    "zh": "找到"
+  },
+  {
+    "verb": "fly",
+    "past": "flew",
+    "zh": "飞"
+  },
+  {
+    "verb": "get",
+    "past": "got",
+    "zh": "得到；到达"
+  },
+  {
+    "verb": "give",
+    "past": "gave",
+    "zh": "给"
+  },
+  {
+    "verb": "go",
+    "past": "went",
+    "zh": "去"
+  },
+  {
+    "verb": "have (has)",
+    "past": "had",
+    "zh": "有"
+  },
+  {
+    "verb": "hear",
+    "past": "heard",
+    "zh": "听见"
+  },
+  {
+    "verb": "hurt",
+    "past": "hurt",
+    "zh": "受伤；使疼痛"
+  },
+  {
+    "verb": "keep",
+    "past": "kept",
+    "zh": "保持；保存"
+  },
+  {
+    "verb": "know",
+    "past": "knew",
+    "zh": "知道"
+  },
+  {
+    "verb": "learn",
+    "past": "learnt, learned",
+    "zh": "学习"
+  },
+  {
+    "verb": "let",
+    "past": "let",
+    "zh": "让"
+  },
+  {
+    "verb": "make",
+    "past": "made",
+    "zh": "制作；使"
+  },
+  {
+    "verb": "meet",
+    "past": "met",
+    "zh": "遇见"
+  },
+  {
+    "verb": "put",
+    "past": "put",
+    "zh": "放"
+  },
+  {
+    "verb": "read",
+    "past": "read",
+    "zh": "阅读"
+  },
+  {
+    "verb": "run",
+    "past": "ran",
+    "zh": "跑"
+  },
+  {
+    "verb": "say",
+    "past": "said",
+    "zh": "说"
+  },
+  {
+    "verb": "see",
+    "past": "saw",
+    "zh": "看见"
+  },
+  {
+    "verb": "sell",
+    "past": "sold",
+    "zh": "卖"
+  },
+  {
+    "verb": "sing",
+    "past": "sang",
+    "zh": "唱"
+  },
+  {
+    "verb": "sit",
+    "past": "sat",
+    "zh": "坐"
+  },
+  {
+    "verb": "sleep",
+    "past": "slept",
+    "zh": "睡觉"
+  },
+  {
+    "verb": "speak",
+    "past": "spoke",
+    "zh": "说；说话"
+  },
+  {
+    "verb": "stand",
+    "past": "stood",
+    "zh": "站立"
+  },
+  {
+    "verb": "swim",
+    "past": "swam",
+    "zh": "游泳"
+  },
+  {
+    "verb": "take",
+    "past": "took",
+    "zh": "拿；带走"
+  },
+  {
+    "verb": "teach",
+    "past": "taught",
+    "zh": "教"
+  },
+  {
+    "verb": "tell",
+    "past": "told",
+    "zh": "告诉"
+  },
+  {
+    "verb": "think",
+    "past": "thought",
+    "zh": "想；认为"
+  },
+  {
+    "verb": "wake",
+    "past": "woke",
+    "zh": "醒来"
+  },
+  {
+    "verb": "wear",
+    "past": "wore",
+    "zh": "穿；戴"
+  },
+  {
+    "verb": "win",
+    "past": "won",
+    "zh": "赢"
+  },
+  {
+    "verb": "write",
+    "past": "wrote",
+    "zh": "写"
+  }
+];
+
+module.exports = { UNITS: UNITS, IRREGULAR_VERBS: IRREGULAR_VERBS };
