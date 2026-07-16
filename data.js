@@ -559,7 +559,8 @@ var UNITS = [
             "en": "That sounds interesting. Please send me some pictures.",
             "cn": "听起来很有趣。请给我发些照片。"
           }
-        ]
+        ],
+        "title": "A. What famous landmarks do you know?"
       },
       {
         "speakers": [
@@ -613,7 +614,8 @@ var UNITS = [
             "en": "That sounds great fun!",
             "cn": "听起来太好玩了！"
           }
-        ]
+        ],
+        "title": "B. What makes a trip special?"
       }
     ],
     "coreQuestion": {
@@ -674,14 +676,164 @@ var UNITS = [
           "author": "Sun Lin from Xining, China",
           "stars": 5,
           "text": "My trip to the Jinggangshan Revolution Museum was amazing! I walked around the museum for hours and saw many old books and photos. The volunteers told great stories about the Red Army. The stories were really inspiring. I learnt a lot. Do you want to learn more about the Red Army? You should go there!",
-          "cn": "我去井冈山革命博物馆的旅行太棒了！我在博物馆里走了好几个小时，看到了很多旧书和照片。志愿者讲了关于红军的精彩故事，这些故事真的鼓舞人心。我学到了很多。你想了解更多红军的故事吗？你应该去那里！"
+          "cn": "我去井冈山革命博物馆的旅行太棒了！我在博物馆里走了好几个小时，看到了很多旧书和照片。志愿者讲了关于红军的精彩故事，这些故事真的鼓舞人心。我学到了很多。你想了解更多红军的故事吗？你应该去那里！",
+          "sentences": [
+            {
+              "en": "My trip to the Jinggangshan Revolution Museum was amazing!",
+              "cn": "我去井冈山革命博物馆的旅行太棒了。"
+            },
+            {
+              "en": "I walked around the museum for hours and saw many old books and photos.",
+              "cn": "我在博物馆里走了好几个小时，看到了很多旧书和照片。"
+            },
+            {
+              "en": "The volunteers told great stories about the Red Army.",
+              "cn": "志愿者讲了关于红军的精彩故事，这些故事真的鼓舞人心。"
+            },
+            {
+              "en": "The stories were really inspiring.",
+              "cn": "我学到了很多。"
+            },
+            {
+              "en": "I learnt a lot.",
+              "cn": "你想了解更多红军的故事吗。"
+            },
+            {
+              "en": "Do you want to learn more about the Red Army?",
+              "cn": "你应该去那里。"
+            },
+            {
+              "en": "You should go there!",
+              "cn": "你应该去那里！"
+            }
+          ],
+          "starsStr": "★★★★★",
+          "summary": "作者参观井冈山革命博物馆，看了历史照片和文物，听志愿者讲红军故事，深受鼓舞，推荐大家也去看看。",
+          "vocab": [
+            {
+              "en": "museum",
+              "phonetic": "mjuːˈziːəm",
+              "cn": "博物馆"
+            },
+            {
+              "en": "volunteer",
+              "phonetic": "ˌvɒlənˈtɪə",
+              "cn": "志愿者"
+            },
+            {
+              "en": "inspiring",
+              "phonetic": "ɪnˈspaɪərɪŋ",
+              "cn": "鼓舞人心的"
+            },
+            {
+              "en": "Red Army",
+              "phonetic": "red ˈɑːmi",
+              "cn": "红军"
+            },
+            {
+              "en": "learnt",
+              "phonetic": "lɜːnt",
+              "cn": "学到"
+            }
+          ],
+          "highlights": [
+            {
+              "en": "The volunteers told great stories about the Red Army.",
+              "cn": "志愿者讲了关于红军的精彩故事。",
+              "why": "told great stories生动描述讲故事"
+            },
+            {
+              "en": "The stories were really inspiring. I learnt a lot.",
+              "cn": "这些故事真的鼓舞人心，我学到了很多。",
+              "why": "inspiring和learnt a lot表达收获"
+            },
+            {
+              "en": "Do you want to learn more? You should go there!",
+              "cn": "你想了解更多吗？你应该去那里！",
+              "why": "反问句+推荐，很好的结尾"
+            }
+          ],
+          "writingTip": "写参观记：去过哪里/看到什么/感受如何，用过去式。"
         },
         {
           "title": "Wonderful Views and Food",
           "author": "Colin from London, UK",
           "stars": 5,
           "text": "This was a great place for a summer trip! We climbed the Jinggang Mountains and took many photos of the bamboo forest and beautiful waterfalls. We tried delicious pumpkin soup and red rice in a nice restaurant too. The Jinggang Mountains are only about 1.5 hours from the airport by bus. I want to go there again!",
-          "cn": "这是夏天旅游的好地方！我们爬了井冈山，拍了很多竹林和美丽瀑布的照片。我们在一家不错的餐馆喝了美味的南瓜汤，吃了红米饭。井冈山离机场只有大约一个半小时的车程。我想再去一次！"
+          "cn": "这是夏天旅游的好地方！我们爬了井冈山，拍了很多竹林和美丽瀑布的照片。我们在一家不错的餐馆喝了美味的南瓜汤，吃了红米饭。井冈山离机场只有大约一个半小时的车程。我想再去一次！",
+          "sentences": [
+            {
+              "en": "This was a great place for a summer trip!",
+              "cn": "这是夏天旅游的好地方。"
+            },
+            {
+              "en": "We climbed the Jinggang Mountains and took many photos of the bamboo forest and beautiful waterfalls.",
+              "cn": "我们爬了井冈山，拍了很多竹林和美丽瀑布的照片。"
+            },
+            {
+              "en": "We tried delicious pumpkin soup and red rice in a nice restaurant too.",
+              "cn": "我们在一家不错的餐馆喝了美味的南瓜汤，吃了红米饭。"
+            },
+            {
+              "en": "The Jinggang Mountains are only about 1.",
+              "cn": "井冈山离机场只有大约一个半小时的车程。"
+            },
+            {
+              "en": "5 hours from the airport by bus.",
+              "cn": "我想再去一次。"
+            },
+            {
+              "en": "I want to go there again!",
+              "cn": "我想再去一次！"
+            }
+          ],
+          "starsStr": "★★★★★",
+          "summary": "作者爬井冈山，赏竹林瀑布美景，尝南瓜汤和红米饭，交通只需1.5小时车程，还想再去。",
+          "vocab": [
+            {
+              "en": "climbed",
+              "phonetic": "klaɪmd",
+              "cn": "攀登"
+            },
+            {
+              "en": "bamboo forest",
+              "phonetic": "bæmˈbuː ˈfɒrɪst",
+              "cn": "竹林"
+            },
+            {
+              "en": "waterfall",
+              "phonetic": "ˈwɔːtəfɔːl",
+              "cn": "瀑布"
+            },
+            {
+              "en": "pumpkin soup",
+              "phonetic": "ˈpʌmpkɪn suːp",
+              "cn": "南瓜汤"
+            },
+            {
+              "en": "restaurant",
+              "phonetic": "ˈrestərɒnt",
+              "cn": "餐馆"
+            }
+          ],
+          "highlights": [
+            {
+              "en": "We climbed the Jinggang Mountains and took many photos of the bamboo forest and beautiful waterfalls.",
+              "cn": "我们爬了井冈山，拍了竹林和瀑布的照片。",
+              "why": "took photos of是旅游核心句型"
+            },
+            {
+              "en": "We tried delicious pumpkin soup and red rice in a nice restaurant too.",
+              "cn": "我们在餐馆尝了美味的南瓜汤和红米饭。",
+              "why": "tried尝美食，delicious评价词"
+            },
+            {
+              "en": "The Jinggang Mountains are only about 1.5 hours from the airport by bus.",
+              "cn": "井冈山离机场只有约1.5小时车程。",
+              "why": "only about...from描述距离"
+            }
+          ],
+          "writingTip": "写风景游记：自然景色/当地美食/交通方式，用过去式。"
         }
       ],
       "questions": [
@@ -1259,7 +1411,8 @@ var UNITS = [
             "en": "Yes, we did.",
             "cn": "是的，吃了。"
           }
-        ]
+        ],
+        "title": "A. How can festivals bring us together?"
       },
       {
         "speakers": [
@@ -1287,7 +1440,8 @@ var UNITS = [
             "en": "What did you do last weekend?",
             "cn": "你上周末做什么了？"
           }
-        ]
+        ],
+        "title": "B. How can big events bring us together?"
       }
     ],
     "coreQuestion": {
@@ -1330,7 +1484,100 @@ var UNITS = [
           "author": "",
           "stars": 0,
           "text": "Today was the Dragon Boat Festival! My family and I went to the river to watch the dragon boat races. There were so many people there. The boats looked like long dragons painted in red, yellow and green. The drummers beat their drums loudly and the rowers pulled their oars together. It was so exciting! My favourite team won the race. After that, we went home and ate zongzi. Grandma made them with red dates and meat. They were delicious. I love this festival because we all get together and have a great time.",
-          "cn": "今天是端午节！我和家人去河边看龙舟赛。那里人山人海。龙舟像一条条长龙，涂着红黄绿的颜色。鼓手用力敲鼓，划手们一起划桨，太激动人心了！我最喜欢的队伍赢了。之后我们回家吃了粽子，奶奶包了红枣馅和肉馅的，好吃极了。我喜欢这个节日，因为大家聚在一起很开心。"
+          "cn": "今天是端午节！我和家人去河边看龙舟赛。那里人山人海。龙舟像一条条长龙，涂着红黄绿的颜色。鼓手用力敲鼓，划手们一起划桨，太激动人心了！我最喜欢的队伍赢了。之后我们回家吃了粽子，奶奶包了红枣馅和肉馅的，好吃极了。我喜欢这个节日，因为大家聚在一起很开心。",
+          "sentences": [
+            {
+              "en": "Today was the Dragon Boat Festival!",
+              "cn": "今天是端午节。"
+            },
+            {
+              "en": "My family and I went to the river to watch the dragon boat races.",
+              "cn": "我和家人去河边看龙舟赛。"
+            },
+            {
+              "en": "There were so many people there.",
+              "cn": "那里人山人海。"
+            },
+            {
+              "en": "The boats looked like long dragons painted in red, yellow and green.",
+              "cn": "龙舟像一条条长龙，涂着红黄绿的颜色。"
+            },
+            {
+              "en": "The drummers beat their drums loudly and the rowers pulled their oars together.",
+              "cn": "鼓手用力敲鼓，划手们一起划桨，太激动人心了。"
+            },
+            {
+              "en": "It was so exciting!",
+              "cn": "我最喜欢的队伍赢了。"
+            },
+            {
+              "en": "My favourite team won the race.",
+              "cn": "之后我们回家吃了粽子，奶奶包了红枣馅和肉馅的，好吃极了。"
+            },
+            {
+              "en": "After that, we went home and ate zongzi.",
+              "cn": "我喜欢这个节日，因为大家聚在一起很开心。"
+            },
+            {
+              "en": "Grandma made them with red dates and meat.",
+              "cn": "奶奶包了红枣馅和肉馅的。"
+            },
+            {
+              "en": "They were delicious.",
+              "cn": "好吃极了。"
+            },
+            {
+              "en": "I love this festival because we all get together and have a great time.",
+              "cn": "我喜欢这个节日，因为大家聚在一起很开心。"
+            }
+          ],
+          "starsStr": "",
+          "summary": "端午节和家人看龙舟赛，场面壮观热闹，为喜欢的队伍加油，回家吃奶奶包的粽子，感受团聚之乐。",
+          "vocab": [
+            {
+              "en": "dragon boat",
+              "phonetic": "ˈdræɡən bəʊt",
+              "cn": "龙舟"
+            },
+            {
+              "en": "drummer",
+              "phonetic": "ˈdrʌmə",
+              "cn": "鼓手"
+            },
+            {
+              "en": "rower",
+              "phonetic": "ˈrəʊə",
+              "cn": "划手"
+            },
+            {
+              "en": "exciting",
+              "phonetic": "ɪkˈsaɪtɪŋ",
+              "cn": "激动的"
+            },
+            {
+              "en": "get together",
+              "phonetic": "ɡet təˈɡeðə",
+              "cn": "团聚"
+            }
+          ],
+          "highlights": [
+            {
+              "en": "The boats looked like long dragons painted in red, yellow and green.",
+              "cn": "龙舟像长龙，涂着红黄绿色。",
+              "why": "looked like比喻句"
+            },
+            {
+              "en": "The drummers beat their drums loudly and the rowers pulled their oars together.",
+              "cn": "鼓手敲鼓，划手一起划桨。",
+              "why": "动作描写生动"
+            },
+            {
+              "en": "I love this festival because we all get together and have a great time.",
+              "cn": "我喜欢这个节日，因为大家聚在一起很开心。",
+              "why": "because表达节日意义"
+            }
+          ],
+          "writingTip": "写节日日记：日期天气/做了什么/感受如何，用过去式。"
         }
       ],
       "questions": [
@@ -1837,7 +2084,8 @@ var UNITS = [
             "en": "I'm sorry to hear that. Maybe you should see a doctor.",
             "cn": "很遗憾。也许你该去看医生。"
           }
-        ]
+        ],
+        "title": "A. How do we know if we are ill?"
       },
       {
         "speakers": [
@@ -1865,7 +2113,8 @@ var UNITS = [
             "en": "Think about happy things. Join clubs and teams.",
             "cn": "想开心的事。加入俱乐部。"
           }
-        ]
+        ],
+        "title": "B. How can we stay healthy?"
       }
     ],
     "coreQuestion": {
@@ -1912,7 +2161,108 @@ var UNITS = [
           "author": "",
           "stars": 0,
           "text": "Dear Xiaoming, I heard that you are not feeling well. I'm sorry to hear that. Don't worry too much. The doctor will help you get better soon. Here are some tips to stay healthy: First, eat more fruit and vegetables. They are full of vitamins. Second, drink lots of warm water. It helps your body fight the illness. Third, get enough sleep. Your body needs rest to get strong again. Fourth, when you feel better, try to do some light exercise like walking. I hope you feel better soon. Let's play basketball together when you are well! Your friend, Lihua",
-          "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华"
+          "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华",
+          "sentences": [
+            {
+              "en": "Dear Xiaoming, I heard that you are not feeling well.",
+              "cn": "亲爱的小明：听说你身体不舒服，我很难过。"
+            },
+            {
+              "en": "I'm sorry to hear that.",
+              "cn": "别太担心，医生会帮你很快好起来的。"
+            },
+            {
+              "en": "Don't worry too much.",
+              "cn": "这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。"
+            },
+            {
+              "en": "The doctor will help you get better soon.",
+              "cn": "第二，多喝温水，帮身体对抗疾病。"
+            },
+            {
+              "en": "Here are some tips to stay healthy: First, eat more fruit and vegetables.",
+              "cn": "第三，充足睡眠，身体需要休息才能恢复。"
+            },
+            {
+              "en": "They are full of vitamins.",
+              "cn": "第四，感觉好些后，做一些轻度运动比如散步。"
+            },
+            {
+              "en": "Second, drink lots of warm water.",
+              "cn": "希望你快点好起来，等你好了一起打篮球。"
+            },
+            {
+              "en": "It helps your body fight the illness.",
+              "cn": "你的朋友，丽华。"
+            },
+            {
+              "en": "Third, get enough sleep.",
+              "cn": "第三，充足睡眠。"
+            },
+            {
+              "en": "Your body needs rest to get strong again.",
+              "cn": "身体需要休息才能恢复强壮。"
+            },
+            {
+              "en": "Fourth, when you feel better, try to do some light exercise like walking.",
+              "cn": "第四，感觉好些后，做一些轻度运动比如散步。"
+            },
+            {
+              "en": "I hope you feel better soon.",
+              "cn": "希望你快点好起来。"
+            },
+            {
+              "en": "Let's play basketball together when you are well!",
+              "cn": "等你好了一起打篮球！"
+            }
+          ],
+          "starsStr": "",
+          "summary": "丽华写信关心生病的小明，安慰别担心，给出四条建议：多吃蔬果、多喝温水、充足睡眠、适度运动，约好康复后打篮球。",
+          "vocab": [
+            {
+              "en": "feel well",
+              "phonetic": "fiːl wel",
+              "cn": "身体好"
+            },
+            {
+              "en": "vitamin",
+              "phonetic": "ˈvɪtəmɪn",
+              "cn": "维生素"
+            },
+            {
+              "en": "enough",
+              "phonetic": "ɪˈnʌf",
+              "cn": "足够的"
+            },
+            {
+              "en": "rest",
+              "phonetic": "rest",
+              "cn": "休息"
+            },
+            {
+              "en": "light exercise",
+              "phonetic": "laɪt ˈeksəsaɪz",
+              "cn": "轻度运动"
+            }
+          ],
+          "highlights": [
+            {
+              "en": "Don't worry too much.",
+              "cn": "别太担心。",
+              "why": "安慰常用表达"
+            },
+            {
+              "en": "Eat more fruit and vegetables. They are full of vitamins.",
+              "cn": "多吃水果蔬菜，富含维生素。",
+              "why": "be full of表富含"
+            },
+            {
+              "en": "Your body needs rest to get strong again.",
+              "cn": "身体需要休息才能恢复。",
+              "why": "needs...to...表目的"
+            }
+          ],
+          "writingTip": "写关心信：先表关心/给出建议(First,Second)/期待见面。"
         }
       ],
       "questions": [
@@ -2358,7 +2708,8 @@ var UNITS = [
             "en": "I also want to buy a microscope.",
             "cn": "还想买显微镜。"
           }
-        ]
+        ],
+        "title": "A. Why do we use money?"
       }
     ],
     "coreQuestion": {
@@ -2401,7 +2752,124 @@ var UNITS = [
           "author": "",
           "stars": 0,
           "text": "Do you get pocket money every week? Many students do. But how should you use it? Here are three smart tips. Tip 1: Save before you spend. Put at least 20% of your money into a savings jar. Over time, it will grow into a big amount! Tip 2: Make a plan. Think about what you really need. A new schoolbag? A birthday gift for Mum? Write them down and plan your spending. Tip 3: Compare prices. Before you buy something, look at different shops. Sometimes the same thing is cheaper in another place. Using money wisely is a skill. Start learning it now and you will be good at it when you grow up!",
-          "cn": "你每周有零花钱吗？很多学生都有。但该怎么用呢？这里有三条聪明建议。第一条：先存后花。至少把20%的钱放进储蓄罐，时间久了会积少成多。第二条：做计划。想想真正需要什么。新书包？妈妈的生日礼物？写下来做好规划。第三条：比价格。买东西前多逛几家店，同样的东西别处可能更便宜。聪明花钱是一门技能，现在开始学，长大就能管好钱！"
+          "cn": "你每周有零花钱吗？很多学生都有。但该怎么用呢？这里有三条聪明建议。第一条：先存后花。至少把20%的钱放进储蓄罐，时间久了会积少成多。第二条：做计划。想想真正需要什么。新书包？妈妈的生日礼物？写下来做好规划。第三条：比价格。买东西前多逛几家店，同样的东西别处可能更便宜。聪明花钱是一门技能，现在开始学，长大就能管好钱！",
+          "sentences": [
+            {
+              "en": "Do you get pocket money every week?",
+              "cn": "你每周有零花钱吗。"
+            },
+            {
+              "en": "Many students do.",
+              "cn": "很多学生都有。"
+            },
+            {
+              "en": "But how should you use it?",
+              "cn": "但该怎么用呢。"
+            },
+            {
+              "en": "Here are three smart tips.",
+              "cn": "这里有三条聪明建议。"
+            },
+            {
+              "en": "Tip 1: Save before you spend.",
+              "cn": "第一条：先存后花。"
+            },
+            {
+              "en": "Put at least 20% of your money into a savings jar.",
+              "cn": "至少把20%的钱放进储蓄罐，时间久了会积少成多。"
+            },
+            {
+              "en": "Over time, it will grow into a big amount!",
+              "cn": "第二条：做计划。"
+            },
+            {
+              "en": "Tip 2: Make a plan.",
+              "cn": "想想真正需要什么。"
+            },
+            {
+              "en": "Think about what you really need.",
+              "cn": "新书包。"
+            },
+            {
+              "en": "A new schoolbag?",
+              "cn": "妈妈的生日礼物。"
+            },
+            {
+              "en": "A birthday gift for Mum?",
+              "cn": "写下来做好规划。"
+            },
+            {
+              "en": "Write them down and plan your spending.",
+              "cn": "第三条：比价格。"
+            },
+            {
+              "en": "Tip 3: Compare prices.",
+              "cn": "买东西前多逛几家店，同样的东西别处可能更便宜。"
+            },
+            {
+              "en": "Before you buy something, look at different shops.",
+              "cn": "聪明花钱是一门技能，现在开始学，长大就能管好钱。"
+            },
+            {
+              "en": "Sometimes the same thing is cheaper in another place.",
+              "cn": "同样的东西别处可能更便宜。"
+            },
+            {
+              "en": "Using money wisely is a skill.",
+              "cn": "聪明花钱是一门技能。"
+            },
+            {
+              "en": "Start learning it now and you will be good at it when you grow up!",
+              "cn": "现在开始学，长大就能管好钱！"
+            }
+          ],
+          "starsStr": "",
+          "summary": "三条聪明花钱建议：先存后花存20%、做消费计划列清单、货比三家更便宜，培养理财好习惯。",
+          "vocab": [
+            {
+              "en": "pocket money",
+              "phonetic": "ˈpɒkɪt ˈmʌni",
+              "cn": "零花钱"
+            },
+            {
+              "en": "save",
+              "phonetic": "seɪv",
+              "cn": "储蓄"
+            },
+            {
+              "en": "amount",
+              "phonetic": "əˈmaʊnt",
+              "cn": "数量"
+            },
+            {
+              "en": "compare",
+              "phonetic": "kəmˈpeə",
+              "cn": "比较"
+            },
+            {
+              "en": "skill",
+              "phonetic": "skɪl",
+              "cn": "技能"
+            }
+          ],
+          "highlights": [
+            {
+              "en": "Save before you spend.",
+              "cn": "先存后花。",
+              "why": "before时间从句"
+            },
+            {
+              "en": "Over time, it will grow into a big amount!",
+              "cn": "时间久了会积少成多！",
+              "why": "Over time常用短语"
+            },
+            {
+              "en": "Using money wisely is a skill.",
+              "cn": "聪明花钱是门技能。",
+              "why": "动名词做主语"
+            }
+          ],
+          "writingTip": "写建议文：用First/Second/Third分条，每条约20词+理由。"
         }
       ],
       "questions": [
@@ -3022,7 +3490,8 @@ var UNITS = [
             "en": "At night, we can see the Moon and the stars.",
             "cn": "晚上能看到月亮和星星。"
           }
-        ]
+        ],
+        "title": "A. What can we see in the sky?"
       },
       {
         "speakers": [
@@ -3060,7 +3529,8 @@ var UNITS = [
             "en": "The taikonauts get up early in the morning.",
             "cn": "航天员早上起得早。"
           }
-        ]
+        ],
+        "title": "B. What do we know about Earth and its neighbours?"
       }
     ],
     "coreQuestion": {
@@ -3107,7 +3577,108 @@ var UNITS = [
           "author": "",
           "stars": 0,
           "text": "Hello! My name is Wang Wei. I am a taikonaut from China. I work and live on the space station for six months at a time. Every morning, I get up at 6:30. The Sun rises 16 times a day in space! After washing up, I check the machines and do science experiments. For lunch, I eat special space food. It comes in small bags. In the afternoon, I exercise for two hours. In space, your body becomes weak without exercise. In the evening, I look out of the window. The Earth looks so beautiful from here - blue oceans, white clouds, and green land. Sometimes I miss my family, but being a taikonaut is the best job in the world!",
-          "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！"
+          "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！",
+          "sentences": [
+            {
+              "en": "Hello! My name is Wang Wei.",
+              "cn": "大家好。"
+            },
+            {
+              "en": "I am a taikonaut from China.",
+              "cn": "我叫王伟，是一名中国航天员。"
+            },
+            {
+              "en": "I work and live on the space station for six months at a time.",
+              "cn": "我每次在空间站工作和生活六个月。"
+            },
+            {
+              "en": "Every morning, I get up at 6:30.",
+              "cn": "每天早上六点半起床，太空中太阳一天升起16次。"
+            },
+            {
+              "en": "The Sun rises 16 times a day in space!",
+              "cn": "洗漱后我检查设备做科学实验。"
+            },
+            {
+              "en": "After washing up, I check the machines and do science experiments.",
+              "cn": "午饭吃特制太空食品，装在小袋子里。"
+            },
+            {
+              "en": "For lunch, I eat special space food.",
+              "cn": "下午锻炼两小时，太空中不锻炼身体会变弱。"
+            },
+            {
+              "en": "It comes in small bags.",
+              "cn": "傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。"
+            },
+            {
+              "en": "In the afternoon, I exercise for two hours.",
+              "cn": "有时我想家，但做航天员是世界上最好的工作。"
+            },
+            {
+              "en": "In space, your body becomes weak without exercise.",
+              "cn": "太空中不锻炼身体会变弱。"
+            },
+            {
+              "en": "In the evening, I look out of the window.",
+              "cn": "傍晚我望向窗外。"
+            },
+            {
+              "en": "The Earth looks so beautiful from here - blue oceans, white clouds, and green land.",
+              "cn": "地球看起来太美了——蓝色海洋、白色云朵、绿色大地。"
+            },
+            {
+              "en": "Sometimes I miss my family, but being a taikonaut is the best job in the world!",
+              "cn": "有时我想家，但做航天员是世界上最好的工作！"
+            }
+          ],
+          "starsStr": "",
+          "summary": "航天员王伟介绍太空生活：6:30起床、太阳日升16次、做实验吃太空食品、每天锻炼2小时，从太空看地球很美，虽想家但热爱工作。",
+          "vocab": [
+            {
+              "en": "space station",
+              "phonetic": "speɪs ˈsteɪʃən",
+              "cn": "空间站"
+            },
+            {
+              "en": "experiment",
+              "phonetic": "ɪkˈsperɪmənt",
+              "cn": "实验"
+            },
+            {
+              "en": "rise",
+              "phonetic": "raɪz",
+              "cn": "升起"
+            },
+            {
+              "en": "weak",
+              "phonetic": "wiːk",
+              "cn": "虚弱"
+            },
+            {
+              "en": "ocean",
+              "phonetic": "ˈəʊʃən",
+              "cn": "海洋"
+            }
+          ],
+          "highlights": [
+            {
+              "en": "The Sun rises 16 times a day in space!",
+              "cn": "太空中太阳一天升起16次！",
+              "why": "有趣太空事实"
+            },
+            {
+              "en": "In space, your body becomes weak without exercise.",
+              "cn": "太空中不锻炼身体会变弱。",
+              "why": "becomes描述变化"
+            },
+            {
+              "en": "The Earth looks so beautiful from here.",
+              "cn": "地球看起来太美了。",
+              "why": "looks so beautiful赞叹"
+            }
+          ],
+          "writingTip": "写人物介绍：姓名/职业/日常/感受，用一般现在时。"
         }
       ],
       "questions": [
@@ -3766,7 +4337,8 @@ var UNITS = [
             "en": "But many resources are running out. What should we do?",
             "cn": "但很多资源快耗尽了。怎么办？"
           }
-        ]
+        ],
+        "title": "A. Where do we get energy?"
       },
       {
         "speakers": [
@@ -3799,7 +4371,8 @@ var UNITS = [
             "en": "We should use air conditioners less.",
             "cn": "少用空调。"
           }
-        ]
+        ],
+        "title": "B. How do we save energy?"
       }
     ],
     "coreQuestion": {
@@ -3846,7 +4419,128 @@ var UNITS = [
           "author": "",
           "stars": 0,
           "text": "Energy is very important in our daily life. We use it to light our homes, cook our food, and run our machines. But did you know? Many of our energy sources are running out. Coal, oil and natural gas will not last forever. What can we do? First, we can use less energy at home. Turn off lights when you leave a room. Take shorter showers to save water and the energy to heat it. Unplug computers and TVs when you are not using them. Second, we can use more green energy. Solar power comes from the Sun. Wind power comes from the wind. Water power comes from running rivers. These sources will never run out and they are clean. Saving energy is not hard. Every small action counts. Let's start today!",
-          "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
+          "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！",
+          "sentences": [
+            {
+              "en": "Energy is very important in our daily life.",
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。"
+            },
+            {
+              "en": "We use it to light our homes, cook our food, and run our machines.",
+              "cn": "但你知道吗。"
+            },
+            {
+              "en": "But did you know?",
+              "cn": "很多能源正在耗尽——煤、石油和天然气不会永远用不完。"
+            },
+            {
+              "en": "Many of our energy sources are running out.",
+              "cn": "我们能做什么。"
+            },
+            {
+              "en": "Coal, oil and natural gas will not last forever.",
+              "cn": "首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。"
+            },
+            {
+              "en": "What can we do?",
+              "cn": "其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。"
+            },
+            {
+              "en": "First, we can use less energy at home.",
+              "cn": "这些能源用不完而且很清洁。"
+            },
+            {
+              "en": "Turn off lights when you leave a room.",
+              "cn": "节约能源并不难，每个小行动都有意义。"
+            },
+            {
+              "en": "Take shorter showers to save water and the energy to heat it.",
+              "cn": "从今天开始吧。"
+            },
+            {
+              "en": "Unplug computers and TVs when you are not using them.",
+              "cn": "不用时拔掉电脑电视插头。"
+            },
+            {
+              "en": "Second, we can use more green energy.",
+              "cn": "其次，多用绿色能源。"
+            },
+            {
+              "en": "Solar power comes from the Sun.",
+              "cn": "太阳能来自太阳。"
+            },
+            {
+              "en": "Wind power comes from the wind.",
+              "cn": "风能来自风。"
+            },
+            {
+              "en": "Water power comes from running rivers.",
+              "cn": "水能来自河流。"
+            },
+            {
+              "en": "These sources will never run out and they are clean.",
+              "cn": "这些能源用不完而且很清洁。"
+            },
+            {
+              "en": "Saving energy is not hard.",
+              "cn": "节约能源并不难。"
+            },
+            {
+              "en": "Every small action counts.",
+              "cn": "每个小行动都有意义。"
+            },
+            {
+              "en": "Let's start today!",
+              "cn": "从今天开始吧！"
+            }
+          ],
+          "starsStr": "",
+          "summary": "能源很重要但传统能源在耗尽，应在家节约用电用水，多用太阳能风能水能等绿色能源，每个小行动都有意义。",
+          "vocab": [
+            {
+              "en": "energy",
+              "phonetic": "ˈenədʒi",
+              "cn": "能源"
+            },
+            {
+              "en": "source",
+              "phonetic": "sɔːs",
+              "cn": "来源"
+            },
+            {
+              "en": "run out",
+              "phonetic": "rʌn aʊt",
+              "cn": "耗尽"
+            },
+            {
+              "en": "coal",
+              "phonetic": "kəʊl",
+              "cn": "煤"
+            },
+            {
+              "en": "action",
+              "phonetic": "ˈækʃən",
+              "cn": "行动"
+            }
+          ],
+          "highlights": [
+            {
+              "en": "Many of our energy sources are running out.",
+              "cn": "很多能源正在耗尽。",
+              "why": "进行时表趋势"
+            },
+            {
+              "en": "Solar power comes from the Sun. Wind power comes from the wind.",
+              "cn": "太阳能来自太阳，风能来自风。",
+              "why": "排比介绍绿色能源"
+            },
+            {
+              "en": "Every small action counts.",
+              "cn": "每个小行动都有意义。",
+              "why": "counts表有意义"
+            }
+          ],
+          "writingTip": "写倡议书：问题/建议(First,Second)/号召(Let's start)。"
         }
       ],
       "questions": [

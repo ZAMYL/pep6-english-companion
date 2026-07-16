@@ -24,12 +24,10 @@ Page({
       }
       if (unit.reading && unit.reading.passages) {
         unit.reading.passages.forEach(function(p) {
-          var sents = p.text.match(/[^.!?]+[.!?]+/g) || [p.text];
-          p.sentences = sents.map(function(s) { return s.trim(); });
           p.starsStr = p.stars > 0 ? new Array(p.stars + 1).join('★') : '';
         });
       }
-      this.setData({ unit });
+            this.setData({ unit });
       wx.setNavigationBarTitle({ title: unit.title + ' ' + unit.subtitle });
     } else {
       wx.showToast({ title: '单元未找到', icon: 'error' });
@@ -58,8 +56,9 @@ Page({
 
   _playAudio(text) {
     if (!text) return;
-    var clean = text.replace(/[\u201c\u201d]/g, '"').replace(/[\u2018\u2019]/g, "'").trim();
-    if (clean.length > 200) clean = clean.substring(0, 200).replace(/\s+\S*$/, '');
+    var clean = text.replace(/[.,!?;:'"()\[\]{}…—–\-]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (clean.length > 180) clean = clean.substring(0, 180).replace(/\s+\S*$/, '');
+    if (!clean) return;
 
     if (this.audioCtx) {
       try { this.audioCtx.stop(); } catch (e) {}
@@ -68,25 +67,14 @@ Page({
     }
 
     var audio = wx.createInnerAudioContext();
-    audio.src = 'https://dict.youdao.com/dictvoice?type=1&audio=' + encodeURIComponent(clean);
+    audio.src = 'https://dict.youdao.com/dictvoice?le=en&type=1&audio=' + encodeURIComponent(clean);
     audio.obeyMuteSwitch = false;
-
-    audio.onError(function(err) {
-      wx.showToast({ title: '发音失败', icon: 'none', duration: 1000 });
-      try { audio.destroy(); } catch (e) {}
-      if (this.audioCtx === audio) this.audioCtx = null;
-    }.bind(this));
-
-    audio.onEnded(function() {
-      try { audio.destroy(); } catch (e) {}
-      if (this.audioCtx === audio) this.audioCtx = null;
-    }.bind(this));
-
+    audio.autoplay = true;
     audio.play();
     this.audioCtx = audio;
   },
 
-  toggleMnemonic(e) {
+    toggleMnemonic(e) {
     var widx = e.currentTarget.dataset.widx;
     this.setData({ mnemonicOpenIdx: this.data.mnemonicOpenIdx === widx ? -1 : widx });
   },

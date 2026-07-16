@@ -7,7 +7,7 @@
   <view class="header">
     <view class="header-emoji">📚</view>
     <view class="header-title">佘老师的英语课堂</view>
-    <view class="header-subtitle"></view>
+    <view class="header-subtitle">同步学习伴侣</view>
     <view class="header-desc">六年级上册 · 人教新版</view>
   </view>
 
@@ -30,7 +30,7 @@
       <view class="card-info">
         <view class="card-title">{{item.title}}</view>
         <view class="card-subtitle">{{item.subtitle}}</view>
-        <view class="card-count">{{item.words.length}} 个词汇 · {{item.sentences.length}} 个句子</view>
+        <view class="card-count">{{item.words.length}} 词汇 · {{item.sentences.length}} 句子<text wx:if="{{item.dialogues}}"> · {{item.dialogues.length}} 对话</text><text wx:if="{{item.reading}}"> · 阅读</text></view>
       </view>
 
       <!-- 卡片右侧箭头 -->
