@@ -1,69 +1,61 @@
 /* ===================================
-   全局样式 - 治愈系配色
-   适合小学生，护眼温和
+   佘老师英语课堂 - 温暖治愈奶油绿
    =================================== */
 
 page {
-  --green: #7EC8A0;
-  --green-light: #C5E8D0;
-  --green-pale: #E8F5EC;
-  --blue: #7EB8D4;
-  --blue-light: #C5DFEE;
-  --blue-pale: #E8F1F8;
-  --yellow: #F9D56E;
-  --yellow-light: #FEF0C8;
-  --orange: #F5A66E;
-  --pink: #F2A7B3;
-  --pink-pale: #FDF0F3;
-  --purple: #C4A7E7;
-  --purple-pale: #F3EDFA;
-  --gray-bg: #F0F7F4;
-  --gray-card: #FAFCF9;
-  --text-dark: #3D4F3F;
-  --text-mid: #6B7C6D;
-  --text-light: #9AAA9C;
-  --white: #FFFFFF;
-  --shadow: 0 4rpx 20rpx rgba(126, 200, 160, 0.15);
-  --radius: 20rpx;
+  /* 主色系 - 薄荷莫兰迪绿 */
+  --mint: #A4E3CD;
+  --mint-light: #C8F0E0;
+  --mint-pale: #EAF7F2;
+  /* 背景 - 奶油燕麦 */
+  --cream: #FFFDF9;
+  --cream-warm: #FDFBF7;
+  --cream-deep: #F8F4EC;
+  /* 文字 - 深咖/灰褐 */
+  --text-main: #4A2E1B;
+  --text-sub: #8A7E75;
+  --text-soft: #A89880;
+  /* 点缀 - 暖黄/浅橘 */
+  --sun: #FFEAA7;
+  --sun-deep: #F5D76E;
+  --blush: #FAB1A0;
+  --blush-light: #FDE8E2;
+  /* 阴影 */
+  --shadow-xs: 0 2rpx 8rpx rgba(74,46,27,0.03);
+  --shadow-sm: 0 4rpx 16rpx rgba(74,46,27,0.05);
+  --shadow-md: 0 8rpx 24rpx rgba(74,46,27,0.06);
+  /* 圆角 */
+  --radius-sm: 16rpx;
+  --radius-md: 24rpx;
+  --radius-lg: 32rpx;
+  --radius-full: 100rpx;
 
-  background-color: var(--gray-bg);
+  background-color: var(--cream);
   font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 28rpx;
-  color: var(--text-dark);
+  color: var(--text-main);
   line-height: 1.6;
   box-sizing: border-box;
 }
 
-/* 通用按钮重置 */
-button {
-  padding: 0;
-  margin: 0;
-  border: none;
-  background: transparent;
-  line-height: inherit;
-}
-button::after {
-  border: none;
-}
+button { padding: 0; margin: 0; border: none; background: transparent; line-height: inherit; }
+button::after { border: none; }
 
-/* 卡片通用样式 */
 .card {
-  background: var(--white);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
+  background: var(--cream-warm);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
   padding: 24rpx;
   margin-bottom: 20rpx;
 }
 
-/* 治愈系渐变背景 */
 .healing-bg {
-  background: linear-gradient(180deg, #F0F7F4 0%, #F5F0F7 50%, #F0F4F8 100%);
+  background: linear-gradient(180deg, #FDFBF7 0%, #F7F4EC 40%, #F2F0E8 100%);
 }
 
-/* 猫动画 */
 @keyframes catBounce {
-  0%,100%{transform:translateY(0) rotate(-5deg)}
-  25%{transform:translateY(-12rpx) rotate(0)}
-  50%{transform:translateY(0) rotate(5deg)}
-  75%{transform:translateY(-6rpx) rotate(0)}
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  30% { transform: translateY(-8rpx) rotate(0deg); }
+  60% { transform: translateY(0) rotate(3deg); }
+  80% { transform: translateY(-4rpx) rotate(0deg); }
 }
