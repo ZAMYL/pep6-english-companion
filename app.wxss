@@ -13,6 +13,10 @@ page {
   --yellow: #F9D56E;
   --yellow-light: #FEF0C8;
   --orange: #F5A66E;
+  --pink: #F2A7B3;
+  --pink-pale: #FDF0F3;
+  --purple: #C4A7E7;
+  --purple-pale: #F3EDFA;
   --gray-bg: #F0F7F4;
   --gray-card: #FAFCF9;
   --text-dark: #3D4F3F;
@@ -53,5 +57,13 @@ button::after {
 
 /* 治愈系渐变背景 */
 .healing-bg {
-  background: linear-gradient(135deg, var(--green-pale) 0%, var(--blue-pale) 100%);
+  background: linear-gradient(180deg, #F0F7F4 0%, #F5F0F7 50%, #F0F4F8 100%);
+}
+
+/* 猫动画 */
+@keyframes catBounce {
+  0%,100%{transform:translateY(0) rotate(-5deg)}
+  25%{transform:translateY(-12rpx) rotate(0)}
+  50%{transform:translateY(0) rotate(5deg)}
+  75%{transform:translateY(-6rpx) rotate(0)}
 }

@@ -24,15 +24,17 @@ Page({
       }
       if (unit.reading && unit.reading.passages) {
         unit.reading.passages.forEach(function(p) {
-          var enSents = p.text.match(/[^.!?]+[.!?]+/g) || [p.text];
-          enSents = enSents.map(function(s) { return s.trim(); });
-          var cnSents = p.cn ? p.cn.match(/[^。！？]+[。！？]+/g) : null;
-          if (!cnSents || cnSents.length === 0) cnSents = [p.cn || ''];
-          cnSents = cnSents.map(function(s) { return s.trim(); });
-          p.sentences = enSents.map(function(en, i) {
-            return { en: en, cn: cnSents[i] || '' };
-          });
           p.starsStr = p.stars > 0 ? new Array(p.stars + 1).join('★') : '';
+          if (!p.sentences || p.sentences.length === 0) {
+            var enSents = p.text.match(/[^.!?]+[.!?]+/g) || [p.text];
+            enSents = enSents.map(function(s) { return s.trim(); });
+            var cnSents = p.cn ? p.cn.match(/[^。！？]+[。！？]+/g) : null;
+            if (!cnSents || cnSents.length === 0) cnSents = [p.cn || ''];
+            cnSents = cnSents.map(function(s) { return s.trim(); });
+            p.sentences = enSents.map(function(en, i) {
+              return { en: en, cn: cnSents[i] || '' };
+            });
+          }
         });
       }
       this.setData({ unit });
@@ -96,6 +98,11 @@ Page({
     toggleMnemonic(e) {
     var widx = e.currentTarget.dataset.widx;
     this.setData({ mnemonicOpenIdx: this.data.mnemonicOpenIdx === widx ? -1 : widx });
+  },
+
+  onCatTap() {
+    var msgs = ["喵~ 加油！", "你真棒！", "再读一遍吧~", "英语越来越好了！", "喵呜~ 休息一下？"];
+    wx.showToast({ title: msgs[Math.floor(Math.random()*msgs.length)], icon: "none", duration: 1500 });
   },
 
   toggleExpand(e) {

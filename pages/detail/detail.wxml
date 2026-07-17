@@ -197,4 +197,5 @@
   </view>
 
   <view class="footer-space"></view>
+  <view class="cat-mascot" bindtap="onCatTap">🐱</view>
 </view>

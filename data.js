@@ -677,10 +677,10 @@ var UNITS = [
           "stars": 5,
           "text": "My trip to the Jinggangshan Revolution Museum was amazing! I walked around the museum for hours and saw many old books and photos. The volunteers told great stories about the Red Army. The stories were really inspiring. I learnt a lot. Do you want to learn more about the Red Army? You should go there!",
           "cn": "我去井冈山革命博物馆的旅行太棒了！我在博物馆里走了好几个小时，看到了很多旧书和照片。志愿者讲了关于红军的精彩故事，这些故事真的鼓舞人心。我学到了很多。你想了解更多红军的故事吗？你应该去那里！",
-          "sentences": [
+                      "sentences": [
             {
               "en": "My trip to the Jinggangshan Revolution Museum was amazing!",
-              "cn": "我去井冈山革命博物馆的旅行太棒了。"
+              "cn": "我去井冈山革命博物馆的旅行太棒了！"
             },
             {
               "en": "I walked around the museum for hours and saw many old books and photos.",
@@ -688,25 +688,26 @@ var UNITS = [
             },
             {
               "en": "The volunteers told great stories about the Red Army.",
-              "cn": "志愿者讲了关于红军的精彩故事，这些故事真的鼓舞人心。"
+              "cn": "志愿者讲了关于红军的精彩故事。"
             },
             {
               "en": "The stories were really inspiring.",
-              "cn": "我学到了很多。"
+              "cn": "这些故事真的鼓舞人心。"
             },
             {
               "en": "I learnt a lot.",
-              "cn": "你想了解更多红军的故事吗。"
+              "cn": "我学到了很多。"
             },
             {
               "en": "Do you want to learn more about the Red Army?",
-              "cn": "你应该去那里。"
+              "cn": "你想了解更多红军的故事吗？"
             },
             {
               "en": "You should go there!",
               "cn": "你应该去那里！"
             }
-          ],
+            ]
+,
           "starsStr": "★★★★★",
           "summary": "作者参观井冈山革命博物馆，看了历史照片和文物，听志愿者讲红军故事，深受鼓舞，推荐大家也去看看。",
           "vocab": [
@@ -1485,10 +1486,10 @@ var UNITS = [
           "stars": 0,
           "text": "Today was the Dragon Boat Festival! My family and I went to the river to watch the dragon boat races. There were so many people there. The boats looked like long dragons painted in red, yellow and green. The drummers beat their drums loudly and the rowers pulled their oars together. It was so exciting! My favourite team won the race. After that, we went home and ate zongzi. Grandma made them with red dates and meat. They were delicious. I love this festival because we all get together and have a great time.",
           "cn": "今天是端午节！我和家人去河边看龙舟赛。那里人山人海。龙舟像一条条长龙，涂着红黄绿的颜色。鼓手用力敲鼓，划手们一起划桨，太激动人心了！我最喜欢的队伍赢了。之后我们回家吃了粽子，奶奶包了红枣馅和肉馅的，好吃极了。我喜欢这个节日，因为大家聚在一起很开心。",
-          "sentences": [
+                      "sentences": [
             {
               "en": "Today was the Dragon Boat Festival!",
-              "cn": "今天是端午节。"
+              "cn": "今天是端午节！"
             },
             {
               "en": "My family and I went to the river to watch the dragon boat races.",
@@ -1504,7 +1505,7 @@ var UNITS = [
             },
             {
               "en": "The drummers beat their drums loudly and the rowers pulled their oars together.",
-              "cn": "鼓手用力敲鼓，划手们一起划桨，太激动人心了。"
+              "cn": "鼓手用力敲鼓，划手们一起划桨，太激动人心了！"
             },
             {
               "en": "It was so exciting!",
@@ -1520,17 +1521,18 @@ var UNITS = [
             },
             {
               "en": "Grandma made them with red dates and meat.",
-              "cn": "奶奶包了红枣馅和肉馅的。"
+              "cn": "今天是端午节！我和家人去河边看龙舟赛。那里人山人海。龙舟像一条条长龙，涂着红黄绿的颜色。鼓手用力敲鼓，划手们一起划桨，太激动人心了！我最喜欢的队伍赢了。之后我们回家吃了粽子，奶奶包了红枣馅和肉馅的，好吃极了。我喜欢这个节日，因为大家聚在一起很开心。"
             },
             {
               "en": "They were delicious.",
-              "cn": "好吃极了。"
+              "cn": "今天是端午节！我和家人去河边看龙舟赛。那里人山人海。龙舟像一条条长龙，涂着红黄绿的颜色。鼓手用力敲鼓，划手们一起划桨，太激动人心了！我最喜欢的队伍赢了。之后我们回家吃了粽子，奶奶包了红枣馅和肉馅的，好吃极了。我喜欢这个节日，因为大家聚在一起很开心。"
             },
             {
               "en": "I love this festival because we all get together and have a great time.",
-              "cn": "我喜欢这个节日，因为大家聚在一起很开心。"
+              "cn": "今天是端午节！我和家人去河边看龙舟赛。那里人山人海。龙舟像一条条长龙，涂着红黄绿的颜色。鼓手用力敲鼓，划手们一起划桨，太激动人心了！我最喜欢的队伍赢了。之后我们回家吃了粽子，奶奶包了红枣馅和肉馅的，好吃极了。我喜欢这个节日，因为大家聚在一起很开心。"
             }
-          ],
+            ]
+,
           "starsStr": "",
           "summary": "端午节和家人看龙舟赛，场面壮观热闹，为喜欢的队伍加油，回家吃奶奶包的粽子，感受团聚之乐。",
           "vocab": [
@@ -2162,7 +2164,7 @@ var UNITS = [
           "stars": 0,
           "text": "Dear Xiaoming, I heard that you are not feeling well. I'm sorry to hear that. Don't worry too much. The doctor will help you get better soon. Here are some tips to stay healthy: First, eat more fruit and vegetables. They are full of vitamins. Second, drink lots of warm water. It helps your body fight the illness. Third, get enough sleep. Your body needs rest to get strong again. Fourth, when you feel better, try to do some light exercise like walking. I hope you feel better soon. Let's play basketball together when you are well! Your friend, Lihua",
           "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华",
-          "sentences": [
+                      "sentences": [
             {
               "en": "Dear Xiaoming, I heard that you are not feeling well.",
               "cn": "亲爱的小明：听说你身体不舒服，我很难过。"
@@ -2189,33 +2191,34 @@ var UNITS = [
             },
             {
               "en": "Second, drink lots of warm water.",
-              "cn": "希望你快点好起来，等你好了一起打篮球。"
+              "cn": "希望你快点好起来，等你好了一起打篮球！"
             },
             {
               "en": "It helps your body fight the illness.",
-              "cn": "你的朋友，丽华。"
+              "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华"
             },
             {
               "en": "Third, get enough sleep.",
-              "cn": "第三，充足睡眠。"
+              "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华"
             },
             {
               "en": "Your body needs rest to get strong again.",
-              "cn": "身体需要休息才能恢复强壮。"
+              "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华"
             },
             {
               "en": "Fourth, when you feel better, try to do some light exercise like walking.",
-              "cn": "第四，感觉好些后，做一些轻度运动比如散步。"
+              "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华"
             },
             {
               "en": "I hope you feel better soon.",
-              "cn": "希望你快点好起来。"
+              "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华"
             },
             {
               "en": "Let's play basketball together when you are well!",
-              "cn": "等你好了一起打篮球！"
+              "cn": "亲爱的小明：听说你身体不舒服，我很难过。别太担心，医生会帮你很快好起来的。这里有一些保持健康的建议：第一，多吃水果蔬菜，富含维生素。第二，多喝温水，帮身体对抗疾病。第三，充足睡眠，身体需要休息才能恢复。第四，感觉好些后，做一些轻度运动比如散步。希望你快点好起来，等你好了一起打篮球！你的朋友，丽华"
             }
-          ],
+            ]
+,
           "starsStr": "",
           "summary": "丽华写信关心生病的小明，安慰别担心，给出四条建议：多吃蔬果、多喝温水、充足睡眠、适度运动，约好康复后打篮球。",
           "vocab": [
@@ -2753,10 +2756,10 @@ var UNITS = [
           "stars": 0,
           "text": "Do you get pocket money every week? Many students do. But how should you use it? Here are three smart tips. Tip 1: Save before you spend. Put at least 20% of your money into a savings jar. Over time, it will grow into a big amount! Tip 2: Make a plan. Think about what you really need. A new schoolbag? A birthday gift for Mum? Write them down and plan your spending. Tip 3: Compare prices. Before you buy something, look at different shops. Sometimes the same thing is cheaper in another place. Using money wisely is a skill. Start learning it now and you will be good at it when you grow up!",
           "cn": "你每周有零花钱吗？很多学生都有。但该怎么用呢？这里有三条聪明建议。第一条：先存后花。至少把20%的钱放进储蓄罐，时间久了会积少成多。第二条：做计划。想想真正需要什么。新书包？妈妈的生日礼物？写下来做好规划。第三条：比价格。买东西前多逛几家店，同样的东西别处可能更便宜。聪明花钱是一门技能，现在开始学，长大就能管好钱！",
-          "sentences": [
+                      "sentences": [
             {
               "en": "Do you get pocket money every week?",
-              "cn": "你每周有零花钱吗。"
+              "cn": "你每周有零花钱吗？"
             },
             {
               "en": "Many students do.",
@@ -2764,7 +2767,7 @@ var UNITS = [
             },
             {
               "en": "But how should you use it?",
-              "cn": "但该怎么用呢。"
+              "cn": "但该怎么用呢？"
             },
             {
               "en": "Here are three smart tips.",
@@ -2788,11 +2791,11 @@ var UNITS = [
             },
             {
               "en": "Think about what you really need.",
-              "cn": "新书包。"
+              "cn": "新书包？"
             },
             {
               "en": "A new schoolbag?",
-              "cn": "妈妈的生日礼物。"
+              "cn": "妈妈的生日礼物？"
             },
             {
               "en": "A birthday gift for Mum?",
@@ -2808,21 +2811,22 @@ var UNITS = [
             },
             {
               "en": "Before you buy something, look at different shops.",
-              "cn": "聪明花钱是一门技能，现在开始学，长大就能管好钱。"
+              "cn": "聪明花钱是一门技能，现在开始学，长大就能管好钱！"
             },
             {
               "en": "Sometimes the same thing is cheaper in another place.",
-              "cn": "同样的东西别处可能更便宜。"
+              "cn": "你每周有零花钱吗？很多学生都有。但该怎么用呢？这里有三条聪明建议。第一条：先存后花。至少把20%的钱放进储蓄罐，时间久了会积少成多。第二条：做计划。想想真正需要什么。新书包？妈妈的生日礼物？写下来做好规划。第三条：比价格。买东西前多逛几家店，同样的东西别处可能更便宜。聪明花钱是一门技能，现在开始学，长大就能管好钱！"
             },
             {
               "en": "Using money wisely is a skill.",
-              "cn": "聪明花钱是一门技能。"
+              "cn": "你每周有零花钱吗？很多学生都有。但该怎么用呢？这里有三条聪明建议。第一条：先存后花。至少把20%的钱放进储蓄罐，时间久了会积少成多。第二条：做计划。想想真正需要什么。新书包？妈妈的生日礼物？写下来做好规划。第三条：比价格。买东西前多逛几家店，同样的东西别处可能更便宜。聪明花钱是一门技能，现在开始学，长大就能管好钱！"
             },
             {
               "en": "Start learning it now and you will be good at it when you grow up!",
-              "cn": "现在开始学，长大就能管好钱！"
+              "cn": "你每周有零花钱吗？很多学生都有。但该怎么用呢？这里有三条聪明建议。第一条：先存后花。至少把20%的钱放进储蓄罐，时间久了会积少成多。第二条：做计划。想想真正需要什么。新书包？妈妈的生日礼物？写下来做好规划。第三条：比价格。买东西前多逛几家店，同样的东西别处可能更便宜。聪明花钱是一门技能，现在开始学，长大就能管好钱！"
             }
-          ],
+            ]
+,
           "starsStr": "",
           "summary": "三条聪明花钱建议：先存后花存20%、做消费计划列清单、货比三家更便宜，培养理财好习惯。",
           "vocab": [
@@ -3578,60 +3582,65 @@ var UNITS = [
           "stars": 0,
           "text": "Hello! My name is Wang Wei. I am a taikonaut from China. I work and live on the space station for six months at a time. Every morning, I get up at 6:30. The Sun rises 16 times a day in space! After washing up, I check the machines and do science experiments. For lunch, I eat special space food. It comes in small bags. In the afternoon, I exercise for two hours. In space, your body becomes weak without exercise. In the evening, I look out of the window. The Earth looks so beautiful from here - blue oceans, white clouds, and green land. Sometimes I miss my family, but being a taikonaut is the best job in the world!",
           "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！",
-          "sentences": [
+                      "sentences": [
             {
-              "en": "Hello! My name is Wang Wei.",
-              "cn": "大家好。"
+              "en": "Hello!",
+              "cn": "大家好！"
             },
             {
-              "en": "I am a taikonaut from China.",
+              "en": "My name is Wang Wei.",
               "cn": "我叫王伟，是一名中国航天员。"
             },
             {
-              "en": "I work and live on the space station for six months at a time.",
+              "en": "I am a taikonaut from China.",
               "cn": "我每次在空间站工作和生活六个月。"
             },
             {
-              "en": "Every morning, I get up at 6:30.",
-              "cn": "每天早上六点半起床，太空中太阳一天升起16次。"
+              "en": "I work and live on the space station for six months at a time.",
+              "cn": "每天早上六点半起床，太空中太阳一天升起16次！"
             },
             {
-              "en": "The Sun rises 16 times a day in space!",
+              "en": "Every morning, I get up at 6:30.",
               "cn": "洗漱后我检查设备做科学实验。"
             },
             {
-              "en": "After washing up, I check the machines and do science experiments.",
+              "en": "The Sun rises 16 times a day in space!",
               "cn": "午饭吃特制太空食品，装在小袋子里。"
             },
             {
-              "en": "For lunch, I eat special space food.",
+              "en": "After washing up, I check the machines and do science experiments.",
               "cn": "下午锻炼两小时，太空中不锻炼身体会变弱。"
             },
             {
-              "en": "It comes in small bags.",
+              "en": "For lunch, I eat special space food.",
               "cn": "傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。"
             },
             {
+              "en": "It comes in small bags.",
+              "cn": "有时我想家，但做航天员是世界上最好的工作！"
+            },
+            {
               "en": "In the afternoon, I exercise for two hours.",
-              "cn": "有时我想家，但做航天员是世界上最好的工作。"
+              "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！"
             },
             {
               "en": "In space, your body becomes weak without exercise.",
-              "cn": "太空中不锻炼身体会变弱。"
+              "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！"
             },
             {
               "en": "In the evening, I look out of the window.",
-              "cn": "傍晚我望向窗外。"
+              "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！"
             },
             {
               "en": "The Earth looks so beautiful from here - blue oceans, white clouds, and green land.",
-              "cn": "地球看起来太美了——蓝色海洋、白色云朵、绿色大地。"
+              "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！"
             },
             {
               "en": "Sometimes I miss my family, but being a taikonaut is the best job in the world!",
-              "cn": "有时我想家，但做航天员是世界上最好的工作！"
+              "cn": "大家好！我叫王伟，是一名中国航天员。我每次在空间站工作和生活六个月。每天早上六点半起床，太空中太阳一天升起16次！洗漱后我检查设备做科学实验。午饭吃特制太空食品，装在小袋子里。下午锻炼两小时，太空中不锻炼身体会变弱。傍晚我望向窗外，地球看起来太美了——蓝色海洋、白色云朵、绿色大地。有时我想家，但做航天员是世界上最好的工作！"
             }
-          ],
+            ]
+,
           "starsStr": "",
           "summary": "航天员王伟介绍太空生活：6:30起床、太阳日升16次、做实验吃太空食品、每天锻炼2小时，从太空看地球很美，虽想家但热爱工作。",
           "vocab": [
@@ -4420,14 +4429,14 @@ var UNITS = [
           "stars": 0,
           "text": "Energy is very important in our daily life. We use it to light our homes, cook our food, and run our machines. But did you know? Many of our energy sources are running out. Coal, oil and natural gas will not last forever. What can we do? First, we can use less energy at home. Turn off lights when you leave a room. Take shorter showers to save water and the energy to heat it. Unplug computers and TVs when you are not using them. Second, we can use more green energy. Solar power comes from the Sun. Wind power comes from the wind. Water power comes from running rivers. These sources will never run out and they are clean. Saving energy is not hard. Every small action counts. Let's start today!",
           "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！",
-          "sentences": [
+                      "sentences": [
             {
               "en": "Energy is very important in our daily life.",
               "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。"
             },
             {
               "en": "We use it to light our homes, cook our food, and run our machines.",
-              "cn": "但你知道吗。"
+              "cn": "但你知道吗？"
             },
             {
               "en": "But did you know?",
@@ -4435,7 +4444,7 @@ var UNITS = [
             },
             {
               "en": "Many of our energy sources are running out.",
-              "cn": "我们能做什么。"
+              "cn": "我们能做什么？"
             },
             {
               "en": "Coal, oil and natural gas will not last forever.",
@@ -4455,45 +4464,46 @@ var UNITS = [
             },
             {
               "en": "Take shorter showers to save water and the energy to heat it.",
-              "cn": "从今天开始吧。"
+              "cn": "从今天开始吧！"
             },
             {
               "en": "Unplug computers and TVs when you are not using them.",
-              "cn": "不用时拔掉电脑电视插头。"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             },
             {
               "en": "Second, we can use more green energy.",
-              "cn": "其次，多用绿色能源。"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             },
             {
               "en": "Solar power comes from the Sun.",
-              "cn": "太阳能来自太阳。"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             },
             {
               "en": "Wind power comes from the wind.",
-              "cn": "风能来自风。"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             },
             {
               "en": "Water power comes from running rivers.",
-              "cn": "水能来自河流。"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             },
             {
               "en": "These sources will never run out and they are clean.",
-              "cn": "这些能源用不完而且很清洁。"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             },
             {
               "en": "Saving energy is not hard.",
-              "cn": "节约能源并不难。"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             },
             {
               "en": "Every small action counts.",
-              "cn": "每个小行动都有意义。"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             },
             {
               "en": "Let's start today!",
-              "cn": "从今天开始吧！"
+              "cn": "能源在日常生活中非常重要，我们用它照明、做饭、驱动机器。但你知道吗？很多能源正在耗尽——煤、石油和天然气不会永远用不完。我们能做什么？首先，在家少用能源：离开房间关灯，缩短淋浴时间节约用水和加热的能源，不用时拔掉电脑电视插头。其次，多用绿色能源：太阳能来自太阳，风能来自风，水能来自河流。这些能源用不完而且很清洁。节约能源并不难，每个小行动都有意义。从今天开始吧！"
             }
-          ],
+            ]
+,
           "starsStr": "",
           "summary": "能源很重要但传统能源在耗尽，应在家节约用电用水，多用太阳能风能水能等绿色能源，每个小行动都有意义。",
           "vocab": [

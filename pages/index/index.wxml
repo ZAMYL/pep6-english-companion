@@ -41,4 +41,5 @@
   <!-- 底部留白 -->
   <view class="disclaimer">本工具为佘老师个人教学资料整理，仅供学习参考使用</view>
 <view class="footer-space"></view>
+  <view class="cat-mascot" bindtap="onCatTap">🐱</view>
 </view>
