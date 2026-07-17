@@ -28,7 +28,8 @@
     "condition": false,
     "swc": false,
     "disableSWC": true,
-    "disableUseStrict": false
+    "disableUseStrict": false,
+    "useCompilerPlugins": false
   },
   "simulatorType": "wechat",
   "simulatorPluginLibVersion": {},
@@ -40,13 +41,34 @@
   "libVersion": "trial",
   "packOptions": {
     "ignore": [
-      {"type": "folder", "value": "page"},
-      {"type": "folder", "value": "typings"},
-      {"type": "folder", "value": ".claude"},
-      {"type": "file", "value": "_gen.js"},
-      {"type": "file", "value": "_merge.js"},
-      {"type": "file", "value": "_mnemonics.json"},
-      {"type": "file", "value": "data_backup.json"}
+      {
+        "value": "page",
+        "type": "folder"
+      },
+      {
+        "value": "typings",
+        "type": "folder"
+      },
+      {
+        "value": ".claude",
+        "type": "folder"
+      },
+      {
+        "value": "_gen.js",
+        "type": "file"
+      },
+      {
+        "value": "_merge.js",
+        "type": "file"
+      },
+      {
+        "value": "_mnemonics.json",
+        "type": "file"
+      },
+      {
+        "value": "data_backup.json",
+        "type": "file"
+      }
     ],
     "include": []
   },
