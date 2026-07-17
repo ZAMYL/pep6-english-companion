@@ -53,9 +53,67 @@ button::after { border: none; }
   background: linear-gradient(180deg, #FDFBF7 0%, #F7F4EC 40%, #F2F0E8 100%);
 }
 
+/* ===== 动效系统 ===== */
+
+/* 卡片淡入上浮 */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30rpx); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* 弹跳进入 */
+@keyframes bounceIn {
+  0%   { opacity: 0; transform: scale(0.8); }
+  50%  { opacity: 1; transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+/* 水波纹 */
+@keyframes ripple {
+  to { transform: scale(4); opacity: 0; }
+}
+
+/* 脉冲呼吸 */
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+/* 星星飘出 */
+@keyframes sparkle {
+  0%   { opacity: 1; transform: translate(0, 0) scale(1); }
+  100% { opacity: 0; transform: translate(var(--sx), var(--sy)) scale(0); }
+}
+
+/* 闪烁微光 */
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* 右滑进入 */
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(40rpx); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* 左滑进入 */
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40rpx); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* 猫咪弹跳 */
 @keyframes catBounce {
   0%, 100% { transform: translateY(0) rotate(-3deg); }
   30% { transform: translateY(-8rpx) rotate(0deg); }
   60% { transform: translateY(0) rotate(3deg); }
   80% { transform: translateY(-4rpx) rotate(0deg); }
+}
+
+/* 摇晃摇头 */
+@keyframes shake {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-8deg); }
+  75% { transform: rotate(8deg); }
 }

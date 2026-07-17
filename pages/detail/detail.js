@@ -101,8 +101,14 @@ Page({
   },
 
   onCatTap() {
-    var msgs = ["喵~ 加油！", "你真棒！", "再读一遍吧~", "英语越来越好了！", "喵呜~ 休息一下？"];
-    wx.showToast({ title: msgs[Math.floor(Math.random()*msgs.length)], icon: "none", duration: 1500 });
+    var msgs = [
+      '🐱 喵~ 选个单元开始吧！',
+      '⭐ 今天也要加油哦！',
+      '📚 学习使我快乐！',
+      '💚 喵呜~ 你好棒！',
+      '☀️ 每天进步一点点~'
+    ];
+    wx.showToast({ title: msgs[Math.floor(Math.random()*msgs.length)], icon: 'none', duration: 1800 });
   },
 
   toggleExpand(e) {

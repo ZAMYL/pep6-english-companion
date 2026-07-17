@@ -5,7 +5,7 @@
 .container { min-height: 100vh; padding: 48rpx 28rpx; }
 
 .header { text-align: center; padding: 44rpx 0 52rpx; }
-.header-emoji { font-size: 84rpx; margin-bottom: 14rpx; }
+.header-emoji { font-size: 84rpx; margin-bottom: 14rpx; animation: bounceIn 0.6s ease-out; }
 .header-title {
   font-size: 48rpx; font-weight: 800; color: #4A2E1B;
   letter-spacing: 4rpx;
@@ -22,7 +22,14 @@
   padding: 36rpx 28rpx;
   box-shadow: var(--shadow-md);
   transition: transform 0.2s, box-shadow 0.2s;
+  animation: fadeInUp 0.5s ease-out both;
 }
+.unit-card:nth-child(1) { animation-delay: 0.1s; }
+.unit-card:nth-child(2) { animation-delay: 0.2s; }
+.unit-card:nth-child(3) { animation-delay: 0.3s; }
+.unit-card:nth-child(4) { animation-delay: 0.4s; }
+.unit-card:nth-child(5) { animation-delay: 0.5s; }
+.unit-card:nth-child(6) { animation-delay: 0.6s; }
 .unit-card:active { transform: scale(0.98); box-shadow: var(--shadow-xs); }
 
 .card-icon-wrap {

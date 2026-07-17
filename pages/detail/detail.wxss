@@ -9,7 +9,7 @@
   text-align: center; padding: 32rpx 20rpx;
   border-radius: var(--radius-lg); margin-bottom: 20rpx;
 }
-.unit-icon { font-size: 60rpx; display: block; }
+.unit-icon { font-size: 60rpx; display: block; animation: bounceIn 0.6s ease-out; }
 .unit-title { font-size: 36rpx; font-weight: 800; color: #4A2E1B; margin-top: 6rpx; }
 .unit-subtitle { font-size: 24rpx; color: #8A7E75; margin-top: 4rpx; }
 
@@ -31,7 +31,7 @@
   box-shadow: 0 4rpx 14rpx rgba(120,201,168,0.3);
 }
 .tab-bar-five .tab-item { font-size: 22rpx; padding: 14rpx 0; }
-.tab-content { padding-bottom: 20rpx; }
+.tab-content { padding-bottom: 20rpx; animation: slideInRight 0.3s ease-out; }
 
 /* ---- 发音按钮 ---- */
 .speak-btn {
@@ -41,7 +41,7 @@
   font-size: 30rpx; flex-shrink: 0;
   box-shadow: var(--shadow-xs);
 }
-.speak-btn:active { transform: scale(0.9); opacity: 0.8; }
+.speak-btn:active { transform: scale(0.85); opacity: 0.7; transition: transform 0.15s; }
 .speak-btn-sm { width: 52rpx; height: 52rpx; font-size: 26rpx; margin-left: 14rpx; }
 .speak-btn-xs { width: 42rpx; height: 42rpx; font-size: 20rpx; margin-left: 8rpx; }
 .speak-corner {
@@ -55,7 +55,10 @@
   background: #FFFDF9; border-radius: var(--radius-md);
   padding: 28rpx 24rpx; margin-bottom: 18rpx;
   box-shadow: var(--shadow-sm);
+  transition: transform 0.2s, box-shadow 0.2s;
+  animation: fadeInUp 0.4s ease-out both;
 }
+.word-card:active { transform: scale(0.97); box-shadow: var(--shadow-xs); }
 .word-main { display: flex; align-items: center; justify-content: space-between; gap: 14rpx; }
 .word-en { font-size: 40rpx; font-weight: 700; color: #4A2E1B; flex: 1; overflow-wrap: break-word; }
 .word-phonetic { font-size: 22rpx; color: #A89880; margin-top: 8rpx; }
@@ -79,7 +82,9 @@
   background: #FFFDF9; border-radius: var(--radius-md);
   padding: 24rpx 22rpx; margin-bottom: 16rpx;
   box-shadow: var(--shadow-sm);
+  transition: transform 0.2s;
 }
+.sentence-card:active { transform: scale(0.98); }
 .sentence-row { display: flex; align-items: flex-start; gap: 10rpx; padding: 10rpx 0; }
 .sentence-highlight { background: #EAF7F2; padding: 8rpx 12rpx; border-radius: 10rpx; }
 .sentence-en { flex: 1; font-size: 30rpx; font-weight: 600; color: #4A2E1B; line-height: 1.7; overflow-wrap: break-word; }
@@ -147,6 +152,7 @@
 .reading-passage {
   background: #FFFDF9; border-radius: 20rpx; padding: 28rpx 24rpx; margin-bottom: 28rpx;
   box-shadow: var(--shadow-md);
+  transition: box-shadow 0.3s;
 }
 .rp-title { font-size: 26rpx; font-weight: 800; color: #4A2E1B; margin-bottom: 12rpx; padding-bottom: 8rpx; border-bottom: 1rpx solid #F2EDE4; }
 .rp-author { font-size: 20rpx; color: #A89880; margin-bottom: 6rpx; }
@@ -216,7 +222,9 @@
 .grammar-card {
   background: #FFFDF9; border-radius: 20rpx; padding: 30rpx 26rpx; margin-bottom: 20rpx;
   box-shadow: var(--shadow-sm);
+  transition: transform 0.2s;
 }
+.grammar-card:active { transform: scale(0.98); }
 .grammar-title { font-size: 28rpx; font-weight: 800; color: #4A2E1B; margin-bottom: 14rpx; }
 .grammar-desc { font-size: 22rpx; color: #8A7E75; margin-bottom: 22rpx; line-height: 1.7; }
 .grammar-rule { margin-bottom: 20rpx; padding-bottom: 18rpx; border-bottom: 1rpx solid #F2EDE4; }
